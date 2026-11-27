@@ -1,0 +1,2185 @@
+﻿mes,campana,tipo_medio,region,inversion,impresiones,clics,conversiones_atribuidas,ingresos_atribuidos
+2024-11,SEM | Pienso perro y gato (genérico),search,Andalucía,5156.38,118441,5527,76,4489.4
+2024-11,SEM | Pienso perro y gato (genérico),search,Cataluña,4510.71,120426,5176,44,2273.25
+2024-11,SEM | Pienso perro y gato (genérico),search,Madrid,4620.89,109414,4685,37,1693.68
+2024-11,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2952.79,61273,2917,54,2999.11
+2024-11,SEM | Pienso perro y gato (genérico),search,Galicia,711.69,15876,774,24,2216.61
+2024-11,SEM | Pienso perro y gato (genérico),search,Castilla y León,1284.63,26264,1318,0,0.0
+2024-11,SEM | Pienso perro y gato (genérico),search,País Vasco,1205.02,29159,1323,14,406.86
+2024-11,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,1006.07,21342,1062,7,172.05
+2024-11,SEM | Pienso perro y gato (genérico),search,Canarias,960.6,24747,1020,7,871.78
+2024-11,SEM | Pienso perro y gato (genérico),search,Murcia,876.85,22978,895,6,257.1
+2024-11,SEM | Pienso perro y gato (genérico),search,Aragón,629.99,18344,703,18,977.36
+2024-11,SEM | Pienso perro y gato (genérico),search,Asturias,325.19,6711,312,0,0.0
+2024-11,SEM | Pienso perro y gato (genérico),search,Resto,1857.56,43684,1985,34,2125.91
+2024-11,SEM | Dietético y sensible (nicho),search,Andalucía,693.82,25867,1744,12,852.81
+2024-11,SEM | Dietético y sensible (nicho),search,Cataluña,777.56,28551,2069,25,807.55
+2024-11,SEM | Dietético y sensible (nicho),search,Madrid,718.72,29124,1974,12,699.28
+2024-11,SEM | Dietético y sensible (nicho),search,C. Valenciana,459.1,14992,1117,0,0.0
+2024-11,SEM | Dietético y sensible (nicho),search,Galicia,109.65,3385,264,7,218.95
+2024-11,SEM | Dietético y sensible (nicho),search,Castilla y León,173.35,5641,443,0,0.0
+2024-11,SEM | Dietético y sensible (nicho),search,País Vasco,195.91,6501,513,6,528.31
+2024-11,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,159.86,5248,401,0,0.0
+2024-11,SEM | Dietético y sensible (nicho),search,Canarias,154.32,5632,422,0,0.0
+2024-11,SEM | Dietético y sensible (nicho),search,Murcia,138.12,6197,372,0,0.0
+2024-11,SEM | Dietético y sensible (nicho),search,Aragón,110.33,4198,289,7,454.42
+2024-11,SEM | Dietético y sensible (nicho),search,Asturias,51.29,2128,134,0,0.0
+2024-11,SEM | Dietético y sensible (nicho),search,Resto,294.89,9914,780,0,0.0
+2024-11,SEM | Accesorios,search,Andalucía,1413.1,70779,2382,12,2285.44
+2024-11,SEM | Accesorios,search,Cataluña,1590.41,86130,2863,17,728.2
+2024-11,SEM | Accesorios,search,Madrid,1481.72,82619,2666,6,126.9
+2024-11,SEM | Accesorios,search,C. Valenciana,883.32,41535,1465,13,2449.11
+2024-11,SEM | Accesorios,search,Galicia,201.11,10208,347,6,93.6
+2024-11,SEM | Accesorios,search,Castilla y León,351.76,15378,603,0,0.0
+2024-11,SEM | Accesorios,search,País Vasco,372.57,18295,669,0,0.0
+2024-11,SEM | Accesorios,search,Castilla-La Mancha,336.37,17219,649,0,0.0
+2024-11,SEM | Accesorios,search,Canarias,307.04,16792,516,7,1139.29
+2024-11,SEM | Accesorios,search,Murcia,280.39,13245,529,0,0.0
+2024-11,SEM | Accesorios,search,Aragón,198.86,11146,342,0,0.0
+2024-11,SEM | Accesorios,search,Asturias,103.48,4872,192,0,0.0
+2024-11,SEM | Accesorios,search,Resto,576.31,25229,983,0,0.0
+2024-11,SEM | Marca Hocicos Felices,search,Andalucía,542.31,22548,2904,14,960.68
+2024-11,SEM | Marca Hocicos Felices,search,Cataluña,541.07,30890,3162,6,705.94
+2024-11,SEM | Marca Hocicos Felices,search,Madrid,477.54,22997,2528,6,174.03
+2024-11,SEM | Marca Hocicos Felices,search,C. Valenciana,309.05,13849,1661,6,131.01
+2024-11,SEM | Marca Hocicos Felices,search,Galicia,74.3,3145,426,6,435.5
+2024-11,SEM | Marca Hocicos Felices,search,Castilla y León,129.59,6142,778,0,0.0
+2024-11,SEM | Marca Hocicos Felices,search,País Vasco,127.56,6340,673,0,0.0
+2024-11,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,108.45,5853,642,6,392.67
+2024-11,SEM | Marca Hocicos Felices,search,Canarias,102.71,4738,581,0,0.0
+2024-11,SEM | Marca Hocicos Felices,search,Murcia,92.42,4536,495,0,0.0
+2024-11,SEM | Marca Hocicos Felices,search,Aragón,70.36,3299,384,7,250.13
+2024-11,SEM | Marca Hocicos Felices,search,Asturias,35.02,2008,215,0,0.0
+2024-11,SEM | Marca Hocicos Felices,search,Resto,183.36,6906,952,0,0.0
+2024-11,Social | Meta Ads (Instagram/Facebook),social,Andalucía,2082.93,473968,4606,50,2259.95
+2024-11,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1908.43,334427,4213,20,620.78
+2024-11,Social | Meta Ads (Instagram/Facebook),social,Madrid,1782.65,356588,4063,59,2689.44
+2024-11,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1272.13,256637,2831,6,343.36
+2024-11,Social | Meta Ads (Instagram/Facebook),social,Galicia,690.01,168115,1817,24,1812.51
+2024-11,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,566.57,101454,1254,0,0.0
+2024-11,Social | Meta Ads (Instagram/Facebook),social,País Vasco,536.65,120427,1168,7,161.41
+2024-11,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,487.32,108785,1086,20,644.39
+2024-11,Social | Meta Ads (Instagram/Facebook),social,Canarias,534.32,127749,1224,14,1074.72
+2024-11,Social | Meta Ads (Instagram/Facebook),social,Murcia,405.24,79310,930,6,104.97
+2024-11,Social | Meta Ads (Instagram/Facebook),social,Aragón,343.18,63659,756,7,385.56
+2024-11,Social | Meta Ads (Instagram/Facebook),social,Asturias,248.02,61559,612,7,617.24
+2024-11,Social | Meta Ads (Instagram/Facebook),social,Resto,925.41,212584,2040,12,385.04
+2024-11,Afiliados | Comparadores y blogs,afiliacion,Andalucía,0.0,0,0,0,0.0
+2024-11,Afiliados | Comparadores y blogs,afiliacion,Cataluña,396.0,33100,662,18,1048.87
+2024-11,Afiliados | Comparadores y blogs,afiliacion,Madrid,1078.0,97600,1952,49,1521.75
+2024-11,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,0.0,0,0,0,0.0
+2024-11,Afiliados | Comparadores y blogs,afiliacion,Galicia,440.0,25350,507,20,1659.15
+2024-11,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,0.0,0,0,0,0.0
+2024-11,Afiliados | Comparadores y blogs,afiliacion,País Vasco,132.0,11200,224,6,391.34
+2024-11,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,132.0,10150,203,6,173.42
+2024-11,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2024-11,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2024-11,Afiliados | Comparadores y blogs,afiliacion,Aragón,132.0,8200,164,6,100.17
+2024-11,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2024-11,Afiliados | Comparadores y blogs,afiliacion,Resto,286.0,24500,490,13,488.69
+2024-11,Display | Programática,display,Andalucía,918.41,1284226,2939,27,1148.41
+2024-11,Display | Programática,display,Cataluña,816.89,1368159,2575,21,887.4
+2024-11,Display | Programática,display,Madrid,670.61,900475,2043,22,902.58
+2024-11,Display | Programática,display,C. Valenciana,533.72,805013,1815,11,446.2
+2024-11,Display | Programática,display,Galicia,283.88,395979,895,13,589.06
+2024-11,Display | Programática,display,Castilla y León,228.86,408421,753,4,167.63
+2024-11,Display | Programática,display,País Vasco,226.35,346585,719,9,362.03
+2024-11,Display | Programática,display,Castilla-La Mancha,215.82,384870,668,8,342.27
+2024-11,Display | Programática,display,Canarias,217.02,424941,743,5,216.35
+2024-11,Display | Programática,display,Murcia,148.87,243463,515,4,169.61
+2024-11,Display | Programática,display,Aragón,124.7,247647,449,6,244.71
+2024-11,Display | Programática,display,Asturias,99.78,146993,328,1,44.09
+2024-11,Display | Programática,display,Resto,377.32,676608,1179,10,450.74
+2024-12,SEM | Pienso perro y gato (genérico),search,Andalucía,4322.63,98857,4153,37,2171.65
+2024-12,SEM | Pienso perro y gato (genérico),search,Cataluña,4361.18,124596,5029,6,235.3
+2024-12,SEM | Pienso perro y gato (genérico),search,Madrid,4565.58,120730,4773,35,1624.26
+2024-12,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2665.66,55406,2678,44,1379.39
+2024-12,SEM | Pienso perro y gato (genérico),search,Galicia,608.98,15704,613,34,2971.76
+2024-12,SEM | Pienso perro y gato (genérico),search,Castilla y León,1169.97,23094,1139,13,350.25
+2024-12,SEM | Pienso perro y gato (genérico),search,País Vasco,1087.96,24300,1046,21,838.02
+2024-12,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,1023.91,24767,1192,0,0.0
+2024-12,SEM | Pienso perro y gato (genérico),search,Canarias,879.89,18003,848,14,1132.56
+2024-12,SEM | Pienso perro y gato (genérico),search,Murcia,803.2,22365,886,0,0.0
+2024-12,SEM | Pienso perro y gato (genérico),search,Aragón,647.97,18867,723,12,293.11
+2024-12,SEM | Pienso perro y gato (genérico),search,Asturias,317.63,6552,317,7,250.16
+2024-12,SEM | Pienso perro y gato (genérico),search,Resto,1693.27,45387,1742,14,1655.67
+2024-12,SEM | Dietético y sensible (nicho),search,Andalucía,714.19,24979,1917,6,261.18
+2024-12,SEM | Dietético y sensible (nicho),search,Cataluña,635.72,26979,1700,7,208.18
+2024-12,SEM | Dietético y sensible (nicho),search,Madrid,603.92,28216,1729,0,0.0
+2024-12,SEM | Dietético y sensible (nicho),search,C. Valenciana,416.34,12900,1000,0,0.0
+2024-12,SEM | Dietético y sensible (nicho),search,Galicia,98.35,3452,242,0,0.0
+2024-12,SEM | Dietético y sensible (nicho),search,Castilla y León,156.21,4953,389,0,0.0
+2024-12,SEM | Dietético y sensible (nicho),search,País Vasco,185.08,7721,504,0,0.0
+2024-12,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,138.58,5761,389,0,0.0
+2024-12,SEM | Dietético y sensible (nicho),search,Canarias,144.1,5186,346,0,0.0
+2024-12,SEM | Dietético y sensible (nicho),search,Murcia,118.1,5441,341,0,0.0
+2024-12,SEM | Dietético y sensible (nicho),search,Aragón,97.27,4168,282,6,303.77
+2024-12,SEM | Dietético y sensible (nicho),search,Asturias,45.81,1513,116,7,394.31
+2024-12,SEM | Dietético y sensible (nicho),search,Resto,232.45,9507,647,6,119.63
+2024-12,SEM | Accesorios,search,Andalucía,1382.83,88307,2739,0,0.0
+2024-12,SEM | Accesorios,search,Cataluña,1283.5,59120,2347,0,0.0
+2024-12,SEM | Accesorios,search,Madrid,1233.04,51967,2089,6,84.62
+2024-12,SEM | Accesorios,search,C. Valenciana,839.14,40818,1413,0,0.0
+2024-12,SEM | Accesorios,search,Galicia,203.69,10201,344,0,0.0
+2024-12,SEM | Accesorios,search,Castilla y León,347.52,16406,622,0,0.0
+2024-12,SEM | Accesorios,search,País Vasco,327.9,18375,557,0,0.0
+2024-12,SEM | Accesorios,search,Castilla-La Mancha,293.2,14741,590,0,0.0
+2024-12,SEM | Accesorios,search,Canarias,258.96,13350,441,0,0.0
+2024-12,SEM | Accesorios,search,Murcia,224.54,10863,411,0,0.0
+2024-12,SEM | Accesorios,search,Aragón,188.19,8881,312,0,0.0
+2024-12,SEM | Accesorios,search,Asturias,91.48,4601,161,6,774.97
+2024-12,SEM | Accesorios,search,Resto,545.58,27698,1044,6,758.42
+2024-12,SEM | Marca Hocicos Felices,search,Andalucía,481.86,18849,2470,7,570.58
+2024-12,SEM | Marca Hocicos Felices,search,Cataluña,476.93,20747,2431,0,0.0
+2024-12,SEM | Marca Hocicos Felices,search,Madrid,422.64,19899,2368,0,0.0
+2024-12,SEM | Marca Hocicos Felices,search,C. Valenciana,271.3,12422,1391,0,0.0
+2024-12,SEM | Marca Hocicos Felices,search,Galicia,67.48,3120,401,0,0.0
+2024-12,SEM | Marca Hocicos Felices,search,Castilla y León,107.51,4424,560,0,0.0
+2024-12,SEM | Marca Hocicos Felices,search,País Vasco,114.12,6372,693,0,0.0
+2024-12,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,106.68,5915,648,13,736.16
+2024-12,SEM | Marca Hocicos Felices,search,Canarias,89.14,3624,493,0,0.0
+2024-12,SEM | Marca Hocicos Felices,search,Murcia,75.83,3374,385,12,610.16
+2024-12,SEM | Marca Hocicos Felices,search,Aragón,60.37,3398,361,0,0.0
+2024-12,SEM | Marca Hocicos Felices,search,Asturias,32.83,1566,180,7,985.03
+2024-12,SEM | Marca Hocicos Felices,search,Resto,179.02,8751,1000,0,0.0
+2024-12,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1945.3,435054,4381,21,1406.08
+2024-12,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1910.74,395232,4823,26,1708.47
+2024-12,Social | Meta Ads (Instagram/Facebook),social,Madrid,1482.8,284866,3469,12,601.2
+2024-12,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1141.66,248925,2512,20,1033.34
+2024-12,Social | Meta Ads (Instagram/Facebook),social,Galicia,587.59,108939,1296,7,131.59
+2024-12,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,580.01,113665,1301,12,447.26
+2024-12,Social | Meta Ads (Instagram/Facebook),social,País Vasco,536.74,114401,1334,26,1108.17
+2024-12,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,477.03,109611,1175,6,1026.09
+2024-12,Social | Meta Ads (Instagram/Facebook),social,Canarias,470.33,108808,1150,0,0.0
+2024-12,Social | Meta Ads (Instagram/Facebook),social,Murcia,365.64,96458,917,0,0.0
+2024-12,Social | Meta Ads (Instagram/Facebook),social,Aragón,304.26,63429,704,14,551.84
+2024-12,Social | Meta Ads (Instagram/Facebook),social,Asturias,208.58,50319,490,0,0.0
+2024-12,Social | Meta Ads (Instagram/Facebook),social,Resto,827.61,175458,2097,7,521.2
+2024-12,Afiliados | Comparadores y blogs,afiliacion,Andalucía,264.0,20800,416,12,867.89
+2024-12,Afiliados | Comparadores y blogs,afiliacion,Cataluña,396.0,30950,619,18,1389.95
+2024-12,Afiliados | Comparadores y blogs,afiliacion,Madrid,132.0,11250,225,6,201.56
+2024-12,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,0.0,0,0,0,0.0
+2024-12,Afiliados | Comparadores y blogs,afiliacion,Galicia,286.0,25850,517,13,509.85
+2024-12,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,0.0,0,0,0,0.0
+2024-12,Afiliados | Comparadores y blogs,afiliacion,País Vasco,0.0,0,0,0,0.0
+2024-12,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,308.0,19600,392,14,1178.21
+2024-12,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2024-12,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2024-12,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2024-12,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2024-12,Afiliados | Comparadores y blogs,afiliacion,Resto,0.0,0,0,0,0.0
+2024-12,Display | Programática,display,Andalucía,770.6,1258439,2515,16,732.06
+2024-12,Display | Programática,display,Cataluña,719.65,1387981,2429,13,589.78
+2024-12,Display | Programática,display,Madrid,589.2,851345,1854,13,545.98
+2024-12,Display | Programática,display,C. Valenciana,459.98,817112,1427,10,440.05
+2024-12,Display | Programática,display,Galicia,245.75,486556,855,8,343.14
+2024-12,Display | Programática,display,Castilla y León,210.6,333597,646,4,167.17
+2024-12,Display | Programática,display,País Vasco,213.33,353600,778,6,267.84
+2024-12,Display | Programática,display,Castilla-La Mancha,193.53,374488,663,4,171.19
+2024-12,Display | Programática,display,Canarias,198.68,338613,698,1,43.06
+2024-12,Display | Programática,display,Murcia,133.79,245867,457,2,89.84
+2024-12,Display | Programática,display,Aragón,124.61,213576,407,4,174.63
+2024-12,Display | Programática,display,Asturias,89.41,146064,287,3,131.39
+2024-12,Display | Programática,display,Resto,310.72,619245,1106,7,305.65
+2025-01,SEM | Pienso perro y gato (genérico),search,Andalucía,3868.21,94141,3910,14,686.6
+2025-01,SEM | Pienso perro y gato (genérico),search,Cataluña,3818.26,80078,4125,52,2241.78
+2025-01,SEM | Pienso perro y gato (genérico),search,Madrid,3619.8,96805,3954,45,2195.82
+2025-01,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2319.66,52232,2666,25,1150.79
+2025-01,SEM | Pienso perro y gato (genérico),search,Galicia,577.43,11877,571,27,1379.86
+2025-01,SEM | Pienso perro y gato (genérico),search,Castilla y León,1034.97,20396,1044,14,831.63
+2025-01,SEM | Pienso perro y gato (genérico),search,País Vasco,1077.91,24751,1186,37,1747.42
+2025-01,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,837.69,17578,892,6,327.24
+2025-01,SEM | Pienso perro y gato (genérico),search,Canarias,884.0,19316,879,6,507.67
+2025-01,SEM | Pienso perro y gato (genérico),search,Murcia,717.82,13370,691,0,0.0
+2025-01,SEM | Pienso perro y gato (genérico),search,Aragón,540.17,12177,531,0,0.0
+2025-01,SEM | Pienso perro y gato (genérico),search,Asturias,270.64,6848,295,7,304.57
+2025-01,SEM | Pienso perro y gato (genérico),search,Resto,1404.43,34806,1457,19,942.72
+2025-01,SEM | Dietético y sensible (nicho),search,Andalucía,572.62,23283,1433,13,674.85
+2025-01,SEM | Dietético y sensible (nicho),search,Cataluña,625.5,22544,1506,12,853.98
+2025-01,SEM | Dietético y sensible (nicho),search,Madrid,581.75,25467,1620,0,0.0
+2025-01,SEM | Dietético y sensible (nicho),search,C. Valenciana,371.79,14945,1019,7,149.39
+2025-01,SEM | Dietético y sensible (nicho),search,Galicia,84.38,3432,228,14,783.69
+2025-01,SEM | Dietético y sensible (nicho),search,Castilla y León,157.68,5570,444,0,0.0
+2025-01,SEM | Dietético y sensible (nicho),search,País Vasco,159.42,5997,412,6,362.83
+2025-01,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,133.91,6249,384,0,0.0
+2025-01,SEM | Dietético y sensible (nicho),search,Canarias,134.74,5567,341,0,0.0
+2025-01,SEM | Dietético y sensible (nicho),search,Murcia,100.8,3746,269,0,0.0
+2025-01,SEM | Dietético y sensible (nicho),search,Aragón,90.79,3377,229,0,0.0
+2025-01,SEM | Dietético y sensible (nicho),search,Asturias,44.63,1598,109,6,344.66
+2025-01,SEM | Dietético y sensible (nicho),search,Resto,228.95,8615,624,0,0.0
+2025-01,SEM | Accesorios,search,Andalucía,1230.67,51608,2072,0,0.0
+2025-01,SEM | Accesorios,search,Cataluña,1347.95,66490,2394,0,0.0
+2025-01,SEM | Accesorios,search,Madrid,1128.52,51152,1897,6,771.36
+2025-01,SEM | Accesorios,search,C. Valenciana,735.03,35190,1341,12,235.25
+2025-01,SEM | Accesorios,search,Galicia,167.37,8221,314,0,0.0
+2025-01,SEM | Accesorios,search,Castilla y León,310.51,15630,606,0,0.0
+2025-01,SEM | Accesorios,search,País Vasco,324.59,15596,624,0,0.0
+2025-01,SEM | Accesorios,search,Castilla-La Mancha,265.68,12414,466,0,0.0
+2025-01,SEM | Accesorios,search,Canarias,249.78,13296,491,0,0.0
+2025-01,SEM | Accesorios,search,Murcia,219.12,9152,364,0,0.0
+2025-01,SEM | Accesorios,search,Aragón,183.27,9549,344,0,0.0
+2025-01,SEM | Accesorios,search,Asturias,90.1,4159,159,0,0.0
+2025-01,SEM | Accesorios,search,Resto,498.88,30933,970,0,0.0
+2025-01,SEM | Marca Hocicos Felices,search,Andalucía,447.79,19063,2508,6,341.37
+2025-01,SEM | Marca Hocicos Felices,search,Cataluña,448.83,21988,2399,13,287.94
+2025-01,SEM | Marca Hocicos Felices,search,Madrid,405.38,17936,2177,0,0.0
+2025-01,SEM | Marca Hocicos Felices,search,C. Valenciana,247.61,9679,1253,0,0.0
+2025-01,SEM | Marca Hocicos Felices,search,Galicia,63.48,2798,345,0,0.0
+2025-01,SEM | Marca Hocicos Felices,search,Castilla y León,102.4,4080,527,6,646.47
+2025-01,SEM | Marca Hocicos Felices,search,País Vasco,111.38,6055,643,0,0.0
+2025-01,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,93.13,5396,556,7,482.85
+2025-01,SEM | Marca Hocicos Felices,search,Canarias,87.21,4029,471,0,0.0
+2025-01,SEM | Marca Hocicos Felices,search,Murcia,69.54,3198,394,0,0.0
+2025-01,SEM | Marca Hocicos Felices,search,Aragón,59.32,2583,317,6,437.66
+2025-01,SEM | Marca Hocicos Felices,search,Asturias,30.14,1363,176,0,0.0
+2025-01,SEM | Marca Hocicos Felices,search,Resto,164.12,9686,1001,0,0.0
+2025-01,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1690.94,376381,4096,35,1085.35
+2025-01,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1686.05,395213,4273,35,2079.14
+2025-01,Social | Meta Ads (Instagram/Facebook),social,Madrid,1518.54,267586,3348,7,549.26
+2025-01,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1112.57,228621,2698,21,1594.18
+2025-01,Social | Meta Ads (Instagram/Facebook),social,Galicia,537.74,109869,1369,20,1530.99
+2025-01,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,489.97,104344,1137,18,1075.12
+2025-01,Social | Meta Ads (Instagram/Facebook),social,País Vasco,488.47,109142,1067,7,236.23
+2025-01,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,469.29,88379,1063,0,0.0
+2025-01,Social | Meta Ads (Instagram/Facebook),social,Canarias,458.35,99449,1064,0,0.0
+2025-01,Social | Meta Ads (Instagram/Facebook),social,Murcia,297.7,60606,729,0,0.0
+2025-01,Social | Meta Ads (Instagram/Facebook),social,Aragón,291.5,56052,685,0,0.0
+2025-01,Social | Meta Ads (Instagram/Facebook),social,Asturias,201.87,47160,500,6,219.95
+2025-01,Social | Meta Ads (Instagram/Facebook),social,Resto,686.0,159640,1703,12,596.51
+2025-01,Afiliados | Comparadores y blogs,afiliacion,Andalucía,946.0,78300,1566,43,2670.51
+2025-01,Afiliados | Comparadores y blogs,afiliacion,Cataluña,374.0,25900,518,17,595.28
+2025-01,Afiliados | Comparadores y blogs,afiliacion,Madrid,132.0,9550,191,6,1192.64
+2025-01,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,0.0,0,0,0,0.0
+2025-01,Afiliados | Comparadores y blogs,afiliacion,Galicia,0.0,0,0,0,0.0
+2025-01,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,264.0,16500,330,12,727.99
+2025-01,Afiliados | Comparadores y blogs,afiliacion,País Vasco,132.0,7900,158,6,189.64
+2025-01,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,0.0,0,0,0,0.0
+2025-01,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2025-01,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2025-01,Afiliados | Comparadores y blogs,afiliacion,Aragón,154.0,13750,275,7,660.88
+2025-01,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2025-01,Afiliados | Comparadores y blogs,afiliacion,Resto,418.0,25100,502,19,1012.02
+2025-01,Display | Programática,display,Andalucía,751.48,1056426,2303,23,942.96
+2025-01,Display | Programática,display,Cataluña,605.78,1073649,2080,23,1006.43
+2025-01,Display | Programática,display,Madrid,610.53,916917,1913,10,453.53
+2025-01,Display | Programática,display,C. Valenciana,445.4,865459,1550,10,400.79
+2025-01,Display | Programática,display,Galicia,241.51,409773,795,10,401.01
+2025-01,Display | Programática,display,Castilla y León,190.79,281775,604,6,244.75
+2025-01,Display | Programática,display,País Vasco,185.72,302805,612,8,325.94
+2025-01,Display | Programática,display,Castilla-La Mancha,177.86,247291,567,2,81.63
+2025-01,Display | Programática,display,Canarias,196.16,295969,659,2,89.46
+2025-01,Display | Programática,display,Murcia,127.6,254712,448,2,83.1
+2025-01,Display | Programática,display,Aragón,116.9,167106,359,3,120.12
+2025-01,Display | Programática,display,Asturias,87.96,121530,272,5,225.66
+2025-01,Display | Programática,display,Resto,279.62,481065,903,6,269.67
+2025-02,SEM | Pienso perro y gato (genérico),search,Andalucía,3556.14,68489,3495,43,1537.13
+2025-02,SEM | Pienso perro y gato (genérico),search,Cataluña,4070.23,100832,3992,55,3053.03
+2025-02,SEM | Pienso perro y gato (genérico),search,Madrid,3421.2,87586,3875,34,1561.7
+2025-02,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2132.54,47295,2404,0,0.0
+2025-02,SEM | Pienso perro y gato (genérico),search,Galicia,578.16,13478,630,14,455.84
+2025-02,SEM | Pienso perro y gato (genérico),search,Castilla y León,949.61,20190,971,7,405.12
+2025-02,SEM | Pienso perro y gato (genérico),search,País Vasco,955.65,20422,927,0,0.0
+2025-02,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,872.48,23047,917,6,141.67
+2025-02,SEM | Pienso perro y gato (genérico),search,Canarias,761.97,17745,738,12,670.36
+2025-02,SEM | Pienso perro y gato (genérico),search,Murcia,712.95,15962,813,7,277.49
+2025-02,SEM | Pienso perro y gato (genérico),search,Aragón,513.03,12467,576,0,0.0
+2025-02,SEM | Pienso perro y gato (genérico),search,Asturias,279.41,6807,278,7,345.33
+2025-02,SEM | Pienso perro y gato (genérico),search,Resto,1338.3,33717,1321,0,0.0
+2025-02,SEM | Dietético y sensible (nicho),search,Andalucía,545.99,24318,1566,0,0.0
+2025-02,SEM | Dietético y sensible (nicho),search,Cataluña,574.49,22161,1472,14,396.63
+2025-02,SEM | Dietético y sensible (nicho),search,Madrid,569.14,22306,1585,12,935.12
+2025-02,SEM | Dietético y sensible (nicho),search,C. Valenciana,377.91,15032,953,14,609.47
+2025-02,SEM | Dietético y sensible (nicho),search,Galicia,76.16,2458,184,13,880.82
+2025-02,SEM | Dietético y sensible (nicho),search,Castilla y León,140.82,4882,384,0,0.0
+2025-02,SEM | Dietético y sensible (nicho),search,País Vasco,143.85,4832,379,0,0.0
+2025-02,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,132.21,4873,344,6,626.56
+2025-02,SEM | Dietético y sensible (nicho),search,Canarias,116.79,4399,318,0,0.0
+2025-02,SEM | Dietético y sensible (nicho),search,Murcia,100.02,3755,274,0,0.0
+2025-02,SEM | Dietético y sensible (nicho),search,Aragón,84.18,3441,218,0,0.0
+2025-02,SEM | Dietético y sensible (nicho),search,Asturias,37.52,1616,99,0,0.0
+2025-02,SEM | Dietético y sensible (nicho),search,Resto,208.22,8428,599,6,402.35
+2025-02,SEM | Accesorios,search,Andalucía,1140.34,65054,2121,6,87.83
+2025-02,SEM | Accesorios,search,Cataluña,1240.07,73450,2437,14,457.29
+2025-02,SEM | Accesorios,search,Madrid,1056.77,61292,2022,0,0.0
+2025-02,SEM | Accesorios,search,C. Valenciana,669.76,33530,1333,0,0.0
+2025-02,SEM | Accesorios,search,Galicia,177.0,10563,356,0,0.0
+2025-02,SEM | Accesorios,search,Castilla y León,286.67,16301,527,0,0.0
+2025-02,SEM | Accesorios,search,País Vasco,319.11,18000,538,0,0.0
+2025-02,SEM | Accesorios,search,Castilla-La Mancha,253.44,12247,419,0,0.0
+2025-02,SEM | Accesorios,search,Canarias,232.48,12378,468,0,0.0
+2025-02,SEM | Accesorios,search,Murcia,203.16,8450,339,0,0.0
+2025-02,SEM | Accesorios,search,Aragón,166.07,9179,315,0,0.0
+2025-02,SEM | Accesorios,search,Asturias,82.76,4110,159,0,0.0
+2025-02,SEM | Accesorios,search,Resto,459.1,23481,773,0,0.0
+2025-02,SEM | Marca Hocicos Felices,search,Andalucía,396.4,16329,2149,0,0.0
+2025-02,SEM | Marca Hocicos Felices,search,Cataluña,401.85,21023,2440,12,644.74
+2025-02,SEM | Marca Hocicos Felices,search,Madrid,373.05,17144,2132,6,588.91
+2025-02,SEM | Marca Hocicos Felices,search,C. Valenciana,235.46,12767,1447,7,407.94
+2025-02,SEM | Marca Hocicos Felices,search,Galicia,52.51,2074,266,0,0.0
+2025-02,SEM | Marca Hocicos Felices,search,Castilla y León,99.01,5352,585,0,0.0
+2025-02,SEM | Marca Hocicos Felices,search,País Vasco,103.14,5140,612,6,228.7
+2025-02,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,87.87,3838,470,0,0.0
+2025-02,SEM | Marca Hocicos Felices,search,Canarias,86.86,3735,493,0,0.0
+2025-02,SEM | Marca Hocicos Felices,search,Murcia,75.25,3785,419,0,0.0
+2025-02,SEM | Marca Hocicos Felices,search,Aragón,54.95,2674,304,0,0.0
+2025-02,SEM | Marca Hocicos Felices,search,Asturias,29.47,1672,176,0,0.0
+2025-02,SEM | Marca Hocicos Felices,search,Resto,155.88,8734,909,0,0.0
+2025-02,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1773.4,403447,4088,13,326.12
+2025-02,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1632.68,311762,3645,30,2289.23
+2025-02,Social | Meta Ads (Instagram/Facebook),social,Madrid,1314.17,242780,3050,36,1674.45
+2025-02,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1057.77,258184,2729,6,220.12
+2025-02,Social | Meta Ads (Instagram/Facebook),social,Galicia,514.51,101195,1142,7,227.63
+2025-02,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,500.54,100585,1086,0,0.0
+2025-02,Social | Meta Ads (Instagram/Facebook),social,País Vasco,424.61,95227,933,12,426.56
+2025-02,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,390.66,93982,993,0,0.0
+2025-02,Social | Meta Ads (Instagram/Facebook),social,Canarias,410.91,101424,960,6,477.47
+2025-02,Social | Meta Ads (Instagram/Facebook),social,Murcia,316.52,71672,765,0,0.0
+2025-02,Social | Meta Ads (Instagram/Facebook),social,Aragón,267.35,50496,588,0,0.0
+2025-02,Social | Meta Ads (Instagram/Facebook),social,Asturias,206.9,42123,469,0,0.0
+2025-02,Social | Meta Ads (Instagram/Facebook),social,Resto,653.23,176989,1699,7,167.93
+2025-02,Afiliados | Comparadores y blogs,afiliacion,Andalucía,132.0,8100,162,6,606.02
+2025-02,Afiliados | Comparadores y blogs,afiliacion,Cataluña,286.0,23950,479,13,699.03
+2025-02,Afiliados | Comparadores y blogs,afiliacion,Madrid,462.0,39950,799,21,1964.39
+2025-02,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,132.0,9150,183,6,167.78
+2025-02,Afiliados | Comparadores y blogs,afiliacion,Galicia,264.0,20550,411,12,1209.5
+2025-02,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,0.0,0,0,0,0.0
+2025-02,Afiliados | Comparadores y blogs,afiliacion,País Vasco,0.0,0,0,0,0.0
+2025-02,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,154.0,12250,245,7,225.86
+2025-02,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2025-02,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2025-02,Afiliados | Comparadores y blogs,afiliacion,Aragón,154.0,13500,270,7,158.93
+2025-02,Afiliados | Comparadores y blogs,afiliacion,Asturias,154.0,12350,247,7,277.82
+2025-02,Afiliados | Comparadores y blogs,afiliacion,Resto,132.0,9000,180,6,326.01
+2025-02,Display | Programática,display,Andalucía,640.93,887079,2024,10,404.21
+2025-02,Display | Programática,display,Cataluña,587.89,975073,2085,17,687.26
+2025-02,Display | Programática,display,Madrid,549.72,848601,1779,15,672.34
+2025-02,Display | Programática,display,C. Valenciana,432.01,912928,1552,6,270.92
+2025-02,Display | Programática,display,Galicia,224.35,425098,757,9,395.93
+2025-02,Display | Programática,display,Castilla y León,194.15,316698,604,3,123.3
+2025-02,Display | Programática,display,País Vasco,183.51,317299,600,3,124.37
+2025-02,Display | Programática,display,Castilla-La Mancha,175.81,311449,574,4,164.84
+2025-02,Display | Programática,display,Canarias,171.42,309845,612,3,131.43
+2025-02,Display | Programática,display,Murcia,115.29,194870,421,1,42.42
+2025-02,Display | Programática,display,Aragón,103.11,157598,340,1,44.63
+2025-02,Display | Programática,display,Asturias,84.33,123117,278,2,80.23
+2025-02,Display | Programática,display,Resto,267.24,409647,812,5,211.6
+2025-03,SEM | Pienso perro y gato (genérico),search,Andalucía,4019.09,102213,4439,57,2894.07
+2025-03,SEM | Pienso perro y gato (genérico),search,Cataluña,4292.83,111595,4888,29,646.73
+2025-03,SEM | Pienso perro y gato (genérico),search,Madrid,4164.58,109244,4191,33,1330.84
+2025-03,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2533.56,74352,2944,14,710.4
+2025-03,SEM | Pienso perro y gato (genérico),search,Galicia,606.51,16466,704,19,1740.48
+2025-03,SEM | Pienso perro y gato (genérico),search,Castilla y León,1010.29,19864,997,20,1608.55
+2025-03,SEM | Pienso perro y gato (genérico),search,País Vasco,1131.46,25156,1257,6,160.29
+2025-03,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,951.88,18664,944,6,229.21
+2025-03,SEM | Pienso perro y gato (genérico),search,Canarias,772.01,20197,884,0,0.0
+2025-03,SEM | Pienso perro y gato (genérico),search,Murcia,738.43,16830,856,0,0.0
+2025-03,SEM | Pienso perro y gato (genérico),search,Aragón,522.81,14574,574,6,854.54
+2025-03,SEM | Pienso perro y gato (genérico),search,Asturias,296.07,7315,319,7,170.14
+2025-03,SEM | Pienso perro y gato (genérico),search,Resto,1457.46,32562,1440,12,463.36
+2025-03,SEM | Dietético y sensible (nicho),search,Andalucía,569.81,22574,1536,27,1276.85
+2025-03,SEM | Dietético y sensible (nicho),search,Cataluña,633.88,25390,1722,18,1225.99
+2025-03,SEM | Dietético y sensible (nicho),search,Madrid,615.16,24365,1544,14,731.08
+2025-03,SEM | Dietético y sensible (nicho),search,C. Valenciana,398.68,14382,1122,6,603.03
+2025-03,SEM | Dietético y sensible (nicho),search,Galicia,82.46,2978,208,7,159.95
+2025-03,SEM | Dietético y sensible (nicho),search,Castilla y León,163.81,7037,430,12,1080.81
+2025-03,SEM | Dietético y sensible (nicho),search,País Vasco,166.58,5649,412,0,0.0
+2025-03,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,139.85,5277,371,7,377.9
+2025-03,SEM | Dietético y sensible (nicho),search,Canarias,117.85,4261,306,0,0.0
+2025-03,SEM | Dietético y sensible (nicho),search,Murcia,111.52,4428,320,7,615.32
+2025-03,SEM | Dietético y sensible (nicho),search,Aragón,90.88,4266,262,0,0.0
+2025-03,SEM | Dietético y sensible (nicho),search,Asturias,39.7,1861,115,0,0.0
+2025-03,SEM | Dietético y sensible (nicho),search,Resto,243.57,8645,620,0,0.0
+2025-03,SEM | Accesorios,search,Andalucía,1221.78,62479,2027,0,0.0
+2025-03,SEM | Accesorios,search,Cataluña,1274.05,62226,2445,12,602.2
+2025-03,SEM | Accesorios,search,Madrid,1184.51,62760,2361,0,0.0
+2025-03,SEM | Accesorios,search,C. Valenciana,700.76,33593,1307,6,201.94
+2025-03,SEM | Accesorios,search,Galicia,172.92,7760,286,7,155.71
+2025-03,SEM | Accesorios,search,Castilla y León,325.26,15989,637,0,0.0
+2025-03,SEM | Accesorios,search,País Vasco,310.05,14799,547,0,0.0
+2025-03,SEM | Accesorios,search,Castilla-La Mancha,256.84,13444,469,0,0.0
+2025-03,SEM | Accesorios,search,Canarias,273.39,15259,538,0,0.0
+2025-03,SEM | Accesorios,search,Murcia,208.82,10852,396,0,0.0
+2025-03,SEM | Accesorios,search,Aragón,179.78,10815,329,0,0.0
+2025-03,SEM | Accesorios,search,Asturias,83.12,3950,154,0,0.0
+2025-03,SEM | Accesorios,search,Resto,478.12,26242,877,6,115.01
+2025-03,SEM | Marca Hocicos Felices,search,Andalucía,435.12,18952,2224,12,246.97
+2025-03,SEM | Marca Hocicos Felices,search,Cataluña,396.83,16714,2226,0,0.0
+2025-03,SEM | Marca Hocicos Felices,search,Madrid,406.5,19430,2502,6,377.77
+2025-03,SEM | Marca Hocicos Felices,search,C. Valenciana,255.5,12480,1317,0,0.0
+2025-03,SEM | Marca Hocicos Felices,search,Galicia,59.93,2578,306,0,0.0
+2025-03,SEM | Marca Hocicos Felices,search,Castilla y León,102.25,4598,588,0,0.0
+2025-03,SEM | Marca Hocicos Felices,search,País Vasco,114.82,5344,599,0,0.0
+2025-03,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,87.9,3844,486,7,273.94
+2025-03,SEM | Marca Hocicos Felices,search,Canarias,81.5,4496,461,0,0.0
+2025-03,SEM | Marca Hocicos Felices,search,Murcia,70.37,3655,394,0,0.0
+2025-03,SEM | Marca Hocicos Felices,search,Aragón,59.5,2281,301,0,0.0
+2025-03,SEM | Marca Hocicos Felices,search,Asturias,31.63,1424,184,0,0.0
+2025-03,SEM | Marca Hocicos Felices,search,Resto,158.7,8000,898,0,0.0
+2025-03,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1788.04,377922,3975,12,556.51
+2025-03,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1602.23,359869,4071,20,775.2
+2025-03,Social | Meta Ads (Instagram/Facebook),social,Madrid,1507.67,295754,3723,12,511.55
+2025-03,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1095.62,300223,2852,27,1136.12
+2025-03,Social | Meta Ads (Instagram/Facebook),social,Galicia,552.61,119506,1317,12,359.4
+2025-03,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,510.14,118216,1228,7,163.96
+2025-03,Social | Meta Ads (Instagram/Facebook),social,País Vasco,482.73,104438,1162,0,0.0
+2025-03,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,459.67,96521,1081,7,615.77
+2025-03,Social | Meta Ads (Instagram/Facebook),social,Canarias,473.24,106486,1100,0,0.0
+2025-03,Social | Meta Ads (Instagram/Facebook),social,Murcia,305.2,58117,677,0,0.0
+2025-03,Social | Meta Ads (Instagram/Facebook),social,Aragón,268.74,48937,588,0,0.0
+2025-03,Social | Meta Ads (Instagram/Facebook),social,Asturias,212.18,48105,468,0,0.0
+2025-03,Social | Meta Ads (Instagram/Facebook),social,Resto,683.63,141567,1570,13,681.81
+2025-03,Afiliados | Comparadores y blogs,afiliacion,Andalucía,572.0,41600,832,26,1435.81
+2025-03,Afiliados | Comparadores y blogs,afiliacion,Cataluña,154.0,9200,184,7,385.73
+2025-03,Afiliados | Comparadores y blogs,afiliacion,Madrid,550.0,43750,875,25,1615.59
+2025-03,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,286.0,25900,518,13,489.1
+2025-03,Afiliados | Comparadores y blogs,afiliacion,Galicia,0.0,0,0,0,0.0
+2025-03,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,264.0,18100,362,12,612.37
+2025-03,Afiliados | Comparadores y blogs,afiliacion,País Vasco,264.0,15100,302,12,308.1
+2025-03,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,154.0,9000,180,7,373.97
+2025-03,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2025-03,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2025-03,Afiliados | Comparadores y blogs,afiliacion,Aragón,154.0,9200,184,7,218.05
+2025-03,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2025-03,Afiliados | Comparadores y blogs,afiliacion,Resto,308.0,21300,426,14,889.93
+2025-03,Display | Programática,display,Andalucía,685.26,1148033,2433,22,917.74
+2025-03,Display | Programática,display,Cataluña,695.19,967238,2130,15,639.03
+2025-03,Display | Programática,display,Madrid,590.27,1203247,2151,13,586.29
+2025-03,Display | Programática,display,C. Valenciana,413.47,666302,1298,8,334.55
+2025-03,Display | Programática,display,Galicia,240.93,344059,733,10,418.41
+2025-03,Display | Programática,display,Castilla y León,184.28,315004,676,8,338.45
+2025-03,Display | Programática,display,País Vasco,176.24,371357,645,3,137.81
+2025-03,Display | Programática,display,Castilla-La Mancha,168.02,240569,534,5,220.15
+2025-03,Display | Programática,display,Canarias,169.68,286887,620,1,45.8
+2025-03,Display | Programática,display,Murcia,118.78,198964,431,3,137.88
+2025-03,Display | Programática,display,Aragón,118.37,237664,409,3,136.37
+2025-03,Display | Programática,display,Asturias,79.5,145127,284,1,44.98
+2025-03,Display | Programática,display,Resto,295.53,549615,957,8,335.22
+2025-04,SEM | Pienso perro y gato (genérico),search,Andalucía,4195.35,80347,4119,32,1599.97
+2025-04,SEM | Pienso perro y gato (genérico),search,Cataluña,3991.64,91489,4599,35,2385.18
+2025-04,SEM | Pienso perro y gato (genérico),search,Madrid,3703.67,71294,3613,22,877.35
+2025-04,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2287.34,65458,2598,0,0.0
+2025-04,SEM | Pienso perro y gato (genérico),search,Galicia,558.13,12084,582,13,784.42
+2025-04,SEM | Pienso perro y gato (genérico),search,Castilla y León,986.82,24936,1080,7,406.74
+2025-04,SEM | Pienso perro y gato (genérico),search,País Vasco,1120.42,28089,1116,7,132.89
+2025-04,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,845.19,22507,924,0,0.0
+2025-04,SEM | Pienso perro y gato (genérico),search,Canarias,799.29,19618,831,7,298.51
+2025-04,SEM | Pienso perro y gato (genérico),search,Murcia,734.91,18923,856,0,0.0
+2025-04,SEM | Pienso perro y gato (genérico),search,Aragón,592.62,13752,580,12,692.58
+2025-04,SEM | Pienso perro y gato (genérico),search,Asturias,300.65,6195,290,0,0.0
+2025-04,SEM | Pienso perro y gato (genérico),search,Resto,1400.15,34755,1452,18,1118.21
+2025-04,SEM | Dietético y sensible (nicho),search,Andalucía,618.87,29314,1775,12,987.66
+2025-04,SEM | Dietético y sensible (nicho),search,Cataluña,619.18,20805,1492,21,1708.18
+2025-04,SEM | Dietético y sensible (nicho),search,Madrid,633.12,23620,1802,7,677.09
+2025-04,SEM | Dietético y sensible (nicho),search,C. Valenciana,373.91,14526,1060,0,0.0
+2025-04,SEM | Dietético y sensible (nicho),search,Galicia,88.08,2868,220,12,570.41
+2025-04,SEM | Dietético y sensible (nicho),search,Castilla y León,141.54,5610,387,0,0.0
+2025-04,SEM | Dietético y sensible (nicho),search,País Vasco,153.75,5636,391,0,0.0
+2025-04,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,139.9,5690,385,0,0.0
+2025-04,SEM | Dietético y sensible (nicho),search,Canarias,117.53,3963,285,7,1776.88
+2025-04,SEM | Dietético y sensible (nicho),search,Murcia,105.23,4270,280,0,0.0
+2025-04,SEM | Dietético y sensible (nicho),search,Aragón,86.18,2840,222,0,0.0
+2025-04,SEM | Dietético y sensible (nicho),search,Asturias,45.52,1910,128,0,0.0
+2025-04,SEM | Dietético y sensible (nicho),search,Resto,217.21,7998,633,6,639.05
+2025-04,SEM | Accesorios,search,Andalucía,1286.24,69423,2302,13,2581.62
+2025-04,SEM | Accesorios,search,Cataluña,1242.01,60271,2079,6,103.96
+2025-04,SEM | Accesorios,search,Madrid,1252.16,70820,2172,0,0.0
+2025-04,SEM | Accesorios,search,C. Valenciana,728.4,30933,1240,0,0.0
+2025-04,SEM | Accesorios,search,Galicia,186.43,9121,360,12,197.17
+2025-04,SEM | Accesorios,search,Castilla y León,297.03,18763,577,0,0.0
+2025-04,SEM | Accesorios,search,País Vasco,332.38,14854,562,14,647.68
+2025-04,SEM | Accesorios,search,Castilla-La Mancha,277.29,13262,488,7,111.07
+2025-04,SEM | Accesorios,search,Canarias,237.14,14405,438,0,0.0
+2025-04,SEM | Accesorios,search,Murcia,209.26,11294,361,0,0.0
+2025-04,SEM | Accesorios,search,Aragón,175.35,10679,352,0,0.0
+2025-04,SEM | Accesorios,search,Asturias,91.7,4221,161,0,0.0
+2025-04,SEM | Accesorios,search,Resto,458.54,26666,916,7,224.97
+2025-04,SEM | Marca Hocicos Felices,search,Andalucía,445.52,18843,2265,0,0.0
+2025-04,SEM | Marca Hocicos Felices,search,Cataluña,388.35,16880,2012,7,680.68
+2025-04,SEM | Marca Hocicos Felices,search,Madrid,409.07,17505,2236,0,0.0
+2025-04,SEM | Marca Hocicos Felices,search,C. Valenciana,259.75,14255,1585,6,224.26
+2025-04,SEM | Marca Hocicos Felices,search,Galicia,62.12,3284,343,0,0.0
+2025-04,SEM | Marca Hocicos Felices,search,Castilla y León,107.45,4484,581,0,0.0
+2025-04,SEM | Marca Hocicos Felices,search,País Vasco,108.39,5712,616,0,0.0
+2025-04,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,89.92,4632,541,0,0.0
+2025-04,SEM | Marca Hocicos Felices,search,Canarias,88.32,3811,446,6,175.7
+2025-04,SEM | Marca Hocicos Felices,search,Murcia,79.19,3298,423,0,0.0
+2025-04,SEM | Marca Hocicos Felices,search,Aragón,59.23,2750,307,0,0.0
+2025-04,SEM | Marca Hocicos Felices,search,Asturias,28.29,1225,157,0,0.0
+2025-04,SEM | Marca Hocicos Felices,search,Resto,144.83,6484,864,0,0.0
+2025-04,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1661.94,389267,4151,28,1046.18
+2025-04,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1531.73,333451,4023,31,1540.53
+2025-04,Social | Meta Ads (Instagram/Facebook),social,Madrid,1407.72,254350,3094,7,383.07
+2025-04,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1033.09,205878,2353,14,503.63
+2025-04,Social | Meta Ads (Instagram/Facebook),social,Galicia,542.32,120785,1213,36,2060.21
+2025-04,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,517.38,102588,1265,0,0.0
+2025-04,Social | Meta Ads (Instagram/Facebook),social,País Vasco,492.19,111364,1082,7,304.34
+2025-04,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,409.18,81593,922,14,1149.12
+2025-04,Social | Meta Ads (Instagram/Facebook),social,Canarias,417.27,102692,1048,0,0.0
+2025-04,Social | Meta Ads (Instagram/Facebook),social,Murcia,289.78,66854,766,0,0.0
+2025-04,Social | Meta Ads (Instagram/Facebook),social,Aragón,260.12,55560,582,0,0.0
+2025-04,Social | Meta Ads (Instagram/Facebook),social,Asturias,203.21,39291,470,21,1411.96
+2025-04,Social | Meta Ads (Instagram/Facebook),social,Resto,734.72,145193,1730,14,584.65
+2025-04,Afiliados | Comparadores y blogs,afiliacion,Andalucía,528.0,30500,610,24,762.25
+2025-04,Afiliados | Comparadores y blogs,afiliacion,Cataluña,264.0,21300,426,12,648.8
+2025-04,Afiliados | Comparadores y blogs,afiliacion,Madrid,374.0,21450,429,17,1069.96
+2025-04,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,0.0,0,0,0,0.0
+2025-04,Afiliados | Comparadores y blogs,afiliacion,Galicia,132.0,8200,164,6,217.4
+2025-04,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,0.0,0,0,0,0.0
+2025-04,Afiliados | Comparadores y blogs,afiliacion,País Vasco,132.0,7550,151,6,164.79
+2025-04,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,154.0,12500,250,7,701.27
+2025-04,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2025-04,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2025-04,Afiliados | Comparadores y blogs,afiliacion,Aragón,132.0,11600,232,6,105.02
+2025-04,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2025-04,Afiliados | Comparadores y blogs,afiliacion,Resto,0.0,0,0,0,0.0
+2025-04,Display | Programática,display,Andalucía,693.36,1239721,2256,17,712.03
+2025-04,Display | Programática,display,Cataluña,696.29,969068,2120,19,784.78
+2025-04,Display | Programática,display,Madrid,582.51,1006092,2110,9,372.2
+2025-04,Display | Programática,display,C. Valenciana,401.0,598591,1216,7,296.85
+2025-04,Display | Programática,display,Galicia,214.47,364623,772,11,504.59
+2025-04,Display | Programática,display,Castilla y León,186.55,316175,644,3,123.0
+2025-04,Display | Programática,display,País Vasco,187.44,280749,569,4,175.2
+2025-04,Display | Programática,display,Castilla-La Mancha,164.48,284801,556,5,212.82
+2025-04,Display | Programática,display,Canarias,180.11,306073,584,2,90.77
+2025-04,Display | Programática,display,Murcia,117.73,202298,391,0,0.0
+2025-04,Display | Programática,display,Aragón,112.47,208923,376,4,173.83
+2025-04,Display | Programática,display,Asturias,81.03,147114,276,3,135.74
+2025-04,Display | Programática,display,Resto,278.61,486556,915,7,310.37
+2025-05,SEM | Pienso perro y gato (genérico),search,Andalucía,3890.32,104521,4208,42,1913.14
+2025-05,SEM | Pienso perro y gato (genérico),search,Cataluña,4018.89,108242,4402,37,2621.83
+2025-05,SEM | Pienso perro y gato (genérico),search,Madrid,4071.52,110400,4264,6,302.69
+2025-05,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2471.4,56163,2776,43,1951.8
+2025-05,SEM | Pienso perro y gato (genérico),search,Galicia,579.95,12287,601,14,356.36
+2025-05,SEM | Pienso perro y gato (genérico),search,Castilla y León,1022.93,25625,1182,19,585.59
+2025-05,SEM | Pienso perro y gato (genérico),search,País Vasco,1042.58,20493,1010,0,0.0
+2025-05,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,853.72,16775,834,14,308.74
+2025-05,SEM | Pienso perro y gato (genérico),search,Canarias,871.3,22630,871,0,0.0
+2025-05,SEM | Pienso perro y gato (genérico),search,Murcia,718.86,15268,756,13,815.14
+2025-05,SEM | Pienso perro y gato (genérico),search,Aragón,590.37,14781,679,12,1004.04
+2025-05,SEM | Pienso perro y gato (genérico),search,Asturias,307.68,7865,359,12,334.36
+2025-05,SEM | Pienso perro y gato (genérico),search,Resto,1567.79,37074,1517,22,953.57
+2025-05,SEM | Dietético y sensible (nicho),search,Andalucía,631.91,19765,1553,0,0.0
+2025-05,SEM | Dietético y sensible (nicho),search,Cataluña,636.75,24030,1545,0,0.0
+2025-05,SEM | Dietético y sensible (nicho),search,Madrid,579.18,18339,1426,13,796.72
+2025-05,SEM | Dietético y sensible (nicho),search,C. Valenciana,374.87,17555,1073,0,0.0
+2025-05,SEM | Dietético y sensible (nicho),search,Galicia,95.12,3541,242,14,1358.03
+2025-05,SEM | Dietético y sensible (nicho),search,Castilla y León,166.08,6457,482,0,0.0
+2025-05,SEM | Dietético y sensible (nicho),search,País Vasco,172.12,5712,415,6,257.0
+2025-05,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,143.4,6046,368,0,0.0
+2025-05,SEM | Dietético y sensible (nicho),search,Canarias,125.55,4306,304,0,0.0
+2025-05,SEM | Dietético y sensible (nicho),search,Murcia,107.27,4412,281,0,0.0
+2025-05,SEM | Dietético y sensible (nicho),search,Aragón,87.16,2776,222,0,0.0
+2025-05,SEM | Dietético y sensible (nicho),search,Asturias,45.77,1579,114,0,0.0
+2025-05,SEM | Dietético y sensible (nicho),search,Resto,216.94,8182,602,6,292.23
+2025-05,SEM | Accesorios,search,Andalucía,1212.85,59340,2129,0,0.0
+2025-05,SEM | Accesorios,search,Cataluña,1258.17,72232,2246,7,686.52
+2025-05,SEM | Accesorios,search,Madrid,1249.34,66687,2103,21,319.62
+2025-05,SEM | Accesorios,search,C. Valenciana,751.58,41474,1416,0,0.0
+2025-05,SEM | Accesorios,search,Galicia,182.68,7955,316,0,0.0
+2025-05,SEM | Accesorios,search,Castilla y León,297.08,13446,538,0,0.0
+2025-05,SEM | Accesorios,search,País Vasco,315.1,16613,585,0,0.0
+2025-05,SEM | Accesorios,search,Castilla-La Mancha,292.56,13947,553,0,0.0
+2025-05,SEM | Accesorios,search,Canarias,253.85,13999,505,0,0.0
+2025-05,SEM | Accesorios,search,Murcia,240.5,12663,437,0,0.0
+2025-05,SEM | Accesorios,search,Aragón,171.74,10111,332,0,0.0
+2025-05,SEM | Accesorios,search,Asturias,83.91,3623,140,0,0.0
+2025-05,SEM | Accesorios,search,Resto,506.41,26222,882,7,83.82
+2025-05,SEM | Marca Hocicos Felices,search,Andalucía,443.19,22249,2629,13,919.94
+2025-05,SEM | Marca Hocicos Felices,search,Cataluña,408.93,19538,2394,12,710.12
+2025-05,SEM | Marca Hocicos Felices,search,Madrid,448.27,20190,2341,29,1776.84
+2025-05,SEM | Marca Hocicos Felices,search,C. Valenciana,247.77,14440,1490,0,0.0
+2025-05,SEM | Marca Hocicos Felices,search,Galicia,63.46,3152,385,12,478.54
+2025-05,SEM | Marca Hocicos Felices,search,Castilla y León,101.88,5059,567,0,0.0
+2025-05,SEM | Marca Hocicos Felices,search,País Vasco,113.25,6261,640,0,0.0
+2025-05,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,97.27,4962,594,0,0.0
+2025-05,SEM | Marca Hocicos Felices,search,Canarias,86.34,4693,488,0,0.0
+2025-05,SEM | Marca Hocicos Felices,search,Murcia,74.49,3272,401,7,732.72
+2025-05,SEM | Marca Hocicos Felices,search,Aragón,58.91,2508,343,0,0.0
+2025-05,SEM | Marca Hocicos Felices,search,Asturias,30.19,1486,181,0,0.0
+2025-05,SEM | Marca Hocicos Felices,search,Resto,163.55,7800,913,0,0.0
+2025-05,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1681.79,347915,3653,29,1235.77
+2025-05,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1730.51,392760,4027,22,1788.47
+2025-05,Social | Meta Ads (Instagram/Facebook),social,Madrid,1563.06,359427,3892,28,850.9
+2025-05,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1174.26,304713,2932,27,1907.62
+2025-05,Social | Meta Ads (Instagram/Facebook),social,Galicia,547.82,107704,1218,14,490.37
+2025-05,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,483.81,98793,1193,21,1180.92
+2025-05,Social | Meta Ads (Instagram/Facebook),social,País Vasco,465.97,91258,1019,0,0.0
+2025-05,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,447.86,89396,1124,0,0.0
+2025-05,Social | Meta Ads (Instagram/Facebook),social,Canarias,434.3,94993,1057,14,1273.83
+2025-05,Social | Meta Ads (Instagram/Facebook),social,Murcia,298.07,70737,673,6,361.84
+2025-05,Social | Meta Ads (Instagram/Facebook),social,Aragón,281.36,55903,612,0,0.0
+2025-05,Social | Meta Ads (Instagram/Facebook),social,Asturias,224.27,53284,504,0,0.0
+2025-05,Social | Meta Ads (Instagram/Facebook),social,Resto,696.09,147699,1673,21,867.05
+2025-05,Afiliados | Comparadores y blogs,afiliacion,Andalucía,286.0,19050,381,13,818.36
+2025-05,Afiliados | Comparadores y blogs,afiliacion,Cataluña,132.0,9100,182,6,505.72
+2025-05,Afiliados | Comparadores y blogs,afiliacion,Madrid,264.0,22750,455,12,596.3
+2025-05,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,154.0,10500,210,7,410.12
+2025-05,Afiliados | Comparadores y blogs,afiliacion,Galicia,132.0,8350,167,6,376.7
+2025-05,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,286.0,21650,433,13,555.4
+2025-05,Afiliados | Comparadores y blogs,afiliacion,País Vasco,0.0,0,0,0,0.0
+2025-05,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,132.0,11450,229,6,204.04
+2025-05,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2025-05,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2025-05,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2025-05,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2025-05,Afiliados | Comparadores y blogs,afiliacion,Resto,572.0,47600,952,26,1231.55
+2025-05,Display | Programática,display,Andalucía,694.55,1269975,2334,14,589.31
+2025-05,Display | Programática,display,Cataluña,706.3,1274968,2482,12,492.26
+2025-05,Display | Programática,display,Madrid,572.49,1016089,1895,16,696.11
+2025-05,Display | Programática,display,C. Valenciana,464.01,930624,1656,14,587.16
+2025-05,Display | Programática,display,Galicia,238.92,412213,828,12,503.27
+2025-05,Display | Programática,display,Castilla y León,215.57,355463,654,10,446.29
+2025-05,Display | Programática,display,País Vasco,180.05,260676,573,3,135.1
+2025-05,Display | Programática,display,Castilla-La Mancha,166.83,282701,573,2,80.8
+2025-05,Display | Programática,display,Canarias,188.56,331153,624,4,175.02
+2025-05,Display | Programática,display,Murcia,127.85,248600,455,5,224.05
+2025-05,Display | Programática,display,Aragón,112.98,185724,386,2,82.8
+2025-05,Display | Programática,display,Asturias,78.79,134321,286,2,87.94
+2025-05,Display | Programática,display,Resto,278.66,410844,873,11,464.46
+2025-06,SEM | Pienso perro y gato (genérico),search,Andalucía,4211.51,103533,4444,49,2680.58
+2025-06,SEM | Pienso perro y gato (genérico),search,Cataluña,3747.93,96173,4375,12,623.82
+2025-06,SEM | Pienso perro y gato (genérico),search,Madrid,3912.95,109254,4455,38,1021.67
+2025-06,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2381.57,57343,2358,21,625.99
+2025-06,SEM | Pienso perro y gato (genérico),search,Galicia,585.14,11787,563,31,1901.51
+2025-06,SEM | Pienso perro y gato (genérico),search,Castilla y León,1016.3,22819,1018,0,0.0
+2025-06,SEM | Pienso perro y gato (genérico),search,País Vasco,1072.86,23378,1040,21,1054.63
+2025-06,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,924.49,22254,911,24,1076.56
+2025-06,SEM | Pienso perro y gato (genérico),search,Canarias,881.36,19116,891,0,0.0
+2025-06,SEM | Pienso perro y gato (genérico),search,Murcia,747.97,19645,815,0,0.0
+2025-06,SEM | Pienso perro y gato (genérico),search,Aragón,556.13,13742,578,6,383.83
+2025-06,SEM | Pienso perro y gato (genérico),search,Asturias,271.78,5658,292,7,271.55
+2025-06,SEM | Pienso perro y gato (genérico),search,Resto,1389.95,32660,1560,7,483.54
+2025-06,SEM | Dietético y sensible (nicho),search,Andalucía,637.02,22869,1650,14,571.49
+2025-06,SEM | Dietético y sensible (nicho),search,Cataluña,589.29,22967,1673,12,1175.72
+2025-06,SEM | Dietético y sensible (nicho),search,Madrid,558.51,22186,1353,6,316.93
+2025-06,SEM | Dietético y sensible (nicho),search,C. Valenciana,396.85,15944,956,7,1141.73
+2025-06,SEM | Dietético y sensible (nicho),search,Galicia,84.12,3991,242,12,1129.71
+2025-06,SEM | Dietético y sensible (nicho),search,Castilla y León,163.45,5880,423,6,842.5
+2025-06,SEM | Dietético y sensible (nicho),search,País Vasco,160.42,6584,444,0,0.0
+2025-06,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,125.9,4502,359,0,0.0
+2025-06,SEM | Dietético y sensible (nicho),search,Canarias,122.7,4788,330,0,0.0
+2025-06,SEM | Dietético y sensible (nicho),search,Murcia,112.12,4023,280,0,0.0
+2025-06,SEM | Dietético y sensible (nicho),search,Aragón,81.22,2844,208,0,0.0
+2025-06,SEM | Dietético y sensible (nicho),search,Asturias,45.6,1944,122,0,0.0
+2025-06,SEM | Dietético y sensible (nicho),search,Resto,244.71,9245,613,0,0.0
+2025-06,SEM | Accesorios,search,Andalucía,1265.92,82694,2492,6,366.66
+2025-06,SEM | Accesorios,search,Cataluña,1330.84,62311,2209,7,483.11
+2025-06,SEM | Accesorios,search,Madrid,1146.1,64187,1947,12,688.19
+2025-06,SEM | Accesorios,search,C. Valenciana,751.82,42739,1470,7,75.55
+2025-06,SEM | Accesorios,search,Galicia,168.12,7405,281,6,171.43
+2025-06,SEM | Accesorios,search,Castilla y León,297.09,14242,530,0,0.0
+2025-06,SEM | Accesorios,search,País Vasco,315.74,15633,579,6,284.8
+2025-06,SEM | Accesorios,search,Castilla-La Mancha,268.76,15169,523,0,0.0
+2025-06,SEM | Accesorios,search,Canarias,259.07,13337,446,0,0.0
+2025-06,SEM | Accesorios,search,Murcia,230.45,13700,436,0,0.0
+2025-06,SEM | Accesorios,search,Aragón,175.98,8426,328,0,0.0
+2025-06,SEM | Accesorios,search,Asturias,90.97,4934,157,0,0.0
+2025-06,SEM | Accesorios,search,Resto,465.46,20749,792,0,0.0
+2025-06,SEM | Marca Hocicos Felices,search,Andalucía,402.89,19489,2336,0,0.0
+2025-06,SEM | Marca Hocicos Felices,search,Cataluña,457.83,18997,2553,0,0.0
+2025-06,SEM | Marca Hocicos Felices,search,Madrid,404.32,19197,2124,7,203.97
+2025-06,SEM | Marca Hocicos Felices,search,C. Valenciana,256.08,14534,1546,0,0.0
+2025-06,SEM | Marca Hocicos Felices,search,Galicia,64.5,3299,374,6,253.85
+2025-06,SEM | Marca Hocicos Felices,search,Castilla y León,97.58,5321,571,0,0.0
+2025-06,SEM | Marca Hocicos Felices,search,País Vasco,110.29,5504,649,0,0.0
+2025-06,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,86.71,4060,496,7,341.64
+2025-06,SEM | Marca Hocicos Felices,search,Canarias,86.09,3724,496,0,0.0
+2025-06,SEM | Marca Hocicos Felices,search,Murcia,77.31,3195,429,0,0.0
+2025-06,SEM | Marca Hocicos Felices,search,Aragón,61.21,2665,320,0,0.0
+2025-06,SEM | Marca Hocicos Felices,search,Asturias,30.39,1418,173,0,0.0
+2025-06,SEM | Marca Hocicos Felices,search,Resto,152.77,7081,794,0,0.0
+2025-06,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1701.8,329206,3829,32,1969.91
+2025-06,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1585.78,371123,3979,67,4674.38
+2025-06,Social | Meta Ads (Instagram/Facebook),social,Madrid,1432.42,346094,3329,38,2322.95
+2025-06,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1130.87,302936,2985,0,0.0
+2025-06,Social | Meta Ads (Instagram/Facebook),social,Galicia,599.54,125940,1563,7,308.3
+2025-06,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,526.52,111960,1252,6,312.95
+2025-06,Social | Meta Ads (Instagram/Facebook),social,País Vasco,492.35,124112,1210,14,352.71
+2025-06,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,437.99,105598,994,14,1406.73
+2025-06,Social | Meta Ads (Instagram/Facebook),social,Canarias,422.21,79525,994,7,138.12
+2025-06,Social | Meta Ads (Instagram/Facebook),social,Murcia,334.89,65085,787,6,316.74
+2025-06,Social | Meta Ads (Instagram/Facebook),social,Aragón,296.46,64444,738,7,528.79
+2025-06,Social | Meta Ads (Instagram/Facebook),social,Asturias,208.47,40947,478,7,398.58
+2025-06,Social | Meta Ads (Instagram/Facebook),social,Resto,737.26,166957,1696,0,0.0
+2025-06,Afiliados | Comparadores y blogs,afiliacion,Andalucía,396.0,27250,545,18,831.74
+2025-06,Afiliados | Comparadores y blogs,afiliacion,Cataluña,396.0,30350,607,18,418.27
+2025-06,Afiliados | Comparadores y blogs,afiliacion,Madrid,0.0,0,0,0,0.0
+2025-06,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,154.0,10850,217,7,259.28
+2025-06,Afiliados | Comparadores y blogs,afiliacion,Galicia,132.0,9050,181,6,196.0
+2025-06,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,154.0,11950,239,7,226.63
+2025-06,Afiliados | Comparadores y blogs,afiliacion,País Vasco,0.0,0,0,0,0.0
+2025-06,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,0.0,0,0,0,0.0
+2025-06,Afiliados | Comparadores y blogs,afiliacion,Canarias,132.0,10700,214,6,298.96
+2025-06,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2025-06,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2025-06,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2025-06,Afiliados | Comparadores y blogs,afiliacion,Resto,0.0,0,0,0,0.0
+2025-06,Display | Programática,display,Andalucía,761.62,1135099,2491,19,861.63
+2025-06,Display | Programática,display,Cataluña,672.31,1168192,2206,21,906.2
+2025-06,Display | Programática,display,Madrid,598.72,819580,1860,15,636.27
+2025-06,Display | Programática,display,C. Valenciana,412.1,724123,1400,8,324.23
+2025-06,Display | Programática,display,Galicia,219.99,363628,670,13,540.37
+2025-06,Display | Programática,display,Castilla y León,212.79,350225,653,3,132.1
+2025-06,Display | Programática,display,País Vasco,189.2,337114,654,7,299.33
+2025-06,Display | Programática,display,Castilla-La Mancha,164.48,282542,557,6,260.67
+2025-06,Display | Programática,display,Canarias,171.39,301276,612,2,83.89
+2025-06,Display | Programática,display,Murcia,128.1,225505,452,1,40.45
+2025-06,Display | Programática,display,Aragón,117.33,207367,421,3,123.55
+2025-06,Display | Programática,display,Asturias,81.26,112817,257,1,42.49
+2025-06,Display | Programática,display,Resto,275.41,494227,931,5,201.64
+2025-07,SEM | Pienso perro y gato (genérico),search,Andalucía,3610.44,89676,3455,14,581.15
+2025-07,SEM | Pienso perro y gato (genérico),search,Cataluña,3711.04,82816,3792,18,824.85
+2025-07,SEM | Pienso perro y gato (genérico),search,Madrid,3503.17,96367,4046,38,1890.2
+2025-07,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2324.66,53741,2250,29,1151.77
+2025-07,SEM | Pienso perro y gato (genérico),search,Galicia,521.21,12925,529,19,799.77
+2025-07,SEM | Pienso perro y gato (genérico),search,Castilla y León,1005.04,23203,1012,12,408.7
+2025-07,SEM | Pienso perro y gato (genérico),search,País Vasco,959.84,23894,1104,0,0.0
+2025-07,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,833.19,17082,871,24,981.18
+2025-07,SEM | Pienso perro y gato (genérico),search,Canarias,802.54,19857,808,7,208.39
+2025-07,SEM | Pienso perro y gato (genérico),search,Murcia,654.43,14893,710,6,175.71
+2025-07,SEM | Pienso perro y gato (genérico),search,Aragón,511.86,10349,527,0,0.0
+2025-07,SEM | Pienso perro y gato (genérico),search,Asturias,277.11,5789,284,6,343.5
+2025-07,SEM | Pienso perro y gato (genérico),search,Resto,1344.29,31230,1389,27,1017.6
+2025-07,SEM | Dietético y sensible (nicho),search,Andalucía,567.16,18825,1387,14,989.62
+2025-07,SEM | Dietético y sensible (nicho),search,Cataluña,628.4,24913,1758,12,459.46
+2025-07,SEM | Dietético y sensible (nicho),search,Madrid,559.96,24732,1614,6,620.63
+2025-07,SEM | Dietético y sensible (nicho),search,C. Valenciana,350.38,13051,852,7,263.91
+2025-07,SEM | Dietético y sensible (nicho),search,Galicia,88.65,3321,228,7,870.57
+2025-07,SEM | Dietético y sensible (nicho),search,Castilla y León,145.59,5208,361,0,0.0
+2025-07,SEM | Dietético y sensible (nicho),search,País Vasco,159.15,6787,417,0,0.0
+2025-07,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,137.75,4750,347,0,0.0
+2025-07,SEM | Dietético y sensible (nicho),search,Canarias,128.48,5475,361,6,139.24
+2025-07,SEM | Dietético y sensible (nicho),search,Murcia,100.47,4586,284,7,381.62
+2025-07,SEM | Dietético y sensible (nicho),search,Aragón,78.8,2635,212,0,0.0
+2025-07,SEM | Dietético y sensible (nicho),search,Asturias,42.48,1379,110,7,1074.82
+2025-07,SEM | Dietético y sensible (nicho),search,Resto,237.04,10167,620,0,0.0
+2025-07,SEM | Accesorios,search,Andalucía,1122.16,66463,2015,7,1862.05
+2025-07,SEM | Accesorios,search,Cataluña,1174.56,53446,2100,0,0.0
+2025-07,SEM | Accesorios,search,Madrid,1199.39,77708,2322,14,245.92
+2025-07,SEM | Accesorios,search,C. Valenciana,741.74,34474,1369,7,69.05
+2025-07,SEM | Accesorios,search,Galicia,182.17,9292,326,7,144.8
+2025-07,SEM | Accesorios,search,Castilla y León,304.26,18101,591,6,928.94
+2025-07,SEM | Accesorios,search,País Vasco,299.82,17705,575,0,0.0
+2025-07,SEM | Accesorios,search,Castilla-La Mancha,267.25,15984,537,0,0.0
+2025-07,SEM | Accesorios,search,Canarias,250.25,15068,475,0,0.0
+2025-07,SEM | Accesorios,search,Murcia,202.79,8816,353,0,0.0
+2025-07,SEM | Accesorios,search,Aragón,169.54,7656,294,0,0.0
+2025-07,SEM | Accesorios,search,Asturias,83.98,4122,144,0,0.0
+2025-07,SEM | Accesorios,search,Resto,440.47,27804,828,0,0.0
+2025-07,SEM | Marca Hocicos Felices,search,Andalucía,437.73,22484,2406,14,626.5
+2025-07,SEM | Marca Hocicos Felices,search,Cataluña,434.19,19331,2245,7,473.33
+2025-07,SEM | Marca Hocicos Felices,search,Madrid,418.71,19253,2411,0,0.0
+2025-07,SEM | Marca Hocicos Felices,search,C. Valenciana,265.13,12950,1566,0,0.0
+2025-07,SEM | Marca Hocicos Felices,search,Galicia,57.52,2634,309,0,0.0
+2025-07,SEM | Marca Hocicos Felices,search,Castilla y León,102.07,4405,540,0,0.0
+2025-07,SEM | Marca Hocicos Felices,search,País Vasco,101.26,5207,553,0,0.0
+2025-07,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,92.8,4949,537,6,581.64
+2025-07,SEM | Marca Hocicos Felices,search,Canarias,85.28,3862,508,0,0.0
+2025-07,SEM | Marca Hocicos Felices,search,Murcia,74.28,3528,378,0,0.0
+2025-07,SEM | Marca Hocicos Felices,search,Aragón,54.81,2523,308,0,0.0
+2025-07,SEM | Marca Hocicos Felices,search,Asturias,27.57,1192,150,0,0.0
+2025-07,SEM | Marca Hocicos Felices,search,Resto,140.66,6223,817,0,0.0
+2025-07,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1683.33,407559,4059,31,1617.82
+2025-07,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1529.16,365107,4022,32,1305.04
+2025-07,Social | Meta Ads (Instagram/Facebook),social,Madrid,1310.34,340819,3252,42,2032.06
+2025-07,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,993.95,256513,2485,6,101.18
+2025-07,Social | Meta Ads (Instagram/Facebook),social,Galicia,541.86,127479,1262,19,1104.98
+2025-07,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,440.6,108286,1105,6,477.36
+2025-07,Social | Meta Ads (Instagram/Facebook),social,País Vasco,423.38,75064,925,0,0.0
+2025-07,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,416.71,79154,903,19,1092.72
+2025-07,Social | Meta Ads (Instagram/Facebook),social,Canarias,444.1,105678,1163,0,0.0
+2025-07,Social | Meta Ads (Instagram/Facebook),social,Murcia,283.19,56193,614,0,0.0
+2025-07,Social | Meta Ads (Instagram/Facebook),social,Aragón,262.13,56141,590,6,312.26
+2025-07,Social | Meta Ads (Instagram/Facebook),social,Asturias,216.12,41981,477,0,0.0
+2025-07,Social | Meta Ads (Instagram/Facebook),social,Resto,712.24,159999,1669,7,231.59
+2025-07,Afiliados | Comparadores y blogs,afiliacion,Andalucía,418.0,36400,728,19,936.81
+2025-07,Afiliados | Comparadores y blogs,afiliacion,Cataluña,484.0,42700,854,22,1112.07
+2025-07,Afiliados | Comparadores y blogs,afiliacion,Madrid,440.0,34250,685,20,649.99
+2025-07,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,286.0,17150,343,13,478.79
+2025-07,Afiliados | Comparadores y blogs,afiliacion,Galicia,154.0,8900,178,7,132.32
+2025-07,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,154.0,12300,246,7,970.34
+2025-07,Afiliados | Comparadores y blogs,afiliacion,País Vasco,0.0,0,0,0,0.0
+2025-07,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,132.0,10000,200,6,321.67
+2025-07,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2025-07,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2025-07,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2025-07,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2025-07,Afiliados | Comparadores y blogs,afiliacion,Resto,0.0,0,0,0,0.0
+2025-07,Display | Programática,display,Andalucía,632.18,1094600,2074,13,586.08
+2025-07,Display | Programática,display,Cataluña,667.17,1083537,2395,15,640.16
+2025-07,Display | Programática,display,Madrid,526.25,979422,1849,20,892.81
+2025-07,Display | Programática,display,C. Valenciana,439.26,652008,1363,12,489.58
+2025-07,Display | Programática,display,Galicia,225.06,379097,713,13,592.02
+2025-07,Display | Programática,display,Castilla y León,190.02,295360,675,4,170.74
+2025-07,Display | Programática,display,País Vasco,177.27,361941,629,1,41.63
+2025-07,Display | Programática,display,Castilla-La Mancha,178.6,260222,543,8,355.07
+2025-07,Display | Programática,display,Canarias,175.74,249355,544,3,121.07
+2025-07,Display | Programática,display,Murcia,125.18,257395,461,2,88.3
+2025-07,Display | Programática,display,Aragón,100.9,188559,343,2,91.2
+2025-07,Display | Programática,display,Asturias,76.3,112087,232,2,88.18
+2025-07,Display | Programática,display,Resto,292.23,497603,953,6,273.14
+2025-08,SEM | Pienso perro y gato (genérico),search,Andalucía,3588.39,68531,3489,35,1826.17
+2025-08,SEM | Pienso perro y gato (genérico),search,Cataluña,3903.78,91666,4387,30,1716.83
+2025-08,SEM | Pienso perro y gato (genérico),search,Madrid,3375.99,74646,3488,24,1036.4
+2025-08,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2283.91,54644,2634,27,1948.76
+2025-08,SEM | Pienso perro y gato (genérico),search,Galicia,533.45,10774,534,28,1130.56
+2025-08,SEM | Pienso perro y gato (genérico),search,Castilla y León,865.81,18594,838,14,462.23
+2025-08,SEM | Pienso perro y gato (genérico),search,País Vasco,888.73,20777,976,7,244.08
+2025-08,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,746.19,17362,840,0,0.0
+2025-08,SEM | Pienso perro y gato (genérico),search,Canarias,694.19,16522,784,6,230.84
+2025-08,SEM | Pienso perro y gato (genérico),search,Murcia,654.64,16313,641,7,168.48
+2025-08,SEM | Pienso perro y gato (genérico),search,Aragón,529.34,14958,593,14,629.81
+2025-08,SEM | Pienso perro y gato (genérico),search,Asturias,266.81,6941,301,18,543.06
+2025-08,SEM | Pienso perro y gato (genérico),search,Resto,1354.49,26131,1349,14,515.27
+2025-08,SEM | Dietético y sensible (nicho),search,Andalucía,587.16,21687,1600,19,1192.12
+2025-08,SEM | Dietético y sensible (nicho),search,Cataluña,551.45,20757,1526,6,314.65
+2025-08,SEM | Dietético y sensible (nicho),search,Madrid,525.65,19537,1485,0,0.0
+2025-08,SEM | Dietético y sensible (nicho),search,C. Valenciana,347.31,14485,912,6,918.22
+2025-08,SEM | Dietético y sensible (nicho),search,Galicia,76.76,2369,184,0,0.0
+2025-08,SEM | Dietético y sensible (nicho),search,Castilla y León,131.4,4183,331,0,0.0
+2025-08,SEM | Dietético y sensible (nicho),search,País Vasco,135.84,4731,360,0,0.0
+2025-08,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,119.81,4240,288,0,0.0
+2025-08,SEM | Dietético y sensible (nicho),search,Canarias,119.17,4019,295,0,0.0
+2025-08,SEM | Dietético y sensible (nicho),search,Murcia,89.47,3966,239,0,0.0
+2025-08,SEM | Dietético y sensible (nicho),search,Aragón,70.72,2653,198,0,0.0
+2025-08,SEM | Dietético y sensible (nicho),search,Asturias,35.91,1123,88,6,346.97
+2025-08,SEM | Dietético y sensible (nicho),search,Resto,191.98,6414,459,6,213.82
+2025-08,SEM | Accesorios,search,Andalucía,1193.29,60222,2095,0,0.0
+2025-08,SEM | Accesorios,search,Cataluña,1147.55,66511,1991,6,92.59
+2025-08,SEM | Accesorios,search,Madrid,1091.19,52339,2066,0,0.0
+2025-08,SEM | Accesorios,search,C. Valenciana,722.27,36440,1399,0,0.0
+2025-08,SEM | Accesorios,search,Galicia,148.65,7726,251,0,0.0
+2025-08,SEM | Accesorios,search,Castilla y León,256.8,12925,429,0,0.0
+2025-08,SEM | Accesorios,search,País Vasco,285.52,12526,476,0,0.0
+2025-08,SEM | Accesorios,search,Castilla-La Mancha,226.93,10079,399,0,0.0
+2025-08,SEM | Accesorios,search,Canarias,244.81,11920,475,0,0.0
+2025-08,SEM | Accesorios,search,Murcia,185.97,10473,372,0,0.0
+2025-08,SEM | Accesorios,search,Aragón,148.07,9275,281,0,0.0
+2025-08,SEM | Accesorios,search,Asturias,74.09,4195,134,0,0.0
+2025-08,SEM | Accesorios,search,Resto,442.38,22964,832,0,0.0
+2025-08,SEM | Marca Hocicos Felices,search,Andalucía,379.18,19285,2078,14,937.45
+2025-08,SEM | Marca Hocicos Felices,search,Cataluña,373.76,18632,2215,0,0.0
+2025-08,SEM | Marca Hocicos Felices,search,Madrid,335.41,15010,2000,0,0.0
+2025-08,SEM | Marca Hocicos Felices,search,C. Valenciana,212.14,8698,1074,0,0.0
+2025-08,SEM | Marca Hocicos Felices,search,Galicia,53.09,2790,292,0,0.0
+2025-08,SEM | Marca Hocicos Felices,search,Castilla y León,97.26,4520,572,0,0.0
+2025-08,SEM | Marca Hocicos Felices,search,País Vasco,97.21,4340,498,0,0.0
+2025-08,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,89.15,4203,497,0,0.0
+2025-08,SEM | Marca Hocicos Felices,search,Canarias,77.56,3814,444,0,0.0
+2025-08,SEM | Marca Hocicos Felices,search,Murcia,66.72,3164,377,0,0.0
+2025-08,SEM | Marca Hocicos Felices,search,Aragón,56.13,2836,333,7,390.95
+2025-08,SEM | Marca Hocicos Felices,search,Asturias,24.75,1254,142,0,0.0
+2025-08,SEM | Marca Hocicos Felices,search,Resto,137.02,7199,743,7,564.89
+2025-08,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1642.42,404441,4254,18,898.64
+2025-08,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1347.89,273334,3138,12,519.7
+2025-08,Social | Meta Ads (Instagram/Facebook),social,Madrid,1296.38,292828,3302,12,704.41
+2025-08,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1022.17,219638,2255,7,738.04
+2025-08,Social | Meta Ads (Instagram/Facebook),social,Galicia,520.02,119076,1314,7,405.96
+2025-08,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,458.96,87800,1096,6,306.4
+2025-08,Social | Meta Ads (Instagram/Facebook),social,País Vasco,444.38,105680,1055,19,1041.27
+2025-08,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,417.01,105786,1043,21,788.93
+2025-08,Social | Meta Ads (Instagram/Facebook),social,Canarias,404.16,93506,989,7,703.11
+2025-08,Social | Meta Ads (Instagram/Facebook),social,Murcia,265.26,66585,663,0,0.0
+2025-08,Social | Meta Ads (Instagram/Facebook),social,Aragón,232.04,54138,585,13,1273.69
+2025-08,Social | Meta Ads (Instagram/Facebook),social,Asturias,183.25,37479,410,0,0.0
+2025-08,Social | Meta Ads (Instagram/Facebook),social,Resto,644.44,120139,1401,18,785.12
+2025-08,Afiliados | Comparadores y blogs,afiliacion,Andalucía,132.0,10350,207,6,551.84
+2025-08,Afiliados | Comparadores y blogs,afiliacion,Cataluña,484.0,31950,639,22,1457.32
+2025-08,Afiliados | Comparadores y blogs,afiliacion,Madrid,132.0,11000,220,6,544.95
+2025-08,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,132.0,8150,163,6,649.29
+2025-08,Afiliados | Comparadores y blogs,afiliacion,Galicia,308.0,19250,385,14,697.36
+2025-08,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,0.0,0,0,0,0.0
+2025-08,Afiliados | Comparadores y blogs,afiliacion,País Vasco,0.0,0,0,0,0.0
+2025-08,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,0.0,0,0,0,0.0
+2025-08,Afiliados | Comparadores y blogs,afiliacion,Canarias,154.0,9100,182,7,879.02
+2025-08,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2025-08,Afiliados | Comparadores y blogs,afiliacion,Aragón,132.0,8000,160,6,342.82
+2025-08,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2025-08,Afiliados | Comparadores y blogs,afiliacion,Resto,286.0,25200,504,13,786.24
+2025-08,Display | Programática,display,Andalucía,590.58,812156,1820,13,575.77
+2025-08,Display | Programática,display,Cataluña,548.73,932468,1767,14,594.66
+2025-08,Display | Programática,display,Madrid,514.45,974233,1764,11,456.82
+2025-08,Display | Programática,display,C. Valenciana,381.4,555355,1230,6,251.39
+2025-08,Display | Programática,display,Galicia,203.25,354536,741,7,291.15
+2025-08,Display | Programática,display,Castilla y León,165.85,282896,511,8,323.68
+2025-08,Display | Programática,display,País Vasco,178.64,326443,560,5,214.07
+2025-08,Display | Programática,display,Castilla-La Mancha,159.8,306675,583,3,121.34
+2025-08,Display | Programática,display,Canarias,151.9,256051,494,2,82.39
+2025-08,Display | Programática,display,Murcia,113.86,182915,416,2,90.89
+2025-08,Display | Programática,display,Aragón,94.9,176114,308,5,206.04
+2025-08,Display | Programática,display,Asturias,78.01,142487,250,4,183.93
+2025-08,Display | Programática,display,Resto,271.83,548705,964,6,250.6
+2025-09,SEM | Pienso perro y gato (genérico),search,Andalucía,4492.69,118311,5200,32,1711.49
+2025-09,SEM | Pienso perro y gato (genérico),search,Cataluña,4608.97,110655,4462,86,5763.45
+2025-09,SEM | Pienso perro y gato (genérico),search,Madrid,3837.88,92195,3890,24,1950.17
+2025-09,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2630.94,72442,3067,34,2773.34
+2025-09,SEM | Pienso perro y gato (genérico),search,Galicia,634.46,13724,681,28,1181.39
+2025-09,SEM | Pienso perro y gato (genérico),search,Castilla y León,1054.0,26213,1189,14,430.03
+2025-09,SEM | Pienso perro y gato (genérico),search,País Vasco,1046.48,24102,1113,0,0.0
+2025-09,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,919.74,18175,901,21,577.87
+2025-09,SEM | Pienso perro y gato (genérico),search,Canarias,872.61,22402,929,0,0.0
+2025-09,SEM | Pienso perro y gato (genérico),search,Murcia,772.28,21568,856,0,0.0
+2025-09,SEM | Pienso perro y gato (genérico),search,Aragón,589.96,11061,567,0,0.0
+2025-09,SEM | Pienso perro y gato (genérico),search,Asturias,312.43,7013,321,14,718.91
+2025-09,SEM | Pienso perro y gato (genérico),search,Resto,1603.85,43963,1687,6,480.49
+2025-09,SEM | Dietético y sensible (nicho),search,Andalucía,653.07,28652,1761,26,2229.32
+2025-09,SEM | Dietético y sensible (nicho),search,Cataluña,676.84,22082,1638,6,265.47
+2025-09,SEM | Dietético y sensible (nicho),search,Madrid,666.82,26469,1946,0,0.0
+2025-09,SEM | Dietético y sensible (nicho),search,C. Valenciana,425.56,15041,1106,0,0.0
+2025-09,SEM | Dietético y sensible (nicho),search,Galicia,89.69,3339,245,12,1107.56
+2025-09,SEM | Dietético y sensible (nicho),search,Castilla y León,160.52,5938,442,0,0.0
+2025-09,SEM | Dietético y sensible (nicho),search,País Vasco,169.6,5143,407,7,358.66
+2025-09,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,150.41,6726,418,7,886.98
+2025-09,SEM | Dietético y sensible (nicho),search,Canarias,130.34,4948,365,0,0.0
+2025-09,SEM | Dietético y sensible (nicho),search,Murcia,119.24,4949,334,0,0.0
+2025-09,SEM | Dietético y sensible (nicho),search,Aragón,86.37,3112,218,0,0.0
+2025-09,SEM | Dietético y sensible (nicho),search,Asturias,48.6,1687,119,6,522.06
+2025-09,SEM | Dietético y sensible (nicho),search,Resto,245.75,9805,657,19,1199.23
+2025-09,SEM | Accesorios,search,Andalucía,1351.15,69117,2523,7,80.46
+2025-09,SEM | Accesorios,search,Cataluña,1396.22,80808,2462,0,0.0
+2025-09,SEM | Accesorios,search,Madrid,1292.56,67350,2575,6,78.02
+2025-09,SEM | Accesorios,search,C. Valenciana,772.43,39300,1531,0,0.0
+2025-09,SEM | Accesorios,search,Galicia,185.31,8265,317,0,0.0
+2025-09,SEM | Accesorios,search,Castilla y León,341.26,17325,614,0,0.0
+2025-09,SEM | Accesorios,search,País Vasco,339.04,18656,627,0,0.0
+2025-09,SEM | Accesorios,search,Castilla-La Mancha,300.88,15917,579,0,0.0
+2025-09,SEM | Accesorios,search,Canarias,288.88,13608,507,0,0.0
+2025-09,SEM | Accesorios,search,Murcia,216.45,12494,373,0,0.0
+2025-09,SEM | Accesorios,search,Aragón,176.03,8430,304,12,331.13
+2025-09,SEM | Accesorios,search,Asturias,86.61,4499,152,0,0.0
+2025-09,SEM | Accesorios,search,Resto,462.85,24994,882,0,0.0
+2025-09,SEM | Marca Hocicos Felices,search,Andalucía,410.68,16766,2202,7,325.44
+2025-09,SEM | Marca Hocicos Felices,search,Cataluña,440.83,19355,2323,7,304.55
+2025-09,SEM | Marca Hocicos Felices,search,Madrid,434.31,18083,2319,6,286.44
+2025-09,SEM | Marca Hocicos Felices,search,C. Valenciana,284.67,15083,1546,0,0.0
+2025-09,SEM | Marca Hocicos Felices,search,Galicia,63.5,3099,337,0,0.0
+2025-09,SEM | Marca Hocicos Felices,search,Castilla y León,113.71,5752,625,0,0.0
+2025-09,SEM | Marca Hocicos Felices,search,País Vasco,111.97,5490,689,0,0.0
+2025-09,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,101.65,5218,604,6,220.64
+2025-09,SEM | Marca Hocicos Felices,search,Canarias,86.97,4105,465,0,0.0
+2025-09,SEM | Marca Hocicos Felices,search,Murcia,77.38,4076,426,0,0.0
+2025-09,SEM | Marca Hocicos Felices,search,Aragón,63.36,2483,321,0,0.0
+2025-09,SEM | Marca Hocicos Felices,search,Asturias,32.8,1592,169,0,0.0
+2025-09,SEM | Marca Hocicos Felices,search,Resto,174.31,8266,998,0,0.0
+2025-09,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1746.51,327514,4136,34,2789.61
+2025-09,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1605.58,302395,3772,54,1856.29
+2025-09,Social | Meta Ads (Instagram/Facebook),social,Madrid,1483.29,386484,3725,25,1519.87
+2025-09,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1183.47,266324,2850,13,517.18
+2025-09,Social | Meta Ads (Instagram/Facebook),social,Galicia,595.44,128814,1398,6,251.73
+2025-09,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,485.22,112481,1108,0,0.0
+2025-09,Social | Meta Ads (Instagram/Facebook),social,País Vasco,460.48,123131,1152,14,645.45
+2025-09,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,489.6,130724,1251,13,420.02
+2025-09,Social | Meta Ads (Instagram/Facebook),social,Canarias,499.9,115680,1084,0,0.0
+2025-09,Social | Meta Ads (Instagram/Facebook),social,Murcia,312.78,63372,762,7,340.2
+2025-09,Social | Meta Ads (Instagram/Facebook),social,Aragón,274.99,60660,642,7,291.18
+2025-09,Social | Meta Ads (Instagram/Facebook),social,Asturias,233.44,60559,569,0,0.0
+2025-09,Social | Meta Ads (Instagram/Facebook),social,Resto,805.79,164341,1761,0,0.0
+2025-09,Afiliados | Comparadores y blogs,afiliacion,Andalucía,308.0,24500,490,14,844.03
+2025-09,Afiliados | Comparadores y blogs,afiliacion,Cataluña,572.0,44200,884,26,1056.08
+2025-09,Afiliados | Comparadores y blogs,afiliacion,Madrid,132.0,10450,209,6,469.89
+2025-09,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,154.0,13300,266,7,381.83
+2025-09,Afiliados | Comparadores y blogs,afiliacion,Galicia,132.0,9250,185,6,319.55
+2025-09,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,264.0,22700,454,12,915.51
+2025-09,Afiliados | Comparadores y blogs,afiliacion,País Vasco,0.0,0,0,0,0.0
+2025-09,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,154.0,11200,224,7,226.4
+2025-09,Afiliados | Comparadores y blogs,afiliacion,Canarias,308.0,18650,373,14,441.21
+2025-09,Afiliados | Comparadores y blogs,afiliacion,Murcia,154.0,11050,221,7,128.76
+2025-09,Afiliados | Comparadores y blogs,afiliacion,Aragón,264.0,23950,479,12,838.22
+2025-09,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2025-09,Afiliados | Comparadores y blogs,afiliacion,Resto,286.0,19550,391,13,1064.02
+2025-09,Display | Programática,display,Andalucía,804.23,1439551,2728,21,930.7
+2025-09,Display | Programática,display,Cataluña,738.78,1073148,2249,27,1123.27
+2025-09,Display | Programática,display,Madrid,595.3,1064417,2042,14,599.72
+2025-09,Display | Programática,display,C. Valenciana,467.73,755891,1449,8,320.81
+2025-09,Display | Programática,display,Galicia,228.89,375813,700,7,315.47
+2025-09,Display | Programática,display,Castilla y León,205.21,342715,725,6,241.29
+2025-09,Display | Programática,display,País Vasco,209.28,404505,751,3,132.76
+2025-09,Display | Programática,display,Castilla-La Mancha,195.09,309623,635,7,306.01
+2025-09,Display | Programática,display,Canarias,178.54,320683,550,1,43.11
+2025-09,Display | Programática,display,Murcia,129.67,207897,449,2,80.37
+2025-09,Display | Programática,display,Aragón,117.96,173833,369,5,208.66
+2025-09,Display | Programática,display,Asturias,86.59,125077,263,4,171.06
+2025-09,Display | Programática,display,Resto,326.16,637507,1098,9,411.97
+2025-10,SEM | Pienso perro y gato (genérico),search,Andalucía,4380.39,107482,4462,51,3132.85
+2025-10,SEM | Pienso perro y gato (genérico),search,Cataluña,4283.06,98685,4391,21,968.79
+2025-10,SEM | Pienso perro y gato (genérico),search,Madrid,4455.16,104570,4932,59,1769.04
+2025-10,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2855.49,64771,2753,21,1187.68
+2025-10,SEM | Pienso perro y gato (genérico),search,Galicia,671.43,13490,661,27,787.77
+2025-10,SEM | Pienso perro y gato (genérico),search,Castilla y León,1117.23,26245,1161,0,0.0
+2025-10,SEM | Pienso perro y gato (genérico),search,País Vasco,1196.11,30510,1296,32,1140.71
+2025-10,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,926.52,19005,943,0,0.0
+2025-10,SEM | Pienso perro y gato (genérico),search,Canarias,935.89,23690,998,6,231.3
+2025-10,SEM | Pienso perro y gato (genérico),search,Murcia,820.96,21119,882,6,293.13
+2025-10,SEM | Pienso perro y gato (genérico),search,Aragón,650.49,14279,663,7,218.77
+2025-10,SEM | Pienso perro y gato (genérico),search,Asturias,316.93,8006,350,21,1935.93
+2025-10,SEM | Pienso perro y gato (genérico),search,Resto,1791.73,37202,1889,0,0.0
+2025-10,SEM | Dietético y sensible (nicho),search,Andalucía,629.02,27528,1672,6,823.24
+2025-10,SEM | Dietético y sensible (nicho),search,Cataluña,675.09,26284,1643,18,1557.71
+2025-10,SEM | Dietético y sensible (nicho),search,Madrid,657.17,25726,1758,6,396.19
+2025-10,SEM | Dietético y sensible (nicho),search,C. Valenciana,437.71,17024,1082,7,836.13
+2025-10,SEM | Dietético y sensible (nicho),search,Galicia,102.34,4080,296,0,0.0
+2025-10,SEM | Dietético y sensible (nicho),search,Castilla y León,174.16,6233,467,0,0.0
+2025-10,SEM | Dietético y sensible (nicho),search,País Vasco,168.11,6907,416,6,842.57
+2025-10,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,154.91,5370,387,7,483.49
+2025-10,SEM | Dietético y sensible (nicho),search,Canarias,145.3,5396,412,13,580.31
+2025-10,SEM | Dietético y sensible (nicho),search,Murcia,126.56,5947,369,0,0.0
+2025-10,SEM | Dietético y sensible (nicho),search,Aragón,95.94,3206,232,0,0.0
+2025-10,SEM | Dietético y sensible (nicho),search,Asturias,45.91,1734,130,0,0.0
+2025-10,SEM | Dietético y sensible (nicho),search,Resto,238.68,9642,592,12,943.8
+2025-10,SEM | Accesorios,search,Andalucía,1363.55,74297,2543,21,672.0
+2025-10,SEM | Accesorios,search,Cataluña,1301.32,69909,2191,12,409.94
+2025-10,SEM | Accesorios,search,Madrid,1339.79,61285,2242,0,0.0
+2025-10,SEM | Accesorios,search,C. Valenciana,856.57,43771,1521,6,122.26
+2025-10,SEM | Accesorios,search,Galicia,201.9,11062,370,6,418.45
+2025-10,SEM | Accesorios,search,Castilla y León,348.71,15110,606,0,0.0
+2025-10,SEM | Accesorios,search,País Vasco,336.57,14711,588,0,0.0
+2025-10,SEM | Accesorios,search,Castilla-La Mancha,322.06,18859,628,6,107.51
+2025-10,SEM | Accesorios,search,Canarias,264.76,15697,500,0,0.0
+2025-10,SEM | Accesorios,search,Murcia,226.38,11099,387,0,0.0
+2025-10,SEM | Accesorios,search,Aragón,200.25,9814,341,0,0.0
+2025-10,SEM | Accesorios,search,Asturias,102.31,5184,172,6,364.69
+2025-10,SEM | Accesorios,search,Resto,475.33,24706,810,14,161.77
+2025-10,SEM | Marca Hocicos Felices,search,Andalucía,466.02,18389,2465,0,0.0
+2025-10,SEM | Marca Hocicos Felices,search,Cataluña,435.7,19085,2492,0,0.0
+2025-10,SEM | Marca Hocicos Felices,search,Madrid,477.44,19636,2518,0,0.0
+2025-10,SEM | Marca Hocicos Felices,search,C. Valenciana,292.21,12153,1594,6,430.65
+2025-10,SEM | Marca Hocicos Felices,search,Galicia,65.14,2791,341,6,197.76
+2025-10,SEM | Marca Hocicos Felices,search,Castilla y León,123.8,5379,718,0,0.0
+2025-10,SEM | Marca Hocicos Felices,search,País Vasco,118.19,5368,702,0,0.0
+2025-10,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,97.6,4831,506,0,0.0
+2025-10,SEM | Marca Hocicos Felices,search,Canarias,93.48,4745,530,0,0.0
+2025-10,SEM | Marca Hocicos Felices,search,Murcia,80.31,3470,419,14,426.76
+2025-10,SEM | Marca Hocicos Felices,search,Aragón,59.73,3498,368,0,0.0
+2025-10,SEM | Marca Hocicos Felices,search,Asturias,32.83,1913,198,0,0.0
+2025-10,SEM | Marca Hocicos Felices,search,Resto,165.97,7242,857,6,287.9
+2025-10,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1959.52,377553,4549,35,1710.81
+2025-10,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1887.75,373646,4662,19,743.75
+2025-10,Social | Meta Ads (Instagram/Facebook),social,Madrid,1695.5,462939,4366,61,2248.37
+2025-10,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1275.5,279573,3336,12,389.98
+2025-10,Social | Meta Ads (Instagram/Facebook),social,Galicia,619.47,128491,1467,19,1074.4
+2025-10,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,558.45,139454,1393,7,431.62
+2025-10,Social | Meta Ads (Instagram/Facebook),social,País Vasco,510.28,115992,1284,0,0.0
+2025-10,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,483.61,110606,1238,7,258.56
+2025-10,Social | Meta Ads (Instagram/Facebook),social,Canarias,482.06,93469,1071,0,0.0
+2025-10,Social | Meta Ads (Instagram/Facebook),social,Murcia,355.63,70777,809,0,0.0
+2025-10,Social | Meta Ads (Instagram/Facebook),social,Aragón,308.1,69999,739,13,336.41
+2025-10,Social | Meta Ads (Instagram/Facebook),social,Asturias,219.23,44383,561,6,474.63
+2025-10,Social | Meta Ads (Instagram/Facebook),social,Resto,770.61,189624,1869,13,716.04
+2025-10,Afiliados | Comparadores y blogs,afiliacion,Andalucía,154.0,12350,247,7,442.96
+2025-10,Afiliados | Comparadores y blogs,afiliacion,Cataluña,286.0,18950,379,13,369.88
+2025-10,Afiliados | Comparadores y blogs,afiliacion,Madrid,770.0,51100,1022,35,2010.91
+2025-10,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,748.0,61150,1223,34,1348.96
+2025-10,Afiliados | Comparadores y blogs,afiliacion,Galicia,0.0,0,0,0,0.0
+2025-10,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,0.0,0,0,0,0.0
+2025-10,Afiliados | Comparadores y blogs,afiliacion,País Vasco,154.0,11200,224,7,337.08
+2025-10,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,286.0,21800,436,13,998.91
+2025-10,Afiliados | Comparadores y blogs,afiliacion,Canarias,132.0,9250,185,6,148.3
+2025-10,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2025-10,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2025-10,Afiliados | Comparadores y blogs,afiliacion,Asturias,286.0,23500,470,13,480.33
+2025-10,Afiliados | Comparadores y blogs,afiliacion,Resto,154.0,8900,178,7,157.28
+2025-10,Display | Programática,display,Andalucía,843.41,1348060,2964,19,826.63
+2025-10,Display | Programática,display,Cataluña,663.48,1184822,2396,17,714.68
+2025-10,Display | Programática,display,Madrid,623.67,955794,1975,24,1097.4
+2025-10,Display | Programática,display,C. Valenciana,492.56,756139,1692,13,526.05
+2025-10,Display | Programática,display,Galicia,264.91,424912,812,9,403.0
+2025-10,Display | Programática,display,Castilla y León,204.17,339632,655,2,83.13
+2025-10,Display | Programática,display,País Vasco,205.82,331963,705,6,275.47
+2025-10,Display | Programática,display,Castilla-La Mancha,177.84,323477,560,4,175.39
+2025-10,Display | Programática,display,Canarias,184.86,280414,565,4,165.06
+2025-10,Display | Programática,display,Murcia,135.64,237808,413,3,134.23
+2025-10,Display | Programática,display,Aragón,113.39,171459,393,2,89.93
+2025-10,Display | Programática,display,Asturias,92.32,174113,321,6,256.96
+2025-10,Display | Programática,display,Resto,345.33,544890,1199,6,248.4
+2025-11,SEM | Pienso perro y gato (genérico),search,Andalucía,5455.46,111218,5705,36,1866.25
+2025-11,SEM | Pienso perro y gato (genérico),search,Cataluña,5552.06,104891,5330,36,1964.48
+2025-11,SEM | Pienso perro y gato (genérico),search,Madrid,5089.41,120555,5927,35,1480.68
+2025-11,SEM | Pienso perro y gato (genérico),search,C. Valenciana,3505.34,79131,3597,36,1282.32
+2025-11,SEM | Pienso perro y gato (genérico),search,Galicia,764.22,16436,846,49,2185.74
+2025-11,SEM | Pienso perro y gato (genérico),search,Castilla y León,1364.3,37369,1489,14,998.78
+2025-11,SEM | Pienso perro y gato (genérico),search,País Vasco,1339.67,32663,1367,21,723.78
+2025-11,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,1250.66,27622,1219,0,0.0
+2025-11,SEM | Pienso perro y gato (genérico),search,Canarias,1169.32,29260,1301,14,996.05
+2025-11,SEM | Pienso perro y gato (genérico),search,Murcia,916.08,26391,1035,20,1372.4
+2025-11,SEM | Pienso perro y gato (genérico),search,Aragón,758.83,19159,770,12,402.53
+2025-11,SEM | Pienso perro y gato (genérico),search,Asturias,401.1,10737,443,27,867.33
+2025-11,SEM | Pienso perro y gato (genérico),search,Resto,2034.95,51599,2004,7,460.62
+2025-11,SEM | Dietético y sensible (nicho),search,Andalucía,799.12,28806,2116,24,1584.4
+2025-11,SEM | Dietético y sensible (nicho),search,Cataluña,775.48,24740,1985,18,1100.1
+2025-11,SEM | Dietético y sensible (nicho),search,Madrid,784.54,30111,2120,20,1444.68
+2025-11,SEM | Dietético y sensible (nicho),search,C. Valenciana,480.95,17740,1289,0,0.0
+2025-11,SEM | Dietético y sensible (nicho),search,Galicia,114.58,4195,281,7,367.31
+2025-11,SEM | Dietético y sensible (nicho),search,Castilla y León,201.2,8774,581,6,368.99
+2025-11,SEM | Dietético y sensible (nicho),search,País Vasco,199.05,8372,542,0,0.0
+2025-11,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,172.34,5737,419,7,534.03
+2025-11,SEM | Dietético y sensible (nicho),search,Canarias,156.71,6329,446,0,0.0
+2025-11,SEM | Dietético y sensible (nicho),search,Murcia,149.71,6096,434,0,0.0
+2025-11,SEM | Dietético y sensible (nicho),search,Aragón,116.77,4889,292,0,0.0
+2025-11,SEM | Dietético y sensible (nicho),search,Asturias,61.63,2478,167,6,264.42
+2025-11,SEM | Dietético y sensible (nicho),search,Resto,320.36,12057,853,0,0.0
+2025-11,SEM | Accesorios,search,Andalucía,1658.16,75977,2879,7,763.54
+2025-11,SEM | Accesorios,search,Cataluña,1760.47,97512,3272,7,3360.47
+2025-11,SEM | Accesorios,search,Madrid,1506.69,87838,3012,0,0.0
+2025-11,SEM | Accesorios,search,C. Valenciana,962.3,48706,1775,14,1958.41
+2025-11,SEM | Accesorios,search,Galicia,225.89,12456,410,0,0.0
+2025-11,SEM | Accesorios,search,Castilla y León,452.07,26668,891,0,0.0
+2025-11,SEM | Accesorios,search,País Vasco,452.08,21009,805,0,0.0
+2025-11,SEM | Accesorios,search,Castilla-La Mancha,365.02,19433,731,0,0.0
+2025-11,SEM | Accesorios,search,Canarias,318.96,19005,583,7,2024.81
+2025-11,SEM | Accesorios,search,Murcia,291.86,18585,555,6,110.5
+2025-11,SEM | Accesorios,search,Aragón,237.21,11045,436,0,0.0
+2025-11,SEM | Accesorios,search,Asturias,112.33,5873,188,0,0.0
+2025-11,SEM | Accesorios,search,Resto,583.38,34057,1036,7,105.38
+2025-11,SEM | Marca Hocicos Felices,search,Andalucía,559.01,32734,3384,14,431.39
+2025-11,SEM | Marca Hocicos Felices,search,Cataluña,540.73,22797,2828,20,1099.92
+2025-11,SEM | Marca Hocicos Felices,search,Madrid,518.69,24086,2722,0,0.0
+2025-11,SEM | Marca Hocicos Felices,search,C. Valenciana,362.81,15101,1944,0,0.0
+2025-11,SEM | Marca Hocicos Felices,search,Galicia,87.01,4698,530,0,0.0
+2025-11,SEM | Marca Hocicos Felices,search,Castilla y León,148.64,5961,821,6,583.72
+2025-11,SEM | Marca Hocicos Felices,search,País Vasco,138.5,7293,820,0,0.0
+2025-11,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,125.31,5216,679,7,327.87
+2025-11,SEM | Marca Hocicos Felices,search,Canarias,117.3,5488,630,0,0.0
+2025-11,SEM | Marca Hocicos Felices,search,Murcia,103.19,4905,578,0,0.0
+2025-11,SEM | Marca Hocicos Felices,search,Aragón,74.77,4412,453,0,0.0
+2025-11,SEM | Marca Hocicos Felices,search,Asturias,37.16,1823,218,0,0.0
+2025-11,SEM | Marca Hocicos Felices,search,Resto,208.71,8852,1203,0,0.0
+2025-11,Social | Meta Ads (Instagram/Facebook),social,Andalucía,2269.69,391193,4946,50,4044.68
+2025-11,Social | Meta Ads (Instagram/Facebook),social,Cataluña,2112.29,430486,4900,46,2206.98
+2025-11,Social | Meta Ads (Instagram/Facebook),social,Madrid,1913.92,394350,4706,58,4802.97
+2025-11,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1429.89,344092,3600,25,1876.39
+2025-11,Social | Meta Ads (Instagram/Facebook),social,Galicia,785.5,172783,1930,7,291.43
+2025-11,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,687.78,145335,1786,13,575.92
+2025-11,Social | Meta Ads (Instagram/Facebook),social,País Vasco,652.24,140287,1609,29,1768.21
+2025-11,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,566.88,113884,1322,7,217.06
+2025-11,Social | Meta Ads (Instagram/Facebook),social,Canarias,583.5,128688,1284,6,584.58
+2025-11,Social | Meta Ads (Instagram/Facebook),social,Murcia,407.41,81550,896,6,430.46
+2025-11,Social | Meta Ads (Instagram/Facebook),social,Aragón,375.2,99977,990,13,326.67
+2025-11,Social | Meta Ads (Instagram/Facebook),social,Asturias,294.21,59732,676,0,0.0
+2025-11,Social | Meta Ads (Instagram/Facebook),social,Resto,974.07,191123,2365,13,754.71
+2025-11,Afiliados | Comparadores y blogs,afiliacion,Andalucía,418.0,34150,683,19,690.9
+2025-11,Afiliados | Comparadores y blogs,afiliacion,Cataluña,748.0,50100,1002,34,1386.72
+2025-11,Afiliados | Comparadores y blogs,afiliacion,Madrid,418.0,27800,556,19,1620.26
+2025-11,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,638.0,57450,1149,29,1357.34
+2025-11,Afiliados | Comparadores y blogs,afiliacion,Galicia,264.0,23150,463,12,557.93
+2025-11,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,308.0,20700,414,14,1342.42
+2025-11,Afiliados | Comparadores y blogs,afiliacion,País Vasco,0.0,0,0,0,0.0
+2025-11,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,286.0,25400,508,13,429.12
+2025-11,Afiliados | Comparadores y blogs,afiliacion,Canarias,132.0,7900,158,6,336.73
+2025-11,Afiliados | Comparadores y blogs,afiliacion,Murcia,286.0,25950,519,13,667.35
+2025-11,Afiliados | Comparadores y blogs,afiliacion,Aragón,286.0,17800,356,13,756.05
+2025-11,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2025-11,Afiliados | Comparadores y blogs,afiliacion,Resto,132.0,11250,225,6,256.84
+2025-11,Display | Programática,display,Andalucía,1013.53,1898805,3641,32,1296.76
+2025-11,Display | Programática,display,Cataluña,813.01,1297553,2530,27,1116.46
+2025-11,Display | Programática,display,Madrid,818.02,1173469,2534,22,969.05
+2025-11,Display | Programática,display,C. Valenciana,564.03,999613,1823,14,596.85
+2025-11,Display | Programática,display,Galicia,292.86,497101,1046,12,503.84
+2025-11,Display | Programática,display,Castilla y León,260.72,416122,849,12,487.12
+2025-11,Display | Programática,display,País Vasco,252.35,383119,850,8,322.34
+2025-11,Display | Programática,display,Castilla-La Mancha,233.53,504465,863,5,206.69
+2025-11,Display | Programática,display,Canarias,230.07,383124,758,5,219.16
+2025-11,Display | Programática,display,Murcia,159.79,233227,492,7,280.6
+2025-11,Display | Programática,display,Aragón,145.86,214733,462,5,210.85
+2025-11,Display | Programática,display,Asturias,119.46,217538,383,6,246.09
+2025-11,Display | Programática,display,Resto,397.65,762597,1436,7,308.11
+2025-12,SEM | Pienso perro y gato (genérico),search,Andalucía,5111.51,126744,5014,6,168.1
+2025-12,SEM | Pienso perro y gato (genérico),search,Cataluña,5230.55,100955,5075,40,2207.43
+2025-12,SEM | Pienso perro y gato (genérico),search,Madrid,4854.65,144107,5663,50,2168.86
+2025-12,SEM | Pienso perro y gato (genérico),search,C. Valenciana,3028.7,77171,3046,19,1278.6
+2025-12,SEM | Pienso perro y gato (genérico),search,Galicia,684.13,13210,673,13,491.04
+2025-12,SEM | Pienso perro y gato (genérico),search,Castilla y León,1183.26,28808,1223,7,136.38
+2025-12,SEM | Pienso perro y gato (genérico),search,País Vasco,1275.27,27569,1340,28,1273.53
+2025-12,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,1155.54,22752,1143,0,0.0
+2025-12,SEM | Pienso perro y gato (genérico),search,Canarias,995.58,22244,1098,7,332.75
+2025-12,SEM | Pienso perro y gato (genérico),search,Murcia,852.5,20111,885,0,0.0
+2025-12,SEM | Pienso perro y gato (genérico),search,Aragón,717.69,17329,825,6,289.55
+2025-12,SEM | Pienso perro y gato (genérico),search,Asturias,346.26,6705,332,7,567.36
+2025-12,SEM | Pienso perro y gato (genérico),search,Resto,1785.67,41205,1957,14,960.08
+2025-12,SEM | Dietético y sensible (nicho),search,Andalucía,729.9,25870,1932,21,1197.59
+2025-12,SEM | Dietético y sensible (nicho),search,Cataluña,724.26,26090,1902,12,397.45
+2025-12,SEM | Dietético y sensible (nicho),search,Madrid,741.71,28060,1984,12,1044.97
+2025-12,SEM | Dietético y sensible (nicho),search,C. Valenciana,467.01,18468,1146,7,279.99
+2025-12,SEM | Dietético y sensible (nicho),search,Galicia,113.64,4948,299,14,769.56
+2025-12,SEM | Dietético y sensible (nicho),search,Castilla y León,196.25,6946,478,6,271.65
+2025-12,SEM | Dietético y sensible (nicho),search,País Vasco,198.37,6108,489,6,479.24
+2025-12,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,154.45,4854,379,7,638.14
+2025-12,SEM | Dietético y sensible (nicho),search,Canarias,154.98,6022,401,0,0.0
+2025-12,SEM | Dietético y sensible (nicho),search,Murcia,127.07,4618,345,6,310.15
+2025-12,SEM | Dietético y sensible (nicho),search,Aragón,96.18,3960,246,0,0.0
+2025-12,SEM | Dietético y sensible (nicho),search,Asturias,56.3,1894,139,0,0.0
+2025-12,SEM | Dietético y sensible (nicho),search,Resto,276.22,11625,749,0,0.0
+2025-12,SEM | Accesorios,search,Andalucía,1543.84,100206,3005,0,0.0
+2025-12,SEM | Accesorios,search,Cataluña,1411.11,91473,2802,7,162.66
+2025-12,SEM | Accesorios,search,Madrid,1526.16,88774,2744,0,0.0
+2025-12,SEM | Accesorios,search,C. Valenciana,881.56,42077,1619,0,0.0
+2025-12,SEM | Accesorios,search,Galicia,205.18,10192,377,0,0.0
+2025-12,SEM | Accesorios,search,Castilla y León,366.28,19384,686,0,0.0
+2025-12,SEM | Accesorios,search,País Vasco,409.95,23281,784,0,0.0
+2025-12,SEM | Accesorios,search,Castilla-La Mancha,315.19,16096,578,7,986.55
+2025-12,SEM | Accesorios,search,Canarias,322.73,14943,579,6,132.71
+2025-12,SEM | Accesorios,search,Murcia,264.09,12022,469,7,93.46
+2025-12,SEM | Accesorios,search,Aragón,198.72,10097,390,7,137.16
+2025-12,SEM | Accesorios,search,Asturias,108.49,4876,192,0,0.0
+2025-12,SEM | Accesorios,search,Resto,536.8,28435,1066,0,0.0
+2025-12,SEM | Marca Hocicos Felices,search,Andalucía,498.64,22313,2956,6,317.02
+2025-12,SEM | Marca Hocicos Felices,search,Cataluña,505.79,23668,2695,7,239.74
+2025-12,SEM | Marca Hocicos Felices,search,Madrid,496.12,19866,2602,7,265.6
+2025-12,SEM | Marca Hocicos Felices,search,C. Valenciana,333.96,15034,1783,21,1396.1
+2025-12,SEM | Marca Hocicos Felices,search,Galicia,72.42,3721,397,0,0.0
+2025-12,SEM | Marca Hocicos Felices,search,Castilla y León,118.37,6754,706,0,0.0
+2025-12,SEM | Marca Hocicos Felices,search,País Vasco,134.35,5125,692,7,706.96
+2025-12,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,113.67,5273,583,0,0.0
+2025-12,SEM | Marca Hocicos Felices,search,Canarias,101.39,4237,519,0,0.0
+2025-12,SEM | Marca Hocicos Felices,search,Murcia,91.24,4042,485,6,393.64
+2025-12,SEM | Marca Hocicos Felices,search,Aragón,71.57,4165,428,0,0.0
+2025-12,SEM | Marca Hocicos Felices,search,Asturias,35.62,1428,184,0,0.0
+2025-12,SEM | Marca Hocicos Felices,search,Resto,177.65,7461,905,0,0.0
+2025-12,Social | Meta Ads (Instagram/Facebook),social,Andalucía,2098.89,387473,4556,23,2495.19
+2025-12,Social | Meta Ads (Instagram/Facebook),social,Cataluña,2026.65,429508,4883,12,982.86
+2025-12,Social | Meta Ads (Instagram/Facebook),social,Madrid,1877.83,462704,4362,49,2502.42
+2025-12,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1311.17,288038,3167,0,0.0
+2025-12,Social | Meta Ads (Instagram/Facebook),social,Galicia,702.86,158702,1530,14,1429.66
+2025-12,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,571.0,118796,1277,0,0.0
+2025-12,Social | Meta Ads (Instagram/Facebook),social,País Vasco,534.84,101819,1214,13,1959.62
+2025-12,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,521.91,119597,1310,12,784.4
+2025-12,Social | Meta Ads (Instagram/Facebook),social,Canarias,517.77,106541,1174,14,1577.36
+2025-12,Social | Meta Ads (Instagram/Facebook),social,Murcia,362.0,81491,852,14,730.0
+2025-12,Social | Meta Ads (Instagram/Facebook),social,Aragón,337.31,73648,837,0,0.0
+2025-12,Social | Meta Ads (Instagram/Facebook),social,Asturias,252.47,62986,619,0,0.0
+2025-12,Social | Meta Ads (Instagram/Facebook),social,Resto,870.59,208651,1983,12,412.68
+2025-12,Afiliados | Comparadores y blogs,afiliacion,Andalucía,484.0,38800,776,22,1477.86
+2025-12,Afiliados | Comparadores y blogs,afiliacion,Cataluña,484.0,41200,824,22,1778.93
+2025-12,Afiliados | Comparadores y blogs,afiliacion,Madrid,396.0,25300,506,18,964.47
+2025-12,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,0.0,0,0,0,0.0
+2025-12,Afiliados | Comparadores y blogs,afiliacion,Galicia,308.0,23800,476,14,705.83
+2025-12,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,132.0,7700,154,6,146.36
+2025-12,Afiliados | Comparadores y blogs,afiliacion,País Vasco,0.0,0,0,0,0.0
+2025-12,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,0.0,0,0,0,0.0
+2025-12,Afiliados | Comparadores y blogs,afiliacion,Canarias,154.0,11450,229,7,157.17
+2025-12,Afiliados | Comparadores y blogs,afiliacion,Murcia,132.0,11950,239,6,199.52
+2025-12,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2025-12,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2025-12,Afiliados | Comparadores y blogs,afiliacion,Resto,308.0,18500,370,14,758.98
+2025-12,Display | Programática,display,Andalucía,881.2,1311355,2874,14,621.93
+2025-12,Display | Programática,display,Cataluña,787.35,1519992,2779,16,681.15
+2025-12,Display | Programática,display,Madrid,733.13,1112756,2350,30,1373.87
+2025-12,Display | Programática,display,C. Valenciana,516.64,788531,1769,7,292.11
+2025-12,Display | Programática,display,Galicia,272.95,446403,841,9,402.35
+2025-12,Display | Programática,display,Castilla y León,226.66,388042,781,6,262.2
+2025-12,Display | Programática,display,País Vasco,239.48,383089,757,7,286.02
+2025-12,Display | Programática,display,Castilla-La Mancha,206.56,344849,659,5,224.71
+2025-12,Display | Programática,display,Canarias,213.75,366561,755,5,216.48
+2025-12,Display | Programática,display,Murcia,144.01,227572,482,7,295.07
+2025-12,Display | Programática,display,Aragón,127.69,231890,411,3,123.75
+2025-12,Display | Programática,display,Asturias,104.33,220870,382,1,41.96
+2025-12,Display | Programática,display,Resto,371.15,740156,1328,5,225.23
+2026-01,SEM | Pienso perro y gato (genérico),search,Andalucía,4344.13,128171,4918,34,2037.09
+2026-01,SEM | Pienso perro y gato (genérico),search,Cataluña,4893.96,92376,4736,65,2963.71
+2026-01,SEM | Pienso perro y gato (genérico),search,Madrid,4527.19,89173,4479,39,1553.67
+2026-01,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2940.12,81032,3233,36,2231.64
+2026-01,SEM | Pienso perro y gato (genérico),search,Galicia,684.64,15539,672,14,831.28
+2026-01,SEM | Pienso perro y gato (genérico),search,Castilla y León,1192.67,31746,1293,0,0.0
+2026-01,SEM | Pienso perro y gato (genérico),search,País Vasco,1162.63,24147,1160,14,837.7
+2026-01,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,1063.52,26980,1072,14,460.4
+2026-01,SEM | Pienso perro y gato (genérico),search,Canarias,985.26,28077,1091,7,173.35
+2026-01,SEM | Pienso perro y gato (genérico),search,Murcia,780.46,19523,769,14,831.79
+2026-01,SEM | Pienso perro y gato (genérico),search,Aragón,651.38,15157,659,6,260.0
+2026-01,SEM | Pienso perro y gato (genérico),search,Asturias,324.01,6658,336,13,582.73
+2026-01,SEM | Pienso perro y gato (genérico),search,Resto,1605.66,36116,1725,28,1497.37
+2026-01,SEM | Dietético y sensible (nicho),search,Andalucía,710.03,28238,2046,18,1942.25
+2026-01,SEM | Dietético y sensible (nicho),search,Cataluña,697.78,28545,1825,12,885.81
+2026-01,SEM | Dietético y sensible (nicho),search,Madrid,639.27,22940,1751,6,199.89
+2026-01,SEM | Dietético y sensible (nicho),search,C. Valenciana,395.35,16002,1050,13,718.08
+2026-01,SEM | Dietético y sensible (nicho),search,Galicia,93.61,3642,265,6,331.31
+2026-01,SEM | Dietético y sensible (nicho),search,Castilla y León,158.82,7230,435,7,185.26
+2026-01,SEM | Dietético y sensible (nicho),search,País Vasco,167.24,5748,437,0,0.0
+2026-01,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,153.49,5937,417,0,0.0
+2026-01,SEM | Dietético y sensible (nicho),search,Canarias,141.25,6207,409,0,0.0
+2026-01,SEM | Dietético y sensible (nicho),search,Murcia,121.07,4756,345,0,0.0
+2026-01,SEM | Dietético y sensible (nicho),search,Aragón,99.08,3868,247,0,0.0
+2026-01,SEM | Dietético y sensible (nicho),search,Asturias,51.6,1845,146,0,0.0
+2026-01,SEM | Dietético y sensible (nicho),search,Resto,273.81,11870,721,0,0.0
+2026-01,SEM | Accesorios,search,Andalucía,1315.31,62156,2191,6,56.81
+2026-01,SEM | Accesorios,search,Cataluña,1307.39,57445,2269,14,1544.37
+2026-01,SEM | Accesorios,search,Madrid,1436.51,77494,2611,6,90.97
+2026-01,SEM | Accesorios,search,C. Valenciana,890.75,41083,1567,6,126.55
+2026-01,SEM | Accesorios,search,Galicia,190.06,9662,373,0,0.0
+2026-01,SEM | Accesorios,search,Castilla y León,343.51,18191,678,6,731.88
+2026-01,SEM | Accesorios,search,País Vasco,349.56,15462,593,6,487.03
+2026-01,SEM | Accesorios,search,Castilla-La Mancha,324.29,18215,558,0,0.0
+2026-01,SEM | Accesorios,search,Canarias,304.59,15504,572,0,0.0
+2026-01,SEM | Accesorios,search,Murcia,248.67,12884,451,0,0.0
+2026-01,SEM | Accesorios,search,Aragón,198.15,9741,369,0,0.0
+2026-01,SEM | Accesorios,search,Asturias,92.12,4201,158,0,0.0
+2026-01,SEM | Accesorios,search,Resto,545.49,27191,983,13,250.78
+2026-01,SEM | Marca Hocicos Felices,search,Andalucía,478.97,21939,2715,7,329.63
+2026-01,SEM | Marca Hocicos Felices,search,Cataluña,454.72,26793,2800,0,0.0
+2026-01,SEM | Marca Hocicos Felices,search,Madrid,463.89,21744,2721,6,547.41
+2026-01,SEM | Marca Hocicos Felices,search,C. Valenciana,285.87,13332,1598,0,0.0
+2026-01,SEM | Marca Hocicos Felices,search,Galicia,69.94,4049,428,0,0.0
+2026-01,SEM | Marca Hocicos Felices,search,Castilla y León,126.73,6282,781,0,0.0
+2026-01,SEM | Marca Hocicos Felices,search,País Vasco,128.67,5935,710,0,0.0
+2026-01,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,107.89,5569,630,6,209.14
+2026-01,SEM | Marca Hocicos Felices,search,Canarias,102.46,4600,588,0,0.0
+2026-01,SEM | Marca Hocicos Felices,search,Murcia,81.15,3206,415,7,333.93
+2026-01,SEM | Marca Hocicos Felices,search,Aragón,62.63,2659,353,0,0.0
+2026-01,SEM | Marca Hocicos Felices,search,Asturias,33.39,1560,199,0,0.0
+2026-01,SEM | Marca Hocicos Felices,search,Resto,187.58,9113,1052,12,700.85
+2026-01,Social | Meta Ads (Instagram/Facebook),social,Andalucía,2115.16,451182,5125,28,1208.82
+2026-01,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1723.27,414537,4060,19,1597.36
+2026-01,Social | Meta Ads (Instagram/Facebook),social,Madrid,1695.6,463714,4453,35,1551.47
+2026-01,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1261.43,290617,2746,21,1223.58
+2026-01,Social | Meta Ads (Instagram/Facebook),social,Galicia,666.68,120897,1452,32,1566.22
+2026-01,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,552.78,120942,1292,21,1718.23
+2026-01,Social | Meta Ads (Instagram/Facebook),social,País Vasco,542.22,110722,1304,20,1134.28
+2026-01,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,504.51,100590,1254,7,301.91
+2026-01,Social | Meta Ads (Instagram/Facebook),social,Canarias,525.48,107209,1290,0,0.0
+2026-01,Social | Meta Ads (Instagram/Facebook),social,Murcia,327.7,72344,857,0,0.0
+2026-01,Social | Meta Ads (Instagram/Facebook),social,Aragón,309.0,60324,762,0,0.0
+2026-01,Social | Meta Ads (Instagram/Facebook),social,Asturias,237.14,62695,614,7,229.26
+2026-01,Social | Meta Ads (Instagram/Facebook),social,Resto,774.45,155259,1950,19,811.15
+2026-01,Afiliados | Comparadores y blogs,afiliacion,Andalucía,616.0,38850,777,28,1175.7
+2026-01,Afiliados | Comparadores y blogs,afiliacion,Cataluña,946.0,82150,1643,43,2658.02
+2026-01,Afiliados | Comparadores y blogs,afiliacion,Madrid,154.0,10450,209,7,216.81
+2026-01,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,154.0,10100,202,7,285.06
+2026-01,Afiliados | Comparadores y blogs,afiliacion,Galicia,0.0,0,0,0,0.0
+2026-01,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,132.0,9050,181,6,124.97
+2026-01,Afiliados | Comparadores y blogs,afiliacion,País Vasco,0.0,0,0,0,0.0
+2026-01,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,0.0,0,0,0,0.0
+2026-01,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2026-01,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2026-01,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2026-01,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2026-01,Afiliados | Comparadores y blogs,afiliacion,Resto,286.0,16950,339,13,1032.65
+2026-01,Display | Programática,display,Andalucía,782.1,1323731,2830,22,930.58
+2026-01,Display | Programática,display,Cataluña,673.08,1339157,2427,28,1174.86
+2026-01,Display | Programática,display,Madrid,682.82,942846,2071,19,775.85
+2026-01,Display | Programática,display,C. Valenciana,492.05,673785,1530,16,684.36
+2026-01,Display | Programática,display,Galicia,252.54,383723,867,10,416.86
+2026-01,Display | Programática,display,Castilla y León,209.0,404112,733,7,291.29
+2026-01,Display | Programática,display,País Vasco,209.87,411360,761,6,258.84
+2026-01,Display | Programática,display,Castilla-La Mancha,183.61,288846,594,4,164.27
+2026-01,Display | Programática,display,Canarias,200.41,317236,652,1,40.82
+2026-01,Display | Programática,display,Murcia,138.18,233907,505,3,121.93
+2026-01,Display | Programática,display,Aragón,114.94,202283,419,2,80.35
+2026-01,Display | Programática,display,Asturias,96.71,200304,352,2,90.52
+2026-01,Display | Programática,display,Resto,339.19,648629,1255,11,467.57
+2026-02,SEM | Pienso perro y gato (genérico),search,Andalucía,4103.56,107171,4540,49,2171.47
+2026-02,SEM | Pienso perro y gato (genérico),search,Cataluña,4595.74,94054,4519,50,2033.1
+2026-02,SEM | Pienso perro y gato (genérico),search,Madrid,3988.73,86532,4132,24,1838.4
+2026-02,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2425.94,51192,2464,13,1498.7
+2026-02,SEM | Pienso perro y gato (genérico),search,Galicia,592.58,13341,614,14,316.33
+2026-02,SEM | Pienso perro y gato (genérico),search,Castilla y León,1024.32,22355,1124,19,748.42
+2026-02,SEM | Pienso perro y gato (genérico),search,País Vasco,1048.08,25183,1101,12,548.24
+2026-02,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,939.29,17861,904,6,218.69
+2026-02,SEM | Pienso perro y gato (genérico),search,Canarias,862.23,24160,930,7,248.68
+2026-02,SEM | Pienso perro y gato (genérico),search,Murcia,709.95,15468,719,7,664.78
+2026-02,SEM | Pienso perro y gato (genérico),search,Aragón,635.38,14791,636,0,0.0
+2026-02,SEM | Pienso perro y gato (genérico),search,Asturias,317.29,6262,318,6,312.16
+2026-02,SEM | Pienso perro y gato (genérico),search,Resto,1553.2,39920,1550,19,513.28
+2026-02,SEM | Dietético y sensible (nicho),search,Andalucía,669.5,24175,1760,7,768.69
+2026-02,SEM | Dietético y sensible (nicho),search,Cataluña,615.75,23343,1788,13,487.54
+2026-02,SEM | Dietético y sensible (nicho),search,Madrid,655.53,25968,1805,24,2901.89
+2026-02,SEM | Dietético y sensible (nicho),search,C. Valenciana,372.61,13543,905,14,550.37
+2026-02,SEM | Dietético y sensible (nicho),search,Galicia,89.05,4075,244,13,287.74
+2026-02,SEM | Dietético y sensible (nicho),search,Castilla y León,167.63,5187,411,6,289.74
+2026-02,SEM | Dietético y sensible (nicho),search,País Vasco,178.34,7025,470,25,1060.89
+2026-02,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,137.21,5762,368,6,243.03
+2026-02,SEM | Dietético y sensible (nicho),search,Canarias,141.35,4861,390,0,0.0
+2026-02,SEM | Dietético y sensible (nicho),search,Murcia,105.71,4022,265,0,0.0
+2026-02,SEM | Dietético y sensible (nicho),search,Aragón,94.99,3706,230,0,0.0
+2026-02,SEM | Dietético y sensible (nicho),search,Asturias,41.99,1375,103,0,0.0
+2026-02,SEM | Dietético y sensible (nicho),search,Resto,236.44,9090,647,0,0.0
+2026-02,SEM | Accesorios,search,Andalucía,1373.15,75629,2466,6,169.14
+2026-02,SEM | Accesorios,search,Cataluña,1345.15,73486,2598,0,0.0
+2026-02,SEM | Accesorios,search,Madrid,1346.78,64883,2433,0,0.0
+2026-02,SEM | Accesorios,search,C. Valenciana,745.16,37929,1247,0,0.0
+2026-02,SEM | Accesorios,search,Galicia,173.6,9122,306,0,0.0
+2026-02,SEM | Accesorios,search,Castilla y León,340.72,15953,609,0,0.0
+2026-02,SEM | Accesorios,search,País Vasco,328.86,19441,654,0,0.0
+2026-02,SEM | Accesorios,search,Castilla-La Mancha,294.42,13287,490,0,0.0
+2026-02,SEM | Accesorios,search,Canarias,274.94,14718,466,6,105.91
+2026-02,SEM | Accesorios,search,Murcia,221.47,9408,372,0,0.0
+2026-02,SEM | Accesorios,search,Aragón,180.66,9030,306,0,0.0
+2026-02,SEM | Accesorios,search,Asturias,85.49,4439,169,0,0.0
+2026-02,SEM | Accesorios,search,Resto,509.2,29075,980,7,608.84
+2026-02,SEM | Marca Hocicos Felices,search,Andalucía,425.58,22078,2445,7,302.74
+2026-02,SEM | Marca Hocicos Felices,search,Cataluña,469.33,22331,2402,7,589.17
+2026-02,SEM | Marca Hocicos Felices,search,Madrid,395.09,19973,2135,0,0.0
+2026-02,SEM | Marca Hocicos Felices,search,C. Valenciana,255.42,11909,1341,7,302.88
+2026-02,SEM | Marca Hocicos Felices,search,Galicia,63.26,2655,329,7,344.24
+2026-02,SEM | Marca Hocicos Felices,search,Castilla y León,105.31,4639,603,7,560.15
+2026-02,SEM | Marca Hocicos Felices,search,País Vasco,115.36,5295,631,0,0.0
+2026-02,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,99.81,4368,578,0,0.0
+2026-02,SEM | Marca Hocicos Felices,search,Canarias,93.71,4936,512,0,0.0
+2026-02,SEM | Marca Hocicos Felices,search,Murcia,82.56,3479,461,0,0.0
+2026-02,SEM | Marca Hocicos Felices,search,Aragón,58.27,2524,328,6,446.73
+2026-02,SEM | Marca Hocicos Felices,search,Asturias,31.29,1553,159,0,0.0
+2026-02,SEM | Marca Hocicos Felices,search,Resto,156.1,7158,851,0,0.0
+2026-02,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1953.35,462652,5045,19,749.57
+2026-02,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1650.61,319247,3699,42,1603.58
+2026-02,Social | Meta Ads (Instagram/Facebook),social,Madrid,1409.91,323426,3600,23,730.5
+2026-02,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1221.11,269821,2867,6,474.02
+2026-02,Social | Meta Ads (Instagram/Facebook),social,Galicia,583.85,137545,1355,7,131.73
+2026-02,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,492.07,100131,1257,7,322.74
+2026-02,Social | Meta Ads (Instagram/Facebook),social,País Vasco,511.55,110978,1267,14,2531.54
+2026-02,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,458.16,87530,997,0,0.0
+2026-02,Social | Meta Ads (Instagram/Facebook),social,Canarias,479.22,99160,1249,7,1002.42
+2026-02,Social | Meta Ads (Instagram/Facebook),social,Murcia,342.4,74015,814,7,408.03
+2026-02,Social | Meta Ads (Instagram/Facebook),social,Aragón,289.46,65555,700,0,0.0
+2026-02,Social | Meta Ads (Instagram/Facebook),social,Asturias,225.3,49427,512,0,0.0
+2026-02,Social | Meta Ads (Instagram/Facebook),social,Resto,808.77,145403,1782,7,106.96
+2026-02,Afiliados | Comparadores y blogs,afiliacion,Andalucía,396.0,23600,472,18,610.31
+2026-02,Afiliados | Comparadores y blogs,afiliacion,Cataluña,154.0,13950,279,7,253.63
+2026-02,Afiliados | Comparadores y blogs,afiliacion,Madrid,616.0,50400,1008,28,1276.98
+2026-02,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,264.0,22500,450,12,788.52
+2026-02,Afiliados | Comparadores y blogs,afiliacion,Galicia,286.0,21550,431,13,617.23
+2026-02,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,0.0,0,0,0,0.0
+2026-02,Afiliados | Comparadores y blogs,afiliacion,País Vasco,132.0,9850,197,6,204.28
+2026-02,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,0.0,0,0,0,0.0
+2026-02,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2026-02,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2026-02,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2026-02,Afiliados | Comparadores y blogs,afiliacion,Asturias,154.0,9750,195,7,371.04
+2026-02,Afiliados | Comparadores y blogs,afiliacion,Resto,308.0,25300,506,14,736.04
+2026-02,Display | Programática,display,Andalucía,733.4,1466927,2704,17,702.25
+2026-02,Display | Programática,display,Cataluña,665.69,1024176,2056,24,1018.61
+2026-02,Display | Programática,display,Madrid,606.07,846972,1870,14,589.21
+2026-02,Display | Programática,display,C. Valenciana,474.62,818924,1692,7,299.94
+2026-02,Display | Programática,display,Galicia,233.6,392615,760,10,400.73
+2026-02,Display | Programática,display,Castilla y León,220.78,377356,678,7,310.93
+2026-02,Display | Programática,display,País Vasco,206.03,345519,723,10,442.71
+2026-02,Display | Programática,display,Castilla-La Mancha,182.51,340524,632,2,86.19
+2026-02,Display | Programática,display,Canarias,180.41,244774,548,4,181.68
+2026-02,Display | Programática,display,Murcia,125.91,203799,400,3,125.38
+2026-02,Display | Programática,display,Aragón,108.91,195054,362,1,42.36
+2026-02,Display | Programática,display,Asturias,86.22,129601,288,2,82.27
+2026-02,Display | Programática,display,Resto,287.84,456653,874,7,320.97
+2026-03,SEM | Pienso perro y gato (genérico),search,Andalucía,4549.72,112321,4626,29,1321.24
+2026-03,SEM | Pienso perro y gato (genérico),search,Cataluña,4175.12,80503,4164,27,643.33
+2026-03,SEM | Pienso perro y gato (genérico),search,Madrid,4141.1,93603,4077,18,915.57
+2026-03,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2860.46,74218,2989,21,554.7
+2026-03,SEM | Pienso perro y gato (genérico),search,Galicia,682.71,17726,701,34,1474.6
+2026-03,SEM | Pienso perro y gato (genérico),search,Castilla y León,1067.12,23863,1073,23,417.62
+2026-03,SEM | Pienso perro y gato (genérico),search,País Vasco,1245.76,31282,1449,36,1982.57
+2026-03,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,1047.7,26938,1088,6,179.55
+2026-03,SEM | Pienso perro y gato (genérico),search,Canarias,933.05,20144,971,0,0.0
+2026-03,SEM | Pienso perro y gato (genérico),search,Murcia,842.45,20107,811,7,308.09
+2026-03,SEM | Pienso perro y gato (genérico),search,Aragón,666.97,16975,703,6,144.26
+2026-03,SEM | Pienso perro y gato (genérico),search,Asturias,297.48,7048,294,0,0.0
+2026-03,SEM | Pienso perro y gato (genérico),search,Resto,1677.41,37206,1894,21,777.56
+2026-03,SEM | Dietético y sensible (nicho),search,Andalucía,690.92,21853,1746,7,298.75
+2026-03,SEM | Dietético y sensible (nicho),search,Cataluña,708.17,24078,1735,7,321.33
+2026-03,SEM | Dietético y sensible (nicho),search,Madrid,653.05,23710,1650,19,2113.1
+2026-03,SEM | Dietético y sensible (nicho),search,C. Valenciana,422.01,15172,1108,12,1211.57
+2026-03,SEM | Dietético y sensible (nicho),search,Galicia,92.23,3824,265,7,432.24
+2026-03,SEM | Dietético y sensible (nicho),search,Castilla y León,180.93,7755,502,6,321.01
+2026-03,SEM | Dietético y sensible (nicho),search,País Vasco,177.2,7581,478,6,584.75
+2026-03,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,147.03,5848,406,0,0.0
+2026-03,SEM | Dietético y sensible (nicho),search,Canarias,139.99,5440,343,0,0.0
+2026-03,SEM | Dietético y sensible (nicho),search,Murcia,129.48,5124,368,0,0.0
+2026-03,SEM | Dietético y sensible (nicho),search,Aragón,91.39,3949,250,0,0.0
+2026-03,SEM | Dietético y sensible (nicho),search,Asturias,45.41,1874,114,0,0.0
+2026-03,SEM | Dietético y sensible (nicho),search,Resto,267.28,10674,647,6,272.07
+2026-03,SEM | Accesorios,search,Andalucía,1423.97,84924,2864,7,683.88
+2026-03,SEM | Accesorios,search,Cataluña,1501.58,87801,2702,14,2660.92
+2026-03,SEM | Accesorios,search,Madrid,1306.72,76067,2323,0,0.0
+2026-03,SEM | Accesorios,search,C. Valenciana,878.19,53694,1651,7,149.4
+2026-03,SEM | Accesorios,search,Galicia,193.02,8888,333,6,76.19
+2026-03,SEM | Accesorios,search,Castilla y León,321.75,19643,626,0,0.0
+2026-03,SEM | Accesorios,search,País Vasco,346.28,19378,602,0,0.0
+2026-03,SEM | Accesorios,search,Castilla-La Mancha,306.78,13759,519,0,0.0
+2026-03,SEM | Accesorios,search,Canarias,285.25,14072,479,0,0.0
+2026-03,SEM | Accesorios,search,Murcia,241.27,13000,411,0,0.0
+2026-03,SEM | Accesorios,search,Aragón,197.96,9499,346,0,0.0
+2026-03,SEM | Accesorios,search,Asturias,93.17,4500,161,0,0.0
+2026-03,SEM | Accesorios,search,Resto,531.6,24149,956,0,0.0
+2026-03,SEM | Marca Hocicos Felices,search,Andalucía,484.13,22481,2597,20,1840.52
+2026-03,SEM | Marca Hocicos Felices,search,Cataluña,493.34,25551,2670,0,0.0
+2026-03,SEM | Marca Hocicos Felices,search,Madrid,436.85,24137,2549,6,162.9
+2026-03,SEM | Marca Hocicos Felices,search,C. Valenciana,266.61,11046,1384,14,711.87
+2026-03,SEM | Marca Hocicos Felices,search,Galicia,70.41,3652,395,0,0.0
+2026-03,SEM | Marca Hocicos Felices,search,Castilla y León,112.1,4686,577,0,0.0
+2026-03,SEM | Marca Hocicos Felices,search,País Vasco,129.21,5898,764,0,0.0
+2026-03,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,109.54,5070,605,0,0.0
+2026-03,SEM | Marca Hocicos Felices,search,Canarias,91.26,4627,490,7,366.3
+2026-03,SEM | Marca Hocicos Felices,search,Murcia,84.05,3791,494,0,0.0
+2026-03,SEM | Marca Hocicos Felices,search,Aragón,66.08,2843,377,0,0.0
+2026-03,SEM | Marca Hocicos Felices,search,Asturias,35.36,1568,203,0,0.0
+2026-03,SEM | Marca Hocicos Felices,search,Resto,166.35,7161,891,0,0.0
+2026-03,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1852.81,428785,4164,26,1805.95
+2026-03,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1933.13,473811,4912,43,3082.91
+2026-03,Social | Meta Ads (Instagram/Facebook),social,Madrid,1641.4,413805,3997,18,658.56
+2026-03,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1153.57,288375,2779,14,674.27
+2026-03,Social | Meta Ads (Instagram/Facebook),social,Galicia,654.68,120130,1424,25,812.03
+2026-03,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,571.89,121234,1391,21,1878.89
+2026-03,Social | Meta Ads (Instagram/Facebook),social,País Vasco,551.47,132306,1442,14,664.78
+2026-03,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,474.25,96292,1069,18,1490.05
+2026-03,Social | Meta Ads (Instagram/Facebook),social,Canarias,493.05,91821,1080,7,294.93
+2026-03,Social | Meta Ads (Instagram/Facebook),social,Murcia,346.04,75277,762,6,105.65
+2026-03,Social | Meta Ads (Instagram/Facebook),social,Aragón,326.25,79090,802,0,0.0
+2026-03,Social | Meta Ads (Instagram/Facebook),social,Asturias,229.33,47840,589,0,0.0
+2026-03,Social | Meta Ads (Instagram/Facebook),social,Resto,771.14,156971,1743,13,1178.97
+2026-03,Afiliados | Comparadores y blogs,afiliacion,Andalucía,616.0,40600,812,28,1031.09
+2026-03,Afiliados | Comparadores y blogs,afiliacion,Cataluña,572.0,36450,729,26,2420.55
+2026-03,Afiliados | Comparadores y blogs,afiliacion,Madrid,132.0,11000,220,6,252.66
+2026-03,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,132.0,10400,208,6,93.81
+2026-03,Afiliados | Comparadores y blogs,afiliacion,Galicia,154.0,9350,187,7,146.18
+2026-03,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,132.0,9650,193,6,197.17
+2026-03,Afiliados | Comparadores y blogs,afiliacion,País Vasco,0.0,0,0,0,0.0
+2026-03,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,132.0,11150,223,6,401.17
+2026-03,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2026-03,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2026-03,Afiliados | Comparadores y blogs,afiliacion,Aragón,132.0,9700,194,6,459.41
+2026-03,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2026-03,Afiliados | Comparadores y blogs,afiliacion,Resto,418.0,24900,498,19,924.31
+2026-03,Display | Programática,display,Andalucía,768.11,1301539,2767,18,825.59
+2026-03,Display | Programática,display,Cataluña,677.94,1237761,2173,20,818.49
+2026-03,Display | Programática,display,Madrid,670.99,1168197,2163,16,664.84
+2026-03,Display | Programática,display,C. Valenciana,479.88,813525,1551,18,826.23
+2026-03,Display | Programática,display,Galicia,263.43,409605,912,13,585.91
+2026-03,Display | Programática,display,Castilla y León,221.65,321655,673,9,383.84
+2026-03,Display | Programática,display,País Vasco,211.03,362822,663,7,294.24
+2026-03,Display | Programática,display,Castilla-La Mancha,199.12,296694,658,5,215.09
+2026-03,Display | Programática,display,Canarias,207.24,351872,721,2,85.85
+2026-03,Display | Programática,display,Murcia,130.45,193059,434,2,90.77
+2026-03,Display | Programática,display,Aragón,115.27,181483,375,2,88.46
+2026-03,Display | Programática,display,Asturias,90.86,137785,276,2,91.11
+2026-03,Display | Programática,display,Resto,331.87,701363,1207,7,321.93
+2026-04,SEM | Pienso perro y gato (genérico),search,Andalucía,4211.62,93477,4502,39,2005.86
+2026-04,SEM | Pienso perro y gato (genérico),search,Cataluña,4416.59,103651,4714,44,2916.32
+2026-04,SEM | Pienso perro y gato (genérico),search,Madrid,4232.21,87805,4103,32,877.34
+2026-04,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2728.76,64927,3091,35,1806.95
+2026-04,SEM | Pienso perro y gato (genérico),search,Galicia,611.22,11617,591,33,1058.2
+2026-04,SEM | Pienso perro y gato (genérico),search,Castilla y León,1081.24,25951,1235,18,819.69
+2026-04,SEM | Pienso perro y gato (genérico),search,País Vasco,1249.46,24583,1203,14,1125.33
+2026-04,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,978.9,20930,1031,6,111.83
+2026-04,SEM | Pienso perro y gato (genérico),search,Canarias,889.15,25789,1028,0,0.0
+2026-04,SEM | Pienso perro y gato (genérico),search,Murcia,823.81,20411,813,6,189.69
+2026-04,SEM | Pienso perro y gato (genérico),search,Aragón,606.09,17043,695,14,592.52
+2026-04,SEM | Pienso perro y gato (genérico),search,Asturias,313.18,8089,358,7,227.68
+2026-04,SEM | Pienso perro y gato (genérico),search,Resto,1705.46,42468,1799,6,135.0
+2026-04,SEM | Dietético y sensible (nicho),search,Andalucía,704.33,27823,1959,6,164.24
+2026-04,SEM | Dietético y sensible (nicho),search,Cataluña,686.83,26308,1721,20,1195.36
+2026-04,SEM | Dietético y sensible (nicho),search,Madrid,666.84,26438,1596,7,309.3
+2026-04,SEM | Dietético y sensible (nicho),search,C. Valenciana,404.87,15585,992,26,1378.74
+2026-04,SEM | Dietético y sensible (nicho),search,Galicia,101.46,4117,251,7,350.66
+2026-04,SEM | Dietético y sensible (nicho),search,Castilla y León,169.11,6377,418,12,717.51
+2026-04,SEM | Dietético y sensible (nicho),search,País Vasco,170.52,7579,491,0,0.0
+2026-04,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,141.92,4773,370,0,0.0
+2026-04,SEM | Dietético y sensible (nicho),search,Canarias,136.16,4876,350,0,0.0
+2026-04,SEM | Dietético y sensible (nicho),search,Murcia,118.51,4287,318,0,0.0
+2026-04,SEM | Dietético y sensible (nicho),search,Aragón,102.09,4103,294,0,0.0
+2026-04,SEM | Dietético y sensible (nicho),search,Asturias,49.46,1867,119,0,0.0
+2026-04,SEM | Dietético y sensible (nicho),search,Resto,251.66,9348,623,0,0.0
+2026-04,SEM | Accesorios,search,Andalucía,1461.83,77844,2447,0,0.0
+2026-04,SEM | Accesorios,search,Cataluña,1494.71,74401,2866,6,331.62
+2026-04,SEM | Accesorios,search,Madrid,1292.74,76094,2441,6,152.53
+2026-04,SEM | Accesorios,search,C. Valenciana,828.22,41826,1464,0,0.0
+2026-04,SEM | Accesorios,search,Galicia,200.95,12283,399,0,0.0
+2026-04,SEM | Accesorios,search,Castilla y León,361.65,21515,664,0,0.0
+2026-04,SEM | Accesorios,search,País Vasco,349.26,17172,649,0,0.0
+2026-04,SEM | Accesorios,search,Castilla-La Mancha,307.54,14918,586,6,145.31
+2026-04,SEM | Accesorios,search,Canarias,300.08,17175,593,0,0.0
+2026-04,SEM | Accesorios,search,Murcia,246.39,13756,432,0,0.0
+2026-04,SEM | Accesorios,search,Aragón,186.9,10657,348,7,80.55
+2026-04,SEM | Accesorios,search,Asturias,99.81,4562,178,0,0.0
+2026-04,SEM | Accesorios,search,Resto,504.41,23019,901,0,0.0
+2026-04,SEM | Marca Hocicos Felices,search,Andalucía,445.21,21730,2709,6,251.3
+2026-04,SEM | Marca Hocicos Felices,search,Cataluña,442.68,21436,2368,6,184.91
+2026-04,SEM | Marca Hocicos Felices,search,Madrid,423.67,21200,2341,7,264.08
+2026-04,SEM | Marca Hocicos Felices,search,C. Valenciana,284.53,13473,1455,6,296.85
+2026-04,SEM | Marca Hocicos Felices,search,Galicia,71.03,3035,397,6,303.97
+2026-04,SEM | Marca Hocicos Felices,search,Castilla y León,115.96,4321,587,0,0.0
+2026-04,SEM | Marca Hocicos Felices,search,País Vasco,121.13,4637,617,0,0.0
+2026-04,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,100.15,3899,519,0,0.0
+2026-04,SEM | Marca Hocicos Felices,search,Canarias,93.1,4561,496,0,0.0
+2026-04,SEM | Marca Hocicos Felices,search,Murcia,84.49,4403,454,0,0.0
+2026-04,SEM | Marca Hocicos Felices,search,Aragón,66.76,2693,348,7,1154.16
+2026-04,SEM | Marca Hocicos Felices,search,Asturias,33.51,1442,182,0,0.0
+2026-04,SEM | Marca Hocicos Felices,search,Resto,175.82,7937,975,12,405.78
+2026-04,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1839.31,458169,4855,31,1590.18
+2026-04,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1875.82,414359,4279,31,1760.1
+2026-04,Social | Meta Ads (Instagram/Facebook),social,Madrid,1470.38,331361,3325,14,803.55
+2026-04,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1200.22,282747,2698,22,1808.32
+2026-04,Social | Meta Ads (Instagram/Facebook),social,Galicia,613.08,142781,1574,13,628.24
+2026-04,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,533.31,105831,1216,0,0.0
+2026-04,Social | Meta Ads (Instagram/Facebook),social,País Vasco,538.54,102950,1263,24,1207.95
+2026-04,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,449.49,89080,1004,21,1618.65
+2026-04,Social | Meta Ads (Instagram/Facebook),social,Canarias,496.21,113501,1203,13,837.34
+2026-04,Social | Meta Ads (Instagram/Facebook),social,Murcia,329.81,88237,844,0,0.0
+2026-04,Social | Meta Ads (Instagram/Facebook),social,Aragón,286.54,67215,669,0,0.0
+2026-04,Social | Meta Ads (Instagram/Facebook),social,Asturias,213.68,42863,528,0,0.0
+2026-04,Social | Meta Ads (Instagram/Facebook),social,Resto,779.33,181919,2009,20,575.61
+2026-04,Afiliados | Comparadores y blogs,afiliacion,Andalucía,308.0,24250,485,14,1097.97
+2026-04,Afiliados | Comparadores y blogs,afiliacion,Cataluña,946.0,62950,1259,43,1628.98
+2026-04,Afiliados | Comparadores y blogs,afiliacion,Madrid,132.0,9350,187,6,613.61
+2026-04,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,154.0,8800,176,7,581.46
+2026-04,Afiliados | Comparadores y blogs,afiliacion,Galicia,286.0,21200,424,13,511.73
+2026-04,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,0.0,0,0,0,0.0
+2026-04,Afiliados | Comparadores y blogs,afiliacion,País Vasco,154.0,9850,197,7,481.99
+2026-04,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,0.0,0,0,0,0.0
+2026-04,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2026-04,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2026-04,Afiliados | Comparadores y blogs,afiliacion,Aragón,132.0,10700,214,6,176.62
+2026-04,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2026-04,Afiliados | Comparadores y blogs,afiliacion,Resto,308.0,22500,450,14,550.93
+2026-04,Display | Programática,display,Andalucía,753.74,1200066,2624,19,832.92
+2026-04,Display | Programática,display,Cataluña,669.56,1346374,2416,25,1140.02
+2026-04,Display | Programática,display,Madrid,666.14,1129473,2391,11,497.54
+2026-04,Display | Programática,display,C. Valenciana,478.84,914758,1575,14,607.28
+2026-04,Display | Programática,display,Galicia,245.32,346757,752,12,497.55
+2026-04,Display | Programática,display,Castilla y León,222.18,415953,759,6,258.48
+2026-04,Display | Programática,display,País Vasco,213.14,353149,656,7,292.62
+2026-04,Display | Programática,display,Castilla-La Mancha,193.6,343995,600,4,170.16
+2026-04,Display | Programática,display,Canarias,209.95,361331,746,3,136.64
+2026-04,Display | Programática,display,Murcia,146.24,220788,490,1,41.37
+2026-04,Display | Programática,display,Aragón,131.35,218324,442,6,263.77
+2026-04,Display | Programática,display,Asturias,88.84,171371,309,2,80.42
+2026-04,Display | Programática,display,Resto,346.63,493357,1116,9,401.06
+2026-05,SEM | Pienso perro y gato (genérico),search,Andalucía,4708.12,113846,4729,18,713.6
+2026-05,SEM | Pienso perro y gato (genérico),search,Cataluña,4797.91,140299,5424,40,1892.97
+2026-05,SEM | Pienso perro y gato (genérico),search,Madrid,4249.94,94268,4656,7,321.76
+2026-05,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2985.96,63572,2970,35,2032.9
+2026-05,SEM | Pienso perro y gato (genérico),search,Galicia,684.38,17418,669,59,2256.92
+2026-05,SEM | Pienso perro y gato (genérico),search,Castilla y León,1140.91,32642,1286,7,787.76
+2026-05,SEM | Pienso perro y gato (genérico),search,País Vasco,1176.25,24996,1130,6,613.1
+2026-05,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,985.59,23043,965,26,1249.58
+2026-05,SEM | Pienso perro y gato (genérico),search,Canarias,978.67,26087,1105,6,318.21
+2026-05,SEM | Pienso perro y gato (genérico),search,Murcia,758.24,17373,790,12,636.65
+2026-05,SEM | Pienso perro y gato (genérico),search,Aragón,684.25,13165,672,13,716.41
+2026-05,SEM | Pienso perro y gato (genérico),search,Asturias,308.77,7189,354,0,0.0
+2026-05,SEM | Pienso perro y gato (genérico),search,Resto,1842.66,39928,1943,18,1322.89
+2026-05,SEM | Dietético y sensible (nicho),search,Andalucía,699.49,27765,1999,22,1934.6
+2026-05,SEM | Dietético y sensible (nicho),search,Cataluña,649.48,25541,1684,7,284.09
+2026-05,SEM | Dietético y sensible (nicho),search,Madrid,637.07,24819,1572,6,146.99
+2026-05,SEM | Dietético y sensible (nicho),search,C. Valenciana,431.61,18437,1185,18,681.58
+2026-05,SEM | Dietético y sensible (nicho),search,Galicia,93.34,3487,255,6,908.43
+2026-05,SEM | Dietético y sensible (nicho),search,Castilla y León,185.1,7348,506,0,0.0
+2026-05,SEM | Dietético y sensible (nicho),search,País Vasco,176.67,6684,458,19,3621.06
+2026-05,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,143.31,5074,360,0,0.0
+2026-05,SEM | Dietético y sensible (nicho),search,Canarias,131.57,5149,360,0,0.0
+2026-05,SEM | Dietético y sensible (nicho),search,Murcia,125.01,4759,361,0,0.0
+2026-05,SEM | Dietético y sensible (nicho),search,Aragón,97.47,4048,265,0,0.0
+2026-05,SEM | Dietético y sensible (nicho),search,Asturias,48.14,1773,119,0,0.0
+2026-05,SEM | Dietético y sensible (nicho),search,Resto,257.46,11650,708,12,855.15
+2026-05,SEM | Accesorios,search,Andalucía,1429.55,82616,2688,0,0.0
+2026-05,SEM | Accesorios,search,Cataluña,1532.42,80618,2981,6,486.51
+2026-05,SEM | Accesorios,search,Madrid,1415.28,64349,2493,13,715.16
+2026-05,SEM | Accesorios,search,C. Valenciana,887.85,47577,1531,14,528.86
+2026-05,SEM | Accesorios,search,Galicia,199.17,9012,334,6,272.24
+2026-05,SEM | Accesorios,search,Castilla y León,375.28,17933,692,7,621.57
+2026-05,SEM | Accesorios,search,País Vasco,391.23,17970,680,0,0.0
+2026-05,SEM | Accesorios,search,Castilla-La Mancha,331.38,16539,599,0,0.0
+2026-05,SEM | Accesorios,search,Canarias,297.99,16019,539,6,118.24
+2026-05,SEM | Accesorios,search,Murcia,252.91,12620,460,0,0.0
+2026-05,SEM | Accesorios,search,Aragón,206.51,11451,398,12,667.23
+2026-05,SEM | Accesorios,search,Asturias,92.32,4140,166,0,0.0
+2026-05,SEM | Accesorios,search,Resto,516.03,32634,1018,0,0.0
+2026-05,SEM | Marca Hocicos Felices,search,Andalucía,447.01,19500,2635,0,0.0
+2026-05,SEM | Marca Hocicos Felices,search,Cataluña,474.1,22790,2507,6,297.14
+2026-05,SEM | Marca Hocicos Felices,search,Madrid,433.47,20184,2473,7,487.64
+2026-05,SEM | Marca Hocicos Felices,search,C. Valenciana,291.22,12441,1526,0,0.0
+2026-05,SEM | Marca Hocicos Felices,search,Galicia,66.73,2600,339,6,892.2
+2026-05,SEM | Marca Hocicos Felices,search,Castilla y León,121.43,5180,668,0,0.0
+2026-05,SEM | Marca Hocicos Felices,search,País Vasco,116.13,4788,606,0,0.0
+2026-05,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,103.38,5231,603,0,0.0
+2026-05,SEM | Marca Hocicos Felices,search,Canarias,92.21,4237,477,0,0.0
+2026-05,SEM | Marca Hocicos Felices,search,Murcia,83.54,3998,458,0,0.0
+2026-05,SEM | Marca Hocicos Felices,search,Aragón,68.9,3421,397,0,0.0
+2026-05,SEM | Marca Hocicos Felices,search,Asturias,34.57,1684,190,0,0.0
+2026-05,SEM | Marca Hocicos Felices,search,Resto,189.98,11337,1166,0,0.0
+2026-05,Social | Meta Ads (Instagram/Facebook),social,Andalucía,2124.13,385595,4598,32,1452.74
+2026-05,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1962.75,396153,4979,35,1699.62
+2026-05,Social | Meta Ads (Instagram/Facebook),social,Madrid,1598.77,370589,3932,43,2320.05
+2026-05,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1261.59,233182,2927,13,675.33
+2026-05,Social | Meta Ads (Instagram/Facebook),social,Galicia,625.56,150801,1615,0,0.0
+2026-05,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,595.38,118111,1426,21,1334.82
+2026-05,Social | Meta Ads (Instagram/Facebook),social,País Vasco,518.39,112497,1246,0,0.0
+2026-05,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,472.84,89909,1088,6,263.91
+2026-05,Social | Meta Ads (Instagram/Facebook),social,Canarias,502.85,133269,1251,0,0.0
+2026-05,Social | Meta Ads (Instagram/Facebook),social,Murcia,381.16,77509,835,0,0.0
+2026-05,Social | Meta Ads (Instagram/Facebook),social,Aragón,318.9,66005,811,6,186.98
+2026-05,Social | Meta Ads (Instagram/Facebook),social,Asturias,233.59,55256,540,0,0.0
+2026-05,Social | Meta Ads (Instagram/Facebook),social,Resto,774.43,165862,1814,14,624.81
+2026-05,Afiliados | Comparadores y blogs,afiliacion,Andalucía,154.0,11650,233,7,319.16
+2026-05,Afiliados | Comparadores y blogs,afiliacion,Cataluña,792.0,46600,932,36,1510.1
+2026-05,Afiliados | Comparadores y blogs,afiliacion,Madrid,154.0,11250,225,7,107.63
+2026-05,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,154.0,9600,192,7,264.13
+2026-05,Afiliados | Comparadores y blogs,afiliacion,Galicia,154.0,9000,180,7,324.88
+2026-05,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,308.0,27250,545,14,399.89
+2026-05,Afiliados | Comparadores y blogs,afiliacion,País Vasco,462.0,40500,810,21,748.76
+2026-05,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,0.0,0,0,0,0.0
+2026-05,Afiliados | Comparadores y blogs,afiliacion,Canarias,154.0,11350,227,7,192.69
+2026-05,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2026-05,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2026-05,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2026-05,Afiliados | Comparadores y blogs,afiliacion,Resto,132.0,9700,194,6,126.75
+2026-05,Display | Programática,display,Andalucía,833.18,1370168,2899,13,550.23
+2026-05,Display | Programática,display,Cataluña,758.05,1039365,2343,20,887.09
+2026-05,Display | Programática,display,Madrid,672.49,1172552,2163,15,656.55
+2026-05,Display | Programática,display,C. Valenciana,491.63,709259,1553,12,545.49
+2026-05,Display | Programática,display,Galicia,244.31,380727,758,12,501.3
+2026-05,Display | Programática,display,Castilla y León,216.76,398224,766,9,370.36
+2026-05,Display | Programática,display,País Vasco,220.64,394968,760,7,285.14
+2026-05,Display | Programática,display,Castilla-La Mancha,182.63,377624,669,5,219.72
+2026-05,Display | Programática,display,Canarias,204.18,354570,688,4,175.21
+2026-05,Display | Programática,display,Murcia,134.72,231012,441,1,42.06
+2026-05,Display | Programática,display,Aragón,115.92,225847,415,5,219.25
+2026-05,Display | Programática,display,Asturias,100.61,207129,353,0,0.0
+2026-05,Display | Programática,display,Resto,309.55,477046,1059,9,413.13
+2026-06,SEM | Pienso perro y gato (genérico),search,Andalucía,4541.52,114544,5152,30,1360.89
+2026-06,SEM | Pienso perro y gato (genérico),search,Cataluña,4691.3,101506,4491,52,2611.95
+2026-06,SEM | Pienso perro y gato (genérico),search,Madrid,4130.2,113028,4757,36,1647.44
+2026-06,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2535.06,65601,2872,22,1214.37
+2026-06,SEM | Pienso perro y gato (genérico),search,Galicia,666.73,15372,655,49,2050.44
+2026-06,SEM | Pienso perro y gato (genérico),search,Castilla y León,1143.66,26902,1286,28,919.68
+2026-06,SEM | Pienso perro y gato (genérico),search,País Vasco,1191.4,28279,1228,23,834.99
+2026-06,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,1040.22,23563,1061,12,349.5
+2026-06,SEM | Pienso perro y gato (genérico),search,Canarias,909.43,21812,881,18,1147.18
+2026-06,SEM | Pienso perro y gato (genérico),search,Murcia,785.09,17085,842,0,0.0
+2026-06,SEM | Pienso perro y gato (genérico),search,Aragón,590.14,16192,673,7,67.98
+2026-06,SEM | Pienso perro y gato (genérico),search,Asturias,307.67,6299,314,0,0.0
+2026-06,SEM | Pienso perro y gato (genérico),search,Resto,1660.79,35350,1820,41,2247.73
+2026-06,SEM | Dietético y sensible (nicho),search,Andalucía,667.38,26226,1930,6,248.0
+2026-06,SEM | Dietético y sensible (nicho),search,Cataluña,679.03,27993,1835,0,0.0
+2026-06,SEM | Dietético y sensible (nicho),search,Madrid,628.28,20268,1608,7,712.14
+2026-06,SEM | Dietético y sensible (nicho),search,C. Valenciana,404.79,12670,997,0,0.0
+2026-06,SEM | Dietético y sensible (nicho),search,Galicia,90.04,3365,243,0,0.0
+2026-06,SEM | Dietético y sensible (nicho),search,Castilla y León,158.44,6070,385,7,568.17
+2026-06,SEM | Dietético y sensible (nicho),search,País Vasco,184.34,7237,515,0,0.0
+2026-06,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,153.49,4913,374,0,0.0
+2026-06,SEM | Dietético y sensible (nicho),search,Canarias,128.41,5072,309,0,0.0
+2026-06,SEM | Dietético y sensible (nicho),search,Murcia,128.55,4423,354,0,0.0
+2026-06,SEM | Dietético y sensible (nicho),search,Aragón,91.48,2797,219,0,0.0
+2026-06,SEM | Dietético y sensible (nicho),search,Asturias,48.21,1812,124,6,301.24
+2026-06,SEM | Dietético y sensible (nicho),search,Resto,274.36,11935,714,12,1047.78
+2026-06,SEM | Accesorios,search,Andalucía,1342.24,57009,2248,0,0.0
+2026-06,SEM | Accesorios,search,Cataluña,1504.41,85636,2697,7,182.55
+2026-06,SEM | Accesorios,search,Madrid,1328.68,60694,2347,6,166.35
+2026-06,SEM | Accesorios,search,C. Valenciana,865.54,41417,1447,6,297.14
+2026-06,SEM | Accesorios,search,Galicia,182.0,8082,313,12,1642.43
+2026-06,SEM | Accesorios,search,Castilla y León,368.56,17353,633,0,0.0
+2026-06,SEM | Accesorios,search,País Vasco,378.07,23841,713,7,451.92
+2026-06,SEM | Accesorios,search,Castilla-La Mancha,283.03,12914,486,0,0.0
+2026-06,SEM | Accesorios,search,Canarias,293.92,14608,573,0,0.0
+2026-06,SEM | Accesorios,search,Murcia,249.74,13250,421,0,0.0
+2026-06,SEM | Accesorios,search,Aragón,203.45,10682,376,0,0.0
+2026-06,SEM | Accesorios,search,Asturias,100.74,5292,182,0,0.0
+2026-06,SEM | Accesorios,search,Resto,530.77,30431,1024,7,190.46
+2026-06,SEM | Marca Hocicos Felices,search,Andalucía,483.84,20121,2680,6,538.52
+2026-06,SEM | Marca Hocicos Felices,search,Cataluña,488.47,21818,2931,6,186.92
+2026-06,SEM | Marca Hocicos Felices,search,Madrid,457.57,25126,2696,0,0.0
+2026-06,SEM | Marca Hocicos Felices,search,C. Valenciana,272.59,11930,1408,7,462.88
+2026-06,SEM | Marca Hocicos Felices,search,Galicia,65.21,2963,339,0,0.0
+2026-06,SEM | Marca Hocicos Felices,search,Castilla y León,121.81,6003,668,7,217.32
+2026-06,SEM | Marca Hocicos Felices,search,País Vasco,127.47,5679,662,0,0.0
+2026-06,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,106.99,4473,604,6,807.44
+2026-06,SEM | Marca Hocicos Felices,search,Canarias,100.16,5008,617,0,0.0
+2026-06,SEM | Marca Hocicos Felices,search,Murcia,80.84,3844,461,0,0.0
+2026-06,SEM | Marca Hocicos Felices,search,Aragón,63.01,3125,361,0,0.0
+2026-06,SEM | Marca Hocicos Felices,search,Asturias,31.01,1660,184,6,558.65
+2026-06,SEM | Marca Hocicos Felices,search,Resto,163.81,6715,921,0,0.0
+2026-06,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1883.46,471522,4824,71,3078.15
+2026-06,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1778.84,374940,4040,35,1464.92
+2026-06,Social | Meta Ads (Instagram/Facebook),social,Madrid,1627.73,366327,4116,20,774.53
+2026-06,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1261.39,286983,3234,23,1414.18
+2026-06,Social | Meta Ads (Instagram/Facebook),social,Galicia,656.39,139264,1541,25,1440.49
+2026-06,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,526.1,136193,1346,0,0.0
+2026-06,Social | Meta Ads (Instagram/Facebook),social,País Vasco,512.75,117015,1203,0,0.0
+2026-06,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,506.32,115420,1136,7,235.84
+2026-06,Social | Meta Ads (Instagram/Facebook),social,Canarias,537.0,128286,1339,0,0.0
+2026-06,Social | Meta Ads (Instagram/Facebook),social,Murcia,362.3,75639,842,0,0.0
+2026-06,Social | Meta Ads (Instagram/Facebook),social,Aragón,330.08,62897,722,13,613.56
+2026-06,Social | Meta Ads (Instagram/Facebook),social,Asturias,223.1,45715,497,0,0.0
+2026-06,Social | Meta Ads (Instagram/Facebook),social,Resto,867.05,221157,2288,13,700.02
+2026-06,Afiliados | Comparadores y blogs,afiliacion,Andalucía,0.0,0,0,0,0.0
+2026-06,Afiliados | Comparadores y blogs,afiliacion,Cataluña,0.0,0,0,0,0.0
+2026-06,Afiliados | Comparadores y blogs,afiliacion,Madrid,154.0,9900,198,7,452.41
+2026-06,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,264.0,16150,323,12,403.92
+2026-06,Afiliados | Comparadores y blogs,afiliacion,Galicia,484.0,43150,863,22,1316.37
+2026-06,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,0.0,0,0,0,0.0
+2026-06,Afiliados | Comparadores y blogs,afiliacion,País Vasco,308.0,18150,363,14,810.69
+2026-06,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,0.0,0,0,0,0.0
+2026-06,Afiliados | Comparadores y blogs,afiliacion,Canarias,264.0,20650,413,12,774.37
+2026-06,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2026-06,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2026-06,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2026-06,Afiliados | Comparadores y blogs,afiliacion,Resto,286.0,25300,506,13,689.94
+2026-06,Display | Programática,display,Andalucía,734.71,1233517,2490,18,798.81
+2026-06,Display | Programática,display,Cataluña,726.78,1274511,2681,21,878.21
+2026-06,Display | Programática,display,Madrid,607.14,941339,1907,19,845.02
+2026-06,Display | Programática,display,C. Valenciana,498.44,887026,1835,12,512.11
+2026-06,Display | Programática,display,Galicia,255.66,419824,856,17,691.83
+2026-06,Display | Programática,display,Castilla y León,218.98,375093,688,7,292.24
+2026-06,Display | Programática,display,País Vasco,194.39,299276,620,9,410.26
+2026-06,Display | Programática,display,Castilla-La Mancha,188.14,356937,696,3,121.66
+2026-06,Display | Programática,display,Canarias,211.18,338877,722,5,213.06
+2026-06,Display | Programática,display,Murcia,151.09,237838,500,0,0.0
+2026-06,Display | Programática,display,Aragón,129.37,208127,474,3,135.88
+2026-06,Display | Programática,display,Asturias,98.54,188872,351,3,134.94
+2026-06,Display | Programática,display,Resto,347.33,570273,1077,13,569.74
+2026-07,SEM | Pienso perro y gato (genérico),search,Andalucía,4148.11,103396,4161,17,1173.59
+2026-07,SEM | Pienso perro y gato (genérico),search,Cataluña,4481.11,91858,4578,27,2075.09
+2026-07,SEM | Pienso perro y gato (genérico),search,Madrid,4026.59,94384,4265,40,1731.92
+2026-07,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2515.83,47756,2435,33,1854.0
+2026-07,SEM | Pienso perro y gato (genérico),search,Galicia,640.38,17260,746,25,1563.0
+2026-07,SEM | Pienso perro y gato (genérico),search,Castilla y León,1149.76,28491,1113,0,0.0
+2026-07,SEM | Pienso perro y gato (genérico),search,País Vasco,1105.79,24492,1192,17,1000.91
+2026-07,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,1024.04,29015,1137,25,1374.45
+2026-07,SEM | Pienso perro y gato (genérico),search,Canarias,880.43,21646,994,7,433.74
+2026-07,SEM | Pienso perro y gato (genérico),search,Murcia,737.36,16465,759,0,0.0
+2026-07,SEM | Pienso perro y gato (genérico),search,Aragón,641.49,15879,666,7,137.99
+2026-07,SEM | Pienso perro y gato (genérico),search,Asturias,289.81,7171,280,7,301.34
+2026-07,SEM | Pienso perro y gato (genérico),search,Resto,1711.74,40551,1716,20,1221.83
+2026-07,SEM | Dietético y sensible (nicho),search,Andalucía,613.23,19969,1514,0,0.0
+2026-07,SEM | Dietético y sensible (nicho),search,Cataluña,619.6,25802,1710,13,734.35
+2026-07,SEM | Dietético y sensible (nicho),search,Madrid,663.38,26431,1633,0,0.0
+2026-07,SEM | Dietético y sensible (nicho),search,C. Valenciana,382.27,14210,1073,14,1770.84
+2026-07,SEM | Dietético y sensible (nicho),search,Galicia,88.83,3463,247,0,0.0
+2026-07,SEM | Dietético y sensible (nicho),search,Castilla y León,157.45,6376,417,7,210.49
+2026-07,SEM | Dietético y sensible (nicho),search,País Vasco,183.13,6832,472,0,0.0
+2026-07,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,140.01,5411,381,6,290.21
+2026-07,SEM | Dietético y sensible (nicho),search,Canarias,132.83,4876,343,0,0.0
+2026-07,SEM | Dietético y sensible (nicho),search,Murcia,120.24,4284,295,7,562.23
+2026-07,SEM | Dietético y sensible (nicho),search,Aragón,92.77,3080,224,14,1231.14
+2026-07,SEM | Dietético y sensible (nicho),search,Asturias,44.03,1851,114,0,0.0
+2026-07,SEM | Dietético y sensible (nicho),search,Resto,256.2,9381,718,6,251.25
+2026-07,SEM | Accesorios,search,Andalucía,1320.84,71197,2213,7,1549.91
+2026-07,SEM | Accesorios,search,Cataluña,1343.32,78479,2520,0,0.0
+2026-07,SEM | Accesorios,search,Madrid,1335.86,69370,2466,0,0.0
+2026-07,SEM | Accesorios,search,C. Valenciana,850.05,39848,1564,0,0.0
+2026-07,SEM | Accesorios,search,Galicia,179.57,9205,312,7,123.91
+2026-07,SEM | Accesorios,search,Castilla y León,345.49,22295,684,7,230.94
+2026-07,SEM | Accesorios,search,País Vasco,350.49,16999,643,6,113.21
+2026-07,SEM | Accesorios,search,Castilla-La Mancha,306.09,18452,558,6,68.41
+2026-07,SEM | Accesorios,search,Canarias,282.29,15649,500,0,0.0
+2026-07,SEM | Accesorios,search,Murcia,255.4,10862,425,0,0.0
+2026-07,SEM | Accesorios,search,Aragón,174.31,10247,347,0,0.0
+2026-07,SEM | Accesorios,search,Asturias,100.74,4868,189,14,2120.45
+2026-07,SEM | Accesorios,search,Resto,540.73,25359,933,0,0.0
+2026-07,SEM | Marca Hocicos Felices,search,Andalucía,480.11,20496,2604,7,965.08
+2026-07,SEM | Marca Hocicos Felices,search,Cataluña,433.97,23130,2444,7,574.04
+2026-07,SEM | Marca Hocicos Felices,search,Madrid,416.27,17995,2250,6,804.46
+2026-07,SEM | Marca Hocicos Felices,search,C. Valenciana,291.74,13737,1519,12,867.74
+2026-07,SEM | Marca Hocicos Felices,search,Galicia,65.56,2554,343,0,0.0
+2026-07,SEM | Marca Hocicos Felices,search,Castilla y León,113.25,5613,689,0,0.0
+2026-07,SEM | Marca Hocicos Felices,search,País Vasco,119.31,5882,647,7,395.0
+2026-07,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,99.12,4893,517,0,0.0
+2026-07,SEM | Marca Hocicos Felices,search,Canarias,85.56,3969,470,0,0.0
+2026-07,SEM | Marca Hocicos Felices,search,Murcia,86.7,4658,486,0,0.0
+2026-07,SEM | Marca Hocicos Felices,search,Aragón,60.83,3048,365,0,0.0
+2026-07,SEM | Marca Hocicos Felices,search,Asturias,31.9,1512,184,0,0.0
+2026-07,SEM | Marca Hocicos Felices,search,Resto,161.2,7006,832,21,1211.3
+2026-07,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1832.75,483482,4530,6,1160.02
+2026-07,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1675.55,384831,3668,29,1728.02
+2026-07,Social | Meta Ads (Instagram/Facebook),social,Madrid,1632.23,364427,3833,48,1629.06
+2026-07,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1209.19,294586,3098,14,223.23
+2026-07,Social | Meta Ads (Instagram/Facebook),social,Galicia,644.33,117501,1399,7,562.35
+2026-07,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,572.29,107913,1250,22,720.4
+2026-07,Social | Meta Ads (Instagram/Facebook),social,País Vasco,478.72,112807,1082,7,332.35
+2026-07,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,444.99,100528,991,0,0.0
+2026-07,Social | Meta Ads (Instagram/Facebook),social,Canarias,495.23,100286,1087,0,0.0
+2026-07,Social | Meta Ads (Instagram/Facebook),social,Murcia,366.2,87242,836,0,0.0
+2026-07,Social | Meta Ads (Instagram/Facebook),social,Aragón,293.92,66596,774,7,599.99
+2026-07,Social | Meta Ads (Instagram/Facebook),social,Asturias,205.04,46771,530,0,0.0
+2026-07,Social | Meta Ads (Instagram/Facebook),social,Resto,789.68,166822,2068,6,167.46
+2026-07,Afiliados | Comparadores y blogs,afiliacion,Andalucía,264.0,21600,432,12,1701.24
+2026-07,Afiliados | Comparadores y blogs,afiliacion,Cataluña,440.0,32150,643,20,1322.84
+2026-07,Afiliados | Comparadores y blogs,afiliacion,Madrid,418.0,34150,683,19,1731.69
+2026-07,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,286.0,25900,518,13,507.51
+2026-07,Afiliados | Comparadores y blogs,afiliacion,Galicia,132.0,9000,180,6,162.11
+2026-07,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,154.0,9300,186,7,294.39
+2026-07,Afiliados | Comparadores y blogs,afiliacion,País Vasco,286.0,19700,394,13,906.9
+2026-07,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,0.0,0,0,0,0.0
+2026-07,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2026-07,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2026-07,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2026-07,Afiliados | Comparadores y blogs,afiliacion,Asturias,132.0,8650,173,6,88.0
+2026-07,Afiliados | Comparadores y blogs,afiliacion,Resto,0.0,0,0,0,0.0
+2026-07,Display | Programática,display,Andalucía,779.13,1078915,2438,9,392.38
+2026-07,Display | Programática,display,Cataluña,687.11,1130180,2361,19,846.6
+2026-07,Display | Programática,display,Madrid,661.62,1184867,2084,16,715.57
+2026-07,Display | Programática,display,C. Valenciana,484.3,762743,1626,12,520.83
+2026-07,Display | Programática,display,Galicia,251.3,439061,834,9,390.59
+2026-07,Display | Programática,display,Castilla y León,213.17,298629,661,7,320.34
+2026-07,Display | Programática,display,País Vasco,191.25,315379,604,10,419.13
+2026-07,Display | Programática,display,Castilla-La Mancha,195.5,288276,640,7,319.86
+2026-07,Display | Programática,display,Canarias,183.53,389340,675,3,135.25
+2026-07,Display | Programática,display,Murcia,134.57,196399,414,1,41.04
+2026-07,Display | Programática,display,Aragón,122.94,201054,453,3,125.37
+2026-07,Display | Programática,display,Asturias,83.68,144420,259,4,166.98
+2026-07,Display | Programática,display,Resto,306.6,530610,975,15,630.05
+2026-08,SEM | Pienso perro y gato (genérico),search,Andalucía,4066.21,76783,3958,79,2671.28
+2026-08,SEM | Pienso perro y gato (genérico),search,Cataluña,4314.45,100755,4577,46,1780.46
+2026-08,SEM | Pienso perro y gato (genérico),search,Madrid,4096.39,91054,4478,47,1637.46
+2026-08,SEM | Pienso perro y gato (genérico),search,C. Valenciana,2307.84,57806,2652,18,834.1
+2026-08,SEM | Pienso perro y gato (genérico),search,Galicia,547.46,12457,570,21,832.18
+2026-08,SEM | Pienso perro y gato (genérico),search,Castilla y León,1034.1,24534,1057,7,323.7
+2026-08,SEM | Pienso perro y gato (genérico),search,País Vasco,968.69,24116,1062,19,456.35
+2026-08,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,875.16,18042,851,6,535.77
+2026-08,SEM | Pienso perro y gato (genérico),search,Canarias,818.16,19033,917,7,70.91
+2026-08,SEM | Pienso perro y gato (genérico),search,Murcia,711.63,17342,814,13,980.49
+2026-08,SEM | Pienso perro y gato (genérico),search,Aragón,513.91,12072,494,6,215.54
+2026-08,SEM | Pienso perro y gato (genérico),search,Asturias,264.68,6381,274,0,0.0
+2026-08,SEM | Pienso perro y gato (genérico),search,Resto,1514.9,35404,1638,7,332.45
+2026-08,SEM | Dietético y sensible (nicho),search,Andalucía,648.96,25346,1859,0,0.0
+2026-08,SEM | Dietético y sensible (nicho),search,Cataluña,645.31,24016,1760,0,0.0
+2026-08,SEM | Dietético y sensible (nicho),search,Madrid,543.77,21980,1567,0,0.0
+2026-08,SEM | Dietético y sensible (nicho),search,C. Valenciana,380.55,13170,1034,12,854.61
+2026-08,SEM | Dietético y sensible (nicho),search,Galicia,92.75,3768,266,14,816.68
+2026-08,SEM | Dietético y sensible (nicho),search,Castilla y León,160.96,5316,411,0,0.0
+2026-08,SEM | Dietético y sensible (nicho),search,País Vasco,146.29,6510,418,0,0.0
+2026-08,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,138.29,4758,363,0,0.0
+2026-08,SEM | Dietético y sensible (nicho),search,Canarias,117.41,4405,281,7,352.82
+2026-08,SEM | Dietético y sensible (nicho),search,Murcia,105.03,4061,252,6,491.65
+2026-08,SEM | Dietético y sensible (nicho),search,Aragón,80.79,3210,210,0,0.0
+2026-08,SEM | Dietético y sensible (nicho),search,Asturias,44.17,1403,109,0,0.0
+2026-08,SEM | Dietético y sensible (nicho),search,Resto,245.26,7497,588,18,911.94
+2026-08,SEM | Accesorios,search,Andalucía,1230.47,64204,2101,6,143.62
+2026-08,SEM | Accesorios,search,Cataluña,1145.03,61758,2173,19,694.74
+2026-08,SEM | Accesorios,search,Madrid,1110.9,57328,1968,0,0.0
+2026-08,SEM | Accesorios,search,C. Valenciana,778.85,48816,1462,0,0.0
+2026-08,SEM | Accesorios,search,Galicia,169.35,8020,305,7,123.32
+2026-08,SEM | Accesorios,search,Castilla y León,292.11,13416,527,0,0.0
+2026-08,SEM | Accesorios,search,País Vasco,303.16,13194,531,0,0.0
+2026-08,SEM | Accesorios,search,Castilla-La Mancha,281.86,14697,488,6,192.37
+2026-08,SEM | Accesorios,search,Canarias,261.57,13438,465,6,110.19
+2026-08,SEM | Accesorios,search,Murcia,216.31,12001,369,0,0.0
+2026-08,SEM | Accesorios,search,Aragón,173.26,8706,290,0,0.0
+2026-08,SEM | Accesorios,search,Asturias,88.7,4392,146,0,0.0
+2026-08,SEM | Accesorios,search,Resto,436.79,22720,759,6,264.29
+2026-08,SEM | Marca Hocicos Felices,search,Andalucía,386.34,16547,1986,0,0.0
+2026-08,SEM | Marca Hocicos Felices,search,Cataluña,405.14,17181,2307,0,0.0
+2026-08,SEM | Marca Hocicos Felices,search,Madrid,404.7,22570,2434,7,543.79
+2026-08,SEM | Marca Hocicos Felices,search,C. Valenciana,241.67,12921,1360,7,360.24
+2026-08,SEM | Marca Hocicos Felices,search,Galicia,62.35,3303,344,0,0.0
+2026-08,SEM | Marca Hocicos Felices,search,Castilla y León,104.73,5491,637,6,222.13
+2026-08,SEM | Marca Hocicos Felices,search,País Vasco,110.64,6075,658,0,0.0
+2026-08,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,97.36,4028,493,0,0.0
+2026-08,SEM | Marca Hocicos Felices,search,Canarias,86.68,4180,470,0,0.0
+2026-08,SEM | Marca Hocicos Felices,search,Murcia,73.05,3121,381,0,0.0
+2026-08,SEM | Marca Hocicos Felices,search,Aragón,57.63,2576,304,0,0.0
+2026-08,SEM | Marca Hocicos Felices,search,Asturias,29.37,1533,162,0,0.0
+2026-08,SEM | Marca Hocicos Felices,search,Resto,150.97,8589,909,0,0.0
+2026-08,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1789.91,448287,4282,18,651.46
+2026-08,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1496.84,318269,3295,41,1700.45
+2026-08,Social | Meta Ads (Instagram/Facebook),social,Madrid,1377.28,280666,3075,12,779.07
+2026-08,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1155.01,243370,2596,12,827.83
+2026-08,Social | Meta Ads (Instagram/Facebook),social,Galicia,594.41,108810,1362,21,1340.0
+2026-08,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,509.09,94053,1187,0,0.0
+2026-08,Social | Meta Ads (Instagram/Facebook),social,País Vasco,434.98,85763,1056,0,0.0
+2026-08,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,460.11,88550,997,0,0.0
+2026-08,Social | Meta Ads (Instagram/Facebook),social,Canarias,415.57,85312,985,21,2367.28
+2026-08,Social | Meta Ads (Instagram/Facebook),social,Murcia,315.61,84136,810,0,0.0
+2026-08,Social | Meta Ads (Instagram/Facebook),social,Aragón,292.13,57155,718,0,0.0
+2026-08,Social | Meta Ads (Instagram/Facebook),social,Asturias,190.91,40953,413,6,274.64
+2026-08,Social | Meta Ads (Instagram/Facebook),social,Resto,771.99,181599,1849,6,111.62
+2026-08,Afiliados | Comparadores y blogs,afiliacion,Andalucía,1078.0,91300,1826,49,2281.36
+2026-08,Afiliados | Comparadores y blogs,afiliacion,Cataluña,308.0,26200,524,14,559.75
+2026-08,Afiliados | Comparadores y blogs,afiliacion,Madrid,264.0,23500,470,12,371.32
+2026-08,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,0.0,0,0,0,0.0
+2026-08,Afiliados | Comparadores y blogs,afiliacion,Galicia,264.0,23100,462,12,391.77
+2026-08,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,0.0,0,0,0,0.0
+2026-08,Afiliados | Comparadores y blogs,afiliacion,País Vasco,132.0,8450,169,6,259.76
+2026-08,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,154.0,9450,189,7,212.8
+2026-08,Afiliados | Comparadores y blogs,afiliacion,Canarias,132.0,8200,164,6,171.94
+2026-08,Afiliados | Comparadores y blogs,afiliacion,Murcia,286.0,20200,404,13,736.52
+2026-08,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2026-08,Afiliados | Comparadores y blogs,afiliacion,Asturias,154.0,11700,234,7,376.04
+2026-08,Afiliados | Comparadores y blogs,afiliacion,Resto,132.0,7750,155,6,776.37
+2026-08,Display | Programática,display,Andalucía,707.02,1303560,2326,24,977.39
+2026-08,Display | Programática,display,Cataluña,674.37,1156069,2228,20,860.37
+2026-08,Display | Programática,display,Madrid,567.2,1000782,1797,11,493.09
+2026-08,Display | Programática,display,C. Valenciana,406.27,647551,1299,8,352.79
+2026-08,Display | Programática,display,Galicia,211.56,378848,772,13,573.53
+2026-08,Display | Programática,display,Castilla y León,188.15,342710,629,3,122.01
+2026-08,Display | Programática,display,País Vasco,190.38,281349,645,4,174.47
+2026-08,Display | Programática,display,Castilla-La Mancha,184.5,315746,567,2,88.48
+2026-08,Display | Programática,display,Canarias,191.44,364054,645,6,269.63
+2026-08,Display | Programática,display,Murcia,134.08,257256,457,3,123.1
+2026-08,Display | Programática,display,Aragón,114.51,202041,394,1,45.65
+2026-08,Display | Programática,display,Asturias,87.82,173837,305,3,122.08
+2026-08,Display | Programática,display,Resto,285.47,435627,950,7,302.39
+2026-09,SEM | Pienso perro y gato (genérico),search,Andalucía,4600.93,91578,4605,33,1112.74
+2026-09,SEM | Pienso perro y gato (genérico),search,Cataluña,4937.59,112946,5513,29,996.44
+2026-09,SEM | Pienso perro y gato (genérico),search,Madrid,4275.89,114728,4937,42,2813.33
+2026-09,SEM | Pienso perro y gato (genérico),search,C. Valenciana,3055.77,68372,3101,35,1812.14
+2026-09,SEM | Pienso perro y gato (genérico),search,Galicia,703.78,18345,748,33,2138.18
+2026-09,SEM | Pienso perro y gato (genérico),search,Castilla y León,1239.77,23580,1206,6,279.86
+2026-09,SEM | Pienso perro y gato (genérico),search,País Vasco,1206.65,34489,1325,12,253.61
+2026-09,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,1070.79,22046,1122,25,1325.4
+2026-09,SEM | Pienso perro y gato (genérico),search,Canarias,958.37,21464,1015,6,267.06
+2026-09,SEM | Pienso perro y gato (genérico),search,Murcia,894.06,25325,994,6,157.46
+2026-09,SEM | Pienso perro y gato (genérico),search,Aragón,697.77,15697,778,0,0.0
+2026-09,SEM | Pienso perro y gato (genérico),search,Asturias,349.03,7697,334,6,114.86
+2026-09,SEM | Pienso perro y gato (genérico),search,Resto,1858.06,43388,1778,13,500.65
+2026-09,SEM | Dietético y sensible (nicho),search,Andalucía,727.86,29277,1784,13,464.24
+2026-09,SEM | Dietético y sensible (nicho),search,Cataluña,732.88,27231,1762,13,2169.84
+2026-09,SEM | Dietético y sensible (nicho),search,Madrid,711.39,28874,1767,28,1301.61
+2026-09,SEM | Dietético y sensible (nicho),search,C. Valenciana,413.97,15798,1141,0,0.0
+2026-09,SEM | Dietético y sensible (nicho),search,Galicia,108.2,3906,305,13,1083.15
+2026-09,SEM | Dietético y sensible (nicho),search,Castilla y León,180.79,6616,518,0,0.0
+2026-09,SEM | Dietético y sensible (nicho),search,País Vasco,174.84,8106,493,0,0.0
+2026-09,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,158.98,5944,396,12,1339.5
+2026-09,SEM | Dietético y sensible (nicho),search,Canarias,136.07,4863,364,0,0.0
+2026-09,SEM | Dietético y sensible (nicho),search,Murcia,125.82,4945,317,0,0.0
+2026-09,SEM | Dietético y sensible (nicho),search,Aragón,97.4,3132,246,6,601.86
+2026-09,SEM | Dietético y sensible (nicho),search,Asturias,47.5,1559,116,0,0.0
+2026-09,SEM | Dietético y sensible (nicho),search,Resto,281.43,9494,689,6,567.11
+2026-09,SEM | Accesorios,search,Andalucía,1552.54,70294,2723,0,0.0
+2026-09,SEM | Accesorios,search,Cataluña,1358.54,65724,2574,6,61.21
+2026-09,SEM | Accesorios,search,Madrid,1367.59,60480,2362,12,1199.46
+2026-09,SEM | Accesorios,search,C. Valenciana,867.96,41152,1593,0,0.0
+2026-09,SEM | Accesorios,search,Galicia,204.09,13160,395,6,495.25
+2026-09,SEM | Accesorios,search,Castilla y León,365.59,17453,677,0,0.0
+2026-09,SEM | Accesorios,search,País Vasco,356.1,19199,678,0,0.0
+2026-09,SEM | Accesorios,search,Castilla-La Mancha,314.04,17986,554,0,0.0
+2026-09,SEM | Accesorios,search,Canarias,283.5,15354,478,0,0.0
+2026-09,SEM | Accesorios,search,Murcia,267.46,17251,522,0,0.0
+2026-09,SEM | Accesorios,search,Aragón,199.05,10187,333,0,0.0
+2026-09,SEM | Accesorios,search,Asturias,102.04,5191,171,0,0.0
+2026-09,SEM | Accesorios,search,Resto,536.91,30826,974,0,0.0
+2026-09,SEM | Marca Hocicos Felices,search,Andalucía,498.45,22424,3002,14,501.3
+2026-09,SEM | Marca Hocicos Felices,search,Cataluña,532.12,29605,3144,7,410.72
+2026-09,SEM | Marca Hocicos Felices,search,Madrid,461.42,25281,2804,6,123.89
+2026-09,SEM | Marca Hocicos Felices,search,C. Valenciana,284.04,11458,1443,0,0.0
+2026-09,SEM | Marca Hocicos Felices,search,Galicia,74.19,3461,406,6,156.1
+2026-09,SEM | Marca Hocicos Felices,search,Castilla y León,130.31,6106,708,7,662.47
+2026-09,SEM | Marca Hocicos Felices,search,País Vasco,125.1,5860,732,6,392.4
+2026-09,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,107.78,5212,566,6,789.84
+2026-09,SEM | Marca Hocicos Felices,search,Canarias,101.45,4667,563,0,0.0
+2026-09,SEM | Marca Hocicos Felices,search,Murcia,93.99,3795,504,0,0.0
+2026-09,SEM | Marca Hocicos Felices,search,Aragón,64.64,3457,369,0,0.0
+2026-09,SEM | Marca Hocicos Felices,search,Asturias,37.2,1498,199,0,0.0
+2026-09,SEM | Marca Hocicos Felices,search,Resto,187.3,8575,978,0,0.0
+2026-09,Social | Meta Ads (Instagram/Facebook),social,Andalucía,1999.24,458586,5114,0,0.0
+2026-09,Social | Meta Ads (Instagram/Facebook),social,Cataluña,2065.14,516015,4993,34,1962.01
+2026-09,Social | Meta Ads (Instagram/Facebook),social,Madrid,1706.13,397601,4501,34,1960.87
+2026-09,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1235.11,235935,2705,43,1627.38
+2026-09,Social | Meta Ads (Instagram/Facebook),social,Galicia,641.62,152255,1551,13,849.14
+2026-09,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,621.01,154538,1604,6,135.72
+2026-09,Social | Meta Ads (Instagram/Facebook),social,País Vasco,546.95,120376,1340,7,454.38
+2026-09,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,497.36,108088,1256,0,0.0
+2026-09,Social | Meta Ads (Instagram/Facebook),social,Canarias,574.71,136568,1292,14,449.86
+2026-09,Social | Meta Ads (Instagram/Facebook),social,Murcia,393.14,86304,1017,14,715.11
+2026-09,Social | Meta Ads (Instagram/Facebook),social,Aragón,319.54,77516,753,0,0.0
+2026-09,Social | Meta Ads (Instagram/Facebook),social,Asturias,245.25,50552,595,0,0.0
+2026-09,Social | Meta Ads (Instagram/Facebook),social,Resto,861.97,195069,1906,6,307.14
+2026-09,Afiliados | Comparadores y blogs,afiliacion,Andalucía,396.0,32050,641,18,1424.49
+2026-09,Afiliados | Comparadores y blogs,afiliacion,Cataluña,506.0,30550,611,23,560.04
+2026-09,Afiliados | Comparadores y blogs,afiliacion,Madrid,286.0,24200,484,13,714.07
+2026-09,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,396.0,26500,530,18,1226.43
+2026-09,Afiliados | Comparadores y blogs,afiliacion,Galicia,0.0,0,0,0,0.0
+2026-09,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,0.0,0,0,0,0.0
+2026-09,Afiliados | Comparadores y blogs,afiliacion,País Vasco,0.0,0,0,0,0.0
+2026-09,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,0.0,0,0,0,0.0
+2026-09,Afiliados | Comparadores y blogs,afiliacion,Canarias,0.0,0,0,0,0.0
+2026-09,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2026-09,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2026-09,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2026-09,Afiliados | Comparadores y blogs,afiliacion,Resto,132.0,8400,168,6,107.69
+2026-09,Display | Programática,display,Andalucía,804.83,1509174,2809,16,645.33
+2026-09,Display | Programática,display,Cataluña,713.52,1181619,2510,16,655.53
+2026-09,Display | Programática,display,Madrid,634.87,1016161,2219,23,1029.67
+2026-09,Display | Programática,display,C. Valenciana,469.89,786202,1494,14,606.86
+2026-09,Display | Programática,display,Galicia,279.09,460728,957,13,569.07
+2026-09,Display | Programática,display,Castilla y León,225.52,398961,717,3,132.06
+2026-09,Display | Programática,display,País Vasco,214.05,335461,693,4,183.27
+2026-09,Display | Programática,display,Castilla-La Mancha,198.49,308798,661,7,287.55
+2026-09,Display | Programática,display,Canarias,200.59,297455,628,3,132.29
+2026-09,Display | Programática,display,Murcia,146.28,217111,459,3,130.52
+2026-09,Display | Programática,display,Aragón,122.02,219067,392,2,80.1
+2026-09,Display | Programática,display,Asturias,102.7,200802,380,1,41.73
+2026-09,Display | Programática,display,Resto,330.57,530376,1130,5,229.95
+2026-10,SEM | Pienso perro y gato (genérico),search,Andalucía,5215.5,139710,5672,42,2958.82
+2026-10,SEM | Pienso perro y gato (genérico),search,Cataluña,4982.07,125395,5594,25,1336.79
+2026-10,SEM | Pienso perro y gato (genérico),search,Madrid,4526.33,125907,5005,23,691.03
+2026-10,SEM | Pienso perro y gato (genérico),search,C. Valenciana,3098.94,77534,3442,30,1028.88
+2026-10,SEM | Pienso perro y gato (genérico),search,Galicia,694.92,15054,679,18,778.8
+2026-10,SEM | Pienso perro y gato (genérico),search,Castilla y León,1230.83,33982,1425,6,132.56
+2026-10,SEM | Pienso perro y gato (genérico),search,País Vasco,1303.53,29087,1463,0,0.0
+2026-10,SEM | Pienso perro y gato (genérico),search,Castilla-La Mancha,1040.59,22619,1027,0,0.0
+2026-10,SEM | Pienso perro y gato (genérico),search,Canarias,1066.63,24404,1194,6,308.5
+2026-10,SEM | Pienso perro y gato (genérico),search,Murcia,825.31,16271,794,14,435.4
+2026-10,SEM | Pienso perro y gato (genérico),search,Aragón,681.31,18431,716,20,1257.02
+2026-10,SEM | Pienso perro y gato (genérico),search,Asturias,336.18,8372,386,0,0.0
+2026-10,SEM | Pienso perro y gato (genérico),search,Resto,1841.83,43023,2006,6,469.88
+2026-10,SEM | Dietético y sensible (nicho),search,Andalucía,739.16,27680,1845,14,912.31
+2026-10,SEM | Dietético y sensible (nicho),search,Cataluña,713.94,28659,1720,12,632.95
+2026-10,SEM | Dietético y sensible (nicho),search,Madrid,768.58,29775,2158,7,896.18
+2026-10,SEM | Dietético y sensible (nicho),search,C. Valenciana,434.51,20142,1249,13,731.03
+2026-10,SEM | Dietético y sensible (nicho),search,Galicia,114.13,4719,322,0,0.0
+2026-10,SEM | Dietético y sensible (nicho),search,Castilla y León,199.44,6630,525,0,0.0
+2026-10,SEM | Dietético y sensible (nicho),search,País Vasco,188.29,8780,525,6,200.18
+2026-10,SEM | Dietético y sensible (nicho),search,Castilla-La Mancha,175.81,6018,477,0,0.0
+2026-10,SEM | Dietético y sensible (nicho),search,Canarias,162.01,6213,410,0,0.0
+2026-10,SEM | Dietético y sensible (nicho),search,Murcia,137.33,5251,381,0,0.0
+2026-10,SEM | Dietético y sensible (nicho),search,Aragón,106.0,4806,296,7,171.62
+2026-10,SEM | Dietético y sensible (nicho),search,Asturias,52.77,2105,149,0,0.0
+2026-10,SEM | Dietético y sensible (nicho),search,Resto,263.96,8864,664,13,543.71
+2026-10,SEM | Accesorios,search,Andalucía,1470.05,69851,2601,0,0.0
+2026-10,SEM | Accesorios,search,Cataluña,1437.85,71751,2595,0,0.0
+2026-10,SEM | Accesorios,search,Madrid,1583.51,71267,2866,0,0.0
+2026-10,SEM | Accesorios,search,C. Valenciana,995.79,44850,1704,0,0.0
+2026-10,SEM | Accesorios,search,Galicia,218.26,10747,374,0,0.0
+2026-10,SEM | Accesorios,search,Castilla y León,368.79,22833,728,0,0.0
+2026-10,SEM | Accesorios,search,País Vasco,425.35,24570,825,0,0.0
+2026-10,SEM | Accesorios,search,Castilla-La Mancha,325.09,17548,540,0,0.0
+2026-10,SEM | Accesorios,search,Canarias,299.93,18513,573,0,0.0
+2026-10,SEM | Accesorios,search,Murcia,264.87,15616,531,6,394.85
+2026-10,SEM | Accesorios,search,Aragón,216.83,12917,406,0,0.0
+2026-10,SEM | Accesorios,search,Asturias,100.27,5092,174,0,0.0
+2026-10,SEM | Accesorios,search,Resto,567.21,28239,950,0,0.0
+2026-10,SEM | Marca Hocicos Felices,search,Andalucía,499.91,22289,2532,0,0.0
+2026-10,SEM | Marca Hocicos Felices,search,Cataluña,520.47,24866,2989,0,0.0
+2026-10,SEM | Marca Hocicos Felices,search,Madrid,533.49,27469,2908,0,0.0
+2026-10,SEM | Marca Hocicos Felices,search,C. Valenciana,338.51,16977,1887,0,0.0
+2026-10,SEM | Marca Hocicos Felices,search,Galicia,77.59,3691,399,0,0.0
+2026-10,SEM | Marca Hocicos Felices,search,Castilla y León,126.55,6065,703,0,0.0
+2026-10,SEM | Marca Hocicos Felices,search,País Vasco,128.33,5921,663,13,541.0
+2026-10,SEM | Marca Hocicos Felices,search,Castilla-La Mancha,110.24,5319,659,0,0.0
+2026-10,SEM | Marca Hocicos Felices,search,Canarias,98.89,4435,599,0,0.0
+2026-10,SEM | Marca Hocicos Felices,search,Murcia,98.38,4026,532,0,0.0
+2026-10,SEM | Marca Hocicos Felices,search,Aragón,72.54,3309,372,0,0.0
+2026-10,SEM | Marca Hocicos Felices,search,Asturias,36.5,1594,203,0,0.0
+2026-10,SEM | Marca Hocicos Felices,search,Resto,187.98,7696,1035,0,0.0
+2026-10,Social | Meta Ads (Instagram/Facebook),social,Andalucía,2181.37,422933,4989,19,764.45
+2026-10,Social | Meta Ads (Instagram/Facebook),social,Cataluña,1856.66,370989,4626,0,0.0
+2026-10,Social | Meta Ads (Instagram/Facebook),social,Madrid,1670.19,354870,3821,28,1673.18
+2026-10,Social | Meta Ads (Instagram/Facebook),social,C. Valenciana,1396.07,322460,3171,29,1051.42
+2026-10,Social | Meta Ads (Instagram/Facebook),social,Galicia,664.22,128768,1509,29,1077.87
+2026-10,Social | Meta Ads (Instagram/Facebook),social,Castilla y León,580.35,134007,1320,7,367.35
+2026-10,Social | Meta Ads (Instagram/Facebook),social,País Vasco,591.39,139828,1455,6,596.92
+2026-10,Social | Meta Ads (Instagram/Facebook),social,Castilla-La Mancha,549.9,112854,1341,0,0.0
+2026-10,Social | Meta Ads (Instagram/Facebook),social,Canarias,562.97,138540,1459,0,0.0
+2026-10,Social | Meta Ads (Instagram/Facebook),social,Murcia,399.95,75942,909,0,0.0
+2026-10,Social | Meta Ads (Instagram/Facebook),social,Aragón,349.64,83827,862,0,0.0
+2026-10,Social | Meta Ads (Instagram/Facebook),social,Asturias,234.69,46913,550,0,0.0
+2026-10,Social | Meta Ads (Instagram/Facebook),social,Resto,958.56,188718,2223,0,0.0
+2026-10,Afiliados | Comparadores y blogs,afiliacion,Andalucía,418.0,33700,674,19,912.39
+2026-10,Afiliados | Comparadores y blogs,afiliacion,Cataluña,132.0,10250,205,6,266.92
+2026-10,Afiliados | Comparadores y blogs,afiliacion,Madrid,286.0,23150,463,13,715.96
+2026-10,Afiliados | Comparadores y blogs,afiliacion,C. Valenciana,154.0,8850,177,7,299.24
+2026-10,Afiliados | Comparadores y blogs,afiliacion,Galicia,0.0,0,0,0,0.0
+2026-10,Afiliados | Comparadores y blogs,afiliacion,Castilla y León,0.0,0,0,0,0.0
+2026-10,Afiliados | Comparadores y blogs,afiliacion,País Vasco,154.0,10050,201,7,520.38
+2026-10,Afiliados | Comparadores y blogs,afiliacion,Castilla-La Mancha,0.0,0,0,0,0.0
+2026-10,Afiliados | Comparadores y blogs,afiliacion,Canarias,286.0,25000,500,13,516.63
+2026-10,Afiliados | Comparadores y blogs,afiliacion,Murcia,0.0,0,0,0,0.0
+2026-10,Afiliados | Comparadores y blogs,afiliacion,Aragón,0.0,0,0,0,0.0
+2026-10,Afiliados | Comparadores y blogs,afiliacion,Asturias,0.0,0,0,0,0.0
+2026-10,Afiliados | Comparadores y blogs,afiliacion,Resto,154.0,12450,249,7,1085.16
+2026-10,Display | Programática,display,Andalucía,927.87,1752533,2994,15,626.91
+2026-10,Display | Programática,display,Cataluña,774.54,1220330,2805,12,501.18
+2026-10,Display | Programática,display,Madrid,746.15,1264473,2552,14,623.37
+2026-10,Display | Programática,display,C. Valenciana,536.69,818520,1629,11,468.06
+2026-10,Display | Programática,display,Galicia,266.05,364636,808,9,403.31
+2026-10,Display | Programática,display,Castilla y León,246.97,373343,854,3,122.81
+2026-10,Display | Programática,display,País Vasco,225.03,300659,682,4,166.39
+2026-10,Display | Programática,display,Castilla-La Mancha,213.58,425302,753,1,44.08
+2026-10,Display | Programática,display,Canarias,218.29,345536,662,3,120.48
+2026-10,Display | Programática,display,Murcia,153.53,276093,533,3,133.53
+2026-10,Display | Programática,display,Aragón,126.38,201139,426,3,122.19
+2026-10,Display | Programática,display,Asturias,95.73,182792,348,1,45.26
+2026-10,Display | Programática,display,Resto,352.23,508852,1104,5,221.51

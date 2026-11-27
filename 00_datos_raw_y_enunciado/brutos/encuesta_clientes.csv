@@ -1,0 +1,1905 @@
+﻿respuesta_id,customer_id,fecha_respuesta,especie,edad_mascota,tiene_problema_alimentario,tipo_problema,motivo_principal_compra,le_interesaria_suscripcion,numero_mascotas_en_casa
+R00001,,2021-06-21 21:09:30,PERRO,menos de 1,Sí,Problemas digestivos,Calidad de ingredientes,Sí,1
+R00002,C000002,2021-06-22 10:30:11,Perro,7 años,Sí,Intolerancia,Comodidad (envío a casa),Quizá,3
+R00003,C000003,2021-06-19 09:41:25,perro,1 años,Sí,Alergia alimentaria,Calidad de ingredientes,Quizá,1
+R00004,C000005,2021-06-18 09:08:22,Perro,5,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R00005,C000006,2021-06-28 15:14:44,perro,6 años,Sí,Alergia alimentaria,Precio,Quizá,1
+R00006,,2021-06-30 16:33:15,Perro,7 años,Sí,Alergia alimentaria,Recomendación del veterinario,No,1
+R00007,C000010,2021-06-17 16:35:24,Perro,"4,5",Sí,Problemas digestivos,Precio,Sí,1
+R00008,,2021-07-05 08:49:29,Perro,5 años,Sí,Sobrepeso,Calidad de ingredientes,No,1
+R00009,C000016,2021-07-01 22:04:07,Gato,uno,Sí,Problemas digestivos,Precio,No,2
+R00010,C000018,2021-07-04 14:21:58,Perro,8m,Sí,Problemas digestivos,Precio,Sí,2
+R00011,,2021-07-04 11:45:44,Perro,5 años y pico,Sí,Sobrepeso,Calidad de ingredientes,Quizá,2
+R00012,C000022,2021-07-12 12:07:22,Perro,3 años,Sí,Sobrepeso,Precio,No,1
+R00013,C000023,2021-07-07 16:07:54,Gato,2 años,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00014,C000024,2021-07-28 10:53:39,Perro,6 años y pico,Sí,Problema renal,Recomendación del veterinario,Sí,1
+R00015,,2021-08-03 17:52:26,perrito ,3 años,Sí,Sobrepeso,Precio,Quizá,1
+R00016,C000027,2021-07-26 20:42:55,Gato,2 años,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00017,C000029,2021-08-05 15:58:01,gato,4,Sí,Intolerancia,Precio,Quizá,2
+R00018,C000030,2021-08-02 14:41:03,Perro,4,Sí,Sobrepeso,Precio,Sí,1
+R00019,,2021-08-02 17:49:39,perro,1,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R00020,C000032,2021-08-12 19:56:51,Gato,seis,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R00021,C000033,2021-08-03 18:51:29,Perro,1,Sí,Problemas digestivos,Precio,Sí,1
+R00022,,2021-07-29 09:17:16,perro,7 años,Sí,Sobrepeso,Recomendación del veterinario,Quizá,3
+R00023,C000036,2021-08-03 10:15:13,Gato,8,Sí,Problema renal,Precio,Sí,1
+R00024,C000039,2021-08-05 18:02:19,gato,"5,5",Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00025,C000042,2021-08-09 14:15:03,perrito ,2 años,Sí,Problema renal,Precio,Sí,1
+R00026,C000043,2021-08-26 13:44:19,Gato,1 años,Sí,Intolerancia,Comodidad (envío a casa),Sí,1
+R00027,,2021-08-03 20:09:44,Gato,7,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00028,C000045,2021-08-23 15:40:28,Perro,7 años,Sí,Problema renal,Precio,Sí,1
+R00029,C000048,2021-08-09 18:03:50,Gato,uno,Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,1
+R00030,C000050,2021-08-26 18:54:06,PERRO,5,Sí,Alergia alimentaria,Precio,No,1
+R00031,,2021-08-30 17:45:10,Perro,4,Sí,Sobrepeso,Calidad de ingredientes,Sí,2
+R00032,C000058,2021-08-27 17:28:11,perro,6 años,Sí,Intolerancia,Recomendación del veterinario,Sí,1
+R00033,C000059,2021-09-11 18:35:32,perro,3,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00034,C000064,2021-08-30 13:23:50,PERRO,8,Sí,Intolerancia,Precio,Sí,1
+R00035,C000067,2021-08-27 11:28:58,Perro,"5,5",Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00036,C000068,2021-09-16 11:30:32,Gato,3,Sí,Alergia alimentaria,Precio,Quizá,1
+R00037,C000071,2021-09-21 22:14:51,gatito ,4,Sí,Problema renal,Recomendación del veterinario,Sí,1
+R00038,C000073,2021-09-25 14:16:17,PERRO,1 años,Sí,Problemas digestivos,Calidad de ingredientes,Quizá,1
+R00039,C000079,2021-09-29 21:40:08,PERRO,aprox 7,Sí,Sobrepeso,Precio,Quizá,2
+R00040,C000080,2021-10-04 21:56:21,gato,8,Sí,Sobrepeso,Precio,Sí,2
+R00041,C000084,2021-09-25 13:24:07,Gato,3,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00042,C000087,2021-10-04 10:20:01,perrito ,7 meses,Sí,Problemas digestivos,Precio,Sí,1
+R00043,C000090,2021-10-10 16:27:09,Perro,1 y medio,Sí,Piel sensible / picores,Comodidad (envío a casa),Quizá,1
+R00044,C000092,2021-10-06 18:42:10,Gato,1 años,Sí,Alergia alimentaria,Precio,Sí,1
+R00045,,2021-10-08 10:26:55,Gato,aprox 7,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R00046,C000095,2021-10-11 23:04:29,Perro,aprox 7,Sí,Alergia alimentaria,Precio,Sí,2
+R00047,C000096,2021-10-02 10:46:28,perro,aprox 6,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00048,C000097,2021-10-09 14:49:25,Gato,1,Sí,Problemas digestivos,Comodidad (envío a casa),Quizá,1
+R00049,C000098,2021-10-04 19:34:11,Gato,2,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00050,,2021-10-05 20:27:58,Gato,3,Sí,Problema urinario,Recomendación del veterinario,Sí,1
+R00051,C000103,2021-10-18 12:47:26,Perro,6 años,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00052,,2021-10-02 23:32:31,gato,6 y medio,Sí,Sobrepeso,Precio,Sí,1
+R00053,C000105,2021-10-20 21:24:53,gato,6,Sí,Problemas digestivos,Calidad de ingredientes,Sí,1
+R00054,C000107,2021-10-18 18:48:26,Gato,7,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,2
+R00055,C000108,2021-10-13 10:48:53,perro,8,Sí,Alergia alimentaria,Calidad de ingredientes,Quizá,1
+R00056,C000113,2021-10-11 13:31:08,perro,2,Sí,Piel sensible / picores,Recomendación del veterinario,Sí,1
+R00057,,2021-10-18 10:56:48,Perro,2 años,Sí,Problemas digestivos,Calidad de ingredientes,Sí,1
+R00058,C000116,2021-10-30 17:59:17,Gato,4,Sí,Problema renal,Precio,Sí,2
+R00059,C000116,2021-10-30 18:28:17,Gato,4,Sí,Problema renal,Precio,Sí,2
+R00060,C000117,2021-11-03 10:28:45,Gato,2,Sí,Sobrepeso,Calidad de ingredientes,Quizá,3
+R00061,C000118,2021-10-14 11:04:28,Perro,cachorro,Sí,Intolerancia,Recomendación del veterinario,Quizá,1
+R00062,C000122,2021-11-11 22:31:56,Perro,4 años,Sí,Intolerancia,Recomendación del veterinario,Sí,1
+R00063,C000126,2021-10-30 11:35:17,gato,5,Sí,Intolerancia,Calidad de ingredientes,Sí,1
+R00064,C000127,2021-11-04 12:36:28,Perro,7,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00065,C000131,2021-11-10 10:35:18,Perro,3,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00066,C000134,2021-11-10 21:42:30,Gato,5,Sí,Problemas digestivos,Recomendación del veterinario,Sí,1
+R00067,C000136,2021-11-17 09:28:22,Gato,3,Sí,Intolerancia,Recomendación del veterinario,Sí,1
+R00068,C000139,2021-11-22 18:43:22,Perro,menos de 1,Sí,Intolerancia,Recomendación del veterinario,No,1
+R00069,C000140,2021-11-20 22:32:02,Perro,7,Sí,Piel sensible / picores,Calidad de ingredientes,No,1
+R00070,C000141,2021-11-27 16:45:28,Perro,cinco,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00071,C000142,2021-11-11 09:47:59,perrito ,5,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00072,C000147,2021-11-19 09:23:51,Gato,menos de 1,Sí,Problema urinario,Calidad de ingredientes,Quizá,1
+R00073,C000153,2021-12-17 17:42:27,Gato,4,Sí,Alergia alimentaria,Calidad de ingredientes,Quizá,1
+R00074,,2021-12-09 20:53:48,Perro,3,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00075,C000160,2021-12-08 12:16:47,perrito ,6m,Sí,Piel sensible / picores,Precio,Sí,1
+R00076,C000166,2021-12-01 19:15:30,Perro,4,Sí,Sobrepeso,Precio,Sí,2
+R00077,C000169,2021-12-12 09:15:59,GATO,7 años,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00078,C000171,2021-12-10 15:52:34,Perro,1,Sí,Alergia alimentaria,Precio,Sí,1
+R00079,C000176,2021-12-27 16:48:27,Gato,5 años,Sí,Sobrepeso,Comodidad (envío a casa),Sí,2
+R00080,,2021-12-23 22:47:02,Perro,4,Sí,Problemas digestivos,Recomendación del veterinario,No,2
+R00081,C000182,2022-01-04 12:17:57,perro,3 años,Sí,Problemas digestivos,Precio,Sí,1
+R00082,C000183,2022-01-05 14:40:21,perro,aprox 4,Sí,Problemas digestivos,Precio,Sí,1
+R00083,C000184,2022-01-04 20:31:43,GATO,cachorro,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,2
+R00084,C000188,2021-12-31 22:31:16,Perro,menos de 1,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R00085,C000189,2022-01-13 19:36:38,Gato,4,Sí,Problemas digestivos,Precio,No,3
+R00086,C000190,2022-01-04 20:12:16,Perro,3,Sí,Sobrepeso,Precio,Sí,1
+R00087,C000191,2022-01-09 11:25:22,Perro,5,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00088,C000193,2021-12-29 10:56:07,Gato,1,Sí,Problema renal,Precio,Quizá,1
+R00089,,2022-01-08 20:25:24,Perro,aprox 2,Sí,Piel sensible / picores,Comodidad (envío a casa),Quizá,1
+R00090,C000195,2021-12-29 19:40:14,Gato,aprox 4,Sí,Problemas digestivos,Recomendación del veterinario,Quizá,1
+R00091,C000198,2022-01-14 09:03:20,gato,8,Sí,Intolerancia,Precio,No,1
+R00092,C000199,2022-01-01 10:59:49,Perro,dos,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R00093,C000203,2022-01-16 17:00:24,Perro,8,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00094,C000204,2022-01-22 19:49:31,gato,3,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00095,C000206,2022-01-15 19:33:30,Gato,"1,5",Sí,Problema renal,Comodidad (envío a casa),Sí,1
+R00096,C000208,2022-01-14 17:00:06,Perro,3,Sí,Alergia alimentaria,Precio,Sí,2
+R00097,C000209,2022-01-14 19:22:12,Perro,2,Sí,Intolerancia,Precio,Sí,2
+R00098,C000210,2022-01-07 15:58:10,perro,4,Sí,Sobrepeso,Recomendación del veterinario,Quizá,2
+R00099,,2022-01-18 12:59:39,Perro,menos de 1,Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,2
+R00100,,2022-01-18 23:27:55,perrito ,3 años,Sí,Alergia alimentaria,Precio,Quizá,1
+R00101,C000214,2022-02-01 21:24:43,perro,3,Sí,Intolerancia,Comodidad (envío a casa),No,2
+R00102,C000216,2022-01-20 16:00:51,Gato,2,Sí,Alergia alimentaria,Precio,Quizá,1
+R00103,C000219,2022-01-30 22:54:07,Perro,uno,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R00104,C000221,2022-02-04 18:34:18,perro,6 años,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R00105,C000225,2022-02-07 14:55:21,perro,6 años,Sí,Sobrepeso,Precio,No,1
+R00106,C000226,2022-01-27 19:02:03,Perro,8,Sí,Intolerancia,Precio,Sí,1
+R00107,C000227,2022-02-08 21:46:15,Gato,2 años,Sí,Problemas digestivos,Precio,Sí,1
+R00108,C000229,2022-01-27 21:53:32,Perro,6 y medio,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00109,C000230,2022-01-28 16:48:40,Perro,4 años,Sí,Alergia alimentaria,Calidad de ingredientes,No,1
+R00110,C000231,2022-01-28 12:13:39,Perro,7,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00111,C000234,2022-02-13 17:51:52,Perro,dos,Sí,Problemas digestivos,Precio,Quizá,1
+R00112,C000237,2022-02-23 22:09:41,Perro,6,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R00113,C000241,2022-02-10 22:21:20,Perro,"2,5",Sí,Intolerancia,Recomendación del veterinario,No,1
+R00114,C000244,2022-02-19 20:03:24,GATO,3 y medio,Sí,Problema renal,Comodidad (envío a casa),Sí,2
+R00115,,2022-02-24 21:45:21,perro,6,Sí,Problemas digestivos,Precio,Quizá,2
+R00116,,2022-03-07 16:46:37,Perro,aprox 4,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R00117,C000250,2022-03-11 10:38:13,perrito ,7,Sí,Sobrepeso,Precio,Quizá,1
+R00118,C000253,2022-03-04 20:24:15,perrito ,aprox 2,Sí,Problemas digestivos,Recomendación del veterinario,Sí,1
+R00119,C000255,2022-03-03 14:51:14,Perro,seis,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,1
+R00120,C000257,2022-03-11 10:50:17,Gato,6,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00121,C000262,2022-03-15 13:37:34,Perro,4,Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,1
+R00122,C000264,2022-03-01 17:09:57,Gato,5,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00123,C000266,2022-03-14 20:40:52,perrito ,5m,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,2
+R00124,C000267,2022-03-02 09:40:34,gato,4,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00125,,2022-03-24 18:37:16,Perro,5m,Sí,Piel sensible / picores,Precio,Quizá,1
+R00126,C000269,2022-03-04 11:19:05,gato,2 y medio,Sí,Alergia alimentaria,Calidad de ingredientes,Sí,1
+R00127,C000270,2022-03-07 21:53:23,PERRO,5,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00128,C000271,2022-03-24 08:53:32,Perro,3 años,Sí,Problema renal,Comodidad (envío a casa),Sí,2
+R00129,C000271,2022-03-24 09:16:32,Perro,3 años,Sí,Problema renal,Comodidad (envío a casa),Sí,2
+R00130,C000272,2022-03-27 10:28:19,Perro,5,Sí,Problema renal,Precio,Quizá,2
+R00131,C000274,2022-03-28 18:58:14,Perro,3,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00132,C000277,2022-03-23 09:17:34,perro,7,Sí,Piel sensible / picores,Calidad de ingredientes,Quizá,1
+R00133,C000279,2022-03-12 10:04:37,Perro,3m,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R00134,C000281,2022-03-18 15:04:05,perro,8,Sí,Problemas digestivos,Recomendación del veterinario,No,1
+R00135,C000287,2022-03-25 18:07:23,Perro,"1,5",Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,2
+R00136,C000289,2022-04-09 10:03:01,gato,1,Sí,Problema renal,Comodidad (envío a casa),Sí,1
+R00137,C000291,2022-04-08 19:36:45,Gato,7,Sí,Problema renal,Precio,Quizá,1
+R00138,,2022-03-27 12:58:13,Gato,2 y medio,Sí,Problema renal,Recomendación del veterinario,Sí,1
+R00139,C000299,2022-04-21 19:23:04,Perro,5 años,Sí,Sobrepeso,Calidad de ingredientes,Quizá,1
+R00140,C000301,2022-04-05 22:00:12,Gato,4,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00141,C000302,2022-04-08 14:53:38,Perro,2 años,Sí,Sobrepeso,Precio,Sí,1
+R00142,C000304,2022-04-20 17:43:22,Gato,4,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00143,C000305,2022-04-10 15:44:59,gatito ,6,Sí,Alergia alimentaria,Comodidad (envío a casa),No,1
+R00144,C000306,2022-04-05 22:25:31,perrito ,8,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00145,,2022-04-17 20:16:43,Perro,"7,5",Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00146,C000310,2022-04-07 20:11:17,gato,"2,5",Sí,Problema renal,Precio,Sí,1
+R00147,C000312,2022-04-22 11:55:42,Gato,"1,5",Sí,Problemas digestivos,Calidad de ingredientes,Quizá,1
+R00148,C000313,2022-04-13 11:28:16,Perro,6 años y pico,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00149,C000314,2022-04-29 10:57:24,Perro,5 años,Sí,Alergia alimentaria,Precio,Sí,1
+R00150,C000315,2022-04-11 17:43:26,perro,1 años,Sí,Alergia alimentaria,Precio,Quizá,1
+R00151,,2022-04-09 20:50:54,Perro,2,Sí,Sobrepeso,Precio,Sí,1
+R00152,C000319,2022-05-04 14:28:49,Gato,5 años,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R00153,C000321,2022-05-08 19:32:52,Gato,"5,5",Sí,Problema renal,Comodidad (envío a casa),Sí,1
+R00154,C000322,2022-04-25 14:41:04,Perro,1 años,Sí,Problemas digestivos,Precio,Quizá,1
+R00155,C000330,2022-04-22 18:05:51,Gato,5 años,Sí,Sobrepeso,Precio,Sí,1
+R00156,C000334,2022-04-29 17:18:38,perro,4m,Sí,Alergia alimentaria,Precio,No,1
+R00157,C000336,2022-05-14 13:53:59,GATO,2 años,Sí,Problema renal,Calidad de ingredientes,No,1
+R00158,C000337,2022-05-16 18:24:51,Perro,cuatro,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00159,C000339,2022-04-29 10:18:55,gato,1 años y pico,Sí,Problema renal,Recomendación del veterinario,No,1
+R00160,C000340,2022-05-02 09:45:10,Perro,seis,Sí,Sobrepeso,Precio,Sí,1
+R00161,C000342,2022-05-07 17:17:59,Gato,1,Sí,Problema renal,Calidad de ingredientes,Sí,1
+R00162,C000344,2022-05-03 20:57:55,Gato,6,Sí,Problema urinario,Recomendación del veterinario,No,1
+R00163,C000347,2022-05-13 14:52:08,Gato,4,Sí,Sobrepeso,Calidad de ingredientes,Sí,2
+R00164,C000349,2022-05-18 19:17:37,Perro,1,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R00165,C000352,2022-05-07 19:14:33,Gato,6,Sí,Sobrepeso,Comodidad (envío a casa),Sí,2
+R00166,C000354,2022-05-16 15:41:10,Gato,2,Sí,Sobrepeso,Precio,Sí,1
+R00167,C000355,2022-05-08 14:10:06,Gato,siete,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00168,C000357,2022-05-29 21:48:38,gato,2 años y pico,Sí,Sobrepeso,Precio,Quizá,2
+R00169,C000358,2022-05-26 21:50:09,Perro,6,Sí,Alergia alimentaria,Precio,Quizá,1
+R00170,C000360,2022-05-22 14:39:59,perro,5,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00171,C000362,2022-05-27 22:25:34,Perro,6,Sí,Sobrepeso,Calidad de ingredientes,Quizá,1
+R00172,C000363,2022-05-19 10:47:32,Perro,2,Sí,Intolerancia,Precio,Sí,1
+R00173,,2022-06-01 12:06:58,Gato,3,Sí,Sobrepeso,Recomendación del veterinario,No,2
+R00174,C000373,2022-06-01 11:18:38,Perro,4,Sí,Problemas digestivos,Precio,Sí,1
+R00175,C000374,2022-06-05 16:40:19,Perro,4 años,Sí,Intolerancia,Precio,Sí,1
+R00176,C000377,2022-05-31 11:36:22,Perro,3 años y pico,Sí,Sobrepeso,Precio,Quizá,2
+R00177,C000378,2022-05-31 17:32:17,Gato,4 y medio,Sí,Intolerancia,Calidad de ingredientes,Quizá,1
+R00178,C000379,2022-06-04 08:25:22,gato,5,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00179,C000380,2022-06-06 20:56:33,Gato,7 años y pico,Sí,Problemas digestivos,Precio,Sí,1
+R00180,C000382,2022-06-08 18:26:22,Perro,3,Sí,Problemas digestivos,Precio,Sí,2
+R00181,C000383,2022-05-30 18:38:01,GATO,8,Sí,Problema renal,Precio,Sí,1
+R00182,C000385,2022-05-30 15:56:38,Perro,2 años y pico,Sí,Sobrepeso,Calidad de ingredientes,No,1
+R00183,C000386,2022-06-15 13:47:32,Perro,5,Sí,Sobrepeso,Precio,Quizá,1
+R00184,C000387,2022-06-14 09:52:17,Gato,aprox 5,Sí,Problema urinario,Recomendación del veterinario,No,2
+R00185,C000388,2022-06-19 18:50:25,Gato,2 años,Sí,Problema renal,Precio,Sí,1
+R00186,C000389,2022-06-13 21:05:53,gato,2 y medio,Sí,Problema renal,Precio,Sí,1
+R00187,,2022-05-31 23:17:40,PERRO,4,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00188,C000393,2022-06-13 12:55:40,PERRO,6,Sí,Sobrepeso,Recomendación del veterinario,No,2
+R00189,,2022-06-11 09:46:22,gato,3,Sí,Alergia alimentaria,Calidad de ingredientes,Quizá,1
+R00190,C000396,2022-06-24 22:25:30,Gato,2,Sí,Problemas digestivos,Precio,Quizá,1
+R00191,,2022-06-16 13:23:21,Perro,4,Sí,Sobrepeso,Precio,Sí,2
+R00192,C000398,2022-06-16 18:23:09,gato,"4,5",Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00193,C000399,2022-06-24 10:27:04,Gato,6,Sí,Alergia alimentaria,Precio,Sí,1
+R00194,C000404,2022-06-15 17:19:06,perro,2,Sí,Problema renal,Recomendación del veterinario,Quizá,2
+R00195,C000405,2022-06-30 18:08:43,gato,4,Sí,Sobrepeso,Precio,Sí,1
+R00196,C000406,2022-06-13 11:32:33,perrito ,dos,Sí,Intolerancia,Recomendación del veterinario,Sí,1
+R00197,,2022-07-04 17:30:55,Gato,7,Sí,Sobrepeso,Calidad de ingredientes,No,2
+R00198,C000411,2022-06-24 18:56:32,Perro,7,Sí,Problema renal,Precio,Sí,2
+R00199,C000412,2022-06-26 13:25:19,perro,3 años,Sí,Alergia alimentaria,Precio,Sí,1
+R00200,C000415,2022-07-06 22:54:53,PERRO,4,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,1
+R00201,C000416,2022-06-23 12:00:26,Gato,9 meses,Sí,Problema urinario,Precio,Sí,2
+R00202,C000419,2022-06-27 15:58:59,perro,5,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00203,C000420,2022-07-01 17:36:56,PERRO,3,Sí,Piel sensible / picores,Precio,Sí,2
+R00204,C000423,2022-06-25 22:56:48,Gato,6 meses,Sí,Alergia alimentaria,Recomendación del veterinario,No,2
+R00205,C000425,2022-07-06 11:12:52,Gato,7 años,Sí,Problema renal,Calidad de ingredientes,Sí,1
+R00206,,2022-07-03 09:39:24,perro,2,Sí,Problema renal,Calidad de ingredientes,Sí,3
+R00207,C000427,2022-07-13 12:45:13,Gato,1,Sí,Problema renal,Recomendación del veterinario,Sí,1
+R00208,C000430,2022-07-21 22:02:32,Perro,cinco,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00209,C000431,2022-07-08 16:19:40,Perro,cachorro,Sí,Problemas digestivos,Precio,Sí,1
+R00210,C000434,2022-07-21 09:27:16,Perro,aprox 2,Sí,Piel sensible / picores,Precio,Quizá,1
+R00211,C000436,2022-07-21 10:03:07,perrito ,menos de 1,Sí,Intolerancia,Comodidad (envío a casa),Sí,1
+R00212,C000437,2022-07-11 11:40:16,perro,6 años,Sí,Sobrepeso,Recomendación del veterinario,Quizá,2
+R00213,C000439,2022-07-18 17:48:30,Perro,6 años,Sí,Sobrepeso,Precio,Sí,1
+R00214,C000440,2022-07-10 14:19:27,Gato,7m,Sí,Problema renal,Calidad de ingredientes,Sí,2
+R00215,C000441,2022-07-16 10:26:24,Gato,8,Sí,Problemas digestivos,Recomendación del veterinario,Quizá,1
+R00216,C000442,2022-07-09 09:24:05,Gato,dos,Sí,Intolerancia,Comodidad (envío a casa),Sí,1
+R00217,C000446,2022-07-18 10:09:25,perro,6,Sí,Problema renal,Precio,Sí,1
+R00218,,2022-07-22 17:39:18,Perro,7,Sí,Problema renal,Comodidad (envío a casa),Quizá,1
+R00219,C000454,2022-07-30 21:11:07,Perro,8,Sí,Problemas digestivos,Precio,Sí,2
+R00220,C000456,2022-08-03 09:15:59,perro,4 y medio,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00221,C000457,2022-07-27 22:35:36,Perro,4 meses,Sí,Problemas digestivos,Precio,Sí,2
+R00222,C000458,2022-07-30 14:16:28,perrito ,7 años,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,1
+R00223,C000459,2022-07-28 22:58:51,Perro,cachorro,Sí,Piel sensible / picores,Precio,Sí,1
+R00224,C000461,2022-07-25 21:53:22,Perro,3,Sí,Alergia alimentaria,Precio,Sí,1
+R00225,C000461,2022-07-25 22:20:22,Perro,3,Sí,Alergia alimentaria,Precio,Sí,1
+R00226,C000465,2022-07-24 17:47:53,PERRO,5,Sí,Piel sensible / picores,Precio,Quizá,1
+R00227,C000466,2022-07-30 10:38:04,perro,4 años y pico,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00228,C000467,2022-08-11 12:33:35,Gato,2 años,Sí,Intolerancia,Recomendación del veterinario,Sí,1
+R00229,C000468,2022-07-29 09:06:10,Perro,10 meses,Sí,Alergia alimentaria,Precio,Sí,2
+R00230,C000471,2022-08-17 19:03:19,Gato,8 años,Sí,Sobrepeso,Precio,Sí,2
+R00231,C000472,2022-07-29 19:17:19,Gato,2,Sí,Alergia alimentaria,Precio,Sí,2
+R00232,C000474,2022-08-02 10:05:04,Perro,"3,5",Sí,Sobrepeso,Precio,Sí,1
+R00233,C000475,2022-08-03 15:21:22,gatito ,8,Sí,Alergia alimentaria,Precio,Quizá,2
+R00234,C000476,2022-08-10 08:12:03,Perro,5m,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R00235,C000477,2022-08-21 15:47:21,Gato,2,Sí,Alergia alimentaria,Comodidad (envío a casa),Quizá,1
+R00236,,2022-08-09 18:48:28,Perro,6,Sí,Problemas digestivos,Comodidad (envío a casa),Quizá,1
+R00237,,2022-08-12 14:50:41,Perro,8m,Sí,Problemas digestivos,Comodidad (envío a casa),No,2
+R00238,C000487,2022-08-10 20:34:18,Perro,siete,Sí,Alergia alimentaria,Precio,Quizá,1
+R00239,,2022-08-25 11:39:21,Perro,1,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,1
+R00240,C000491,2022-09-02 21:59:23,Gato,aprox 6,Sí,Sobrepeso,Comodidad (envío a casa),No,2
+R00241,C000494,2022-09-02 11:16:24,Perro,6m,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,2
+R00242,C000498,2022-08-20 09:14:25,gato,4,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00243,C000498,2022-08-20 09:29:25,gato,4,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00244,C000499,2022-08-24 17:51:47,Gato,6 años,Sí,Sobrepeso,Precio,Sí,2
+R00245,C000503,2022-09-07 14:45:27,PERRO,8,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00246,C000505,2022-09-18 22:02:53,perro,1,Sí,Problemas digestivos,Precio,Sí,1
+R00247,C000506,2022-09-18 16:57:54,PERRO,8,Sí,Intolerancia,Calidad de ingredientes,Sí,1
+R00248,C000508,2022-09-13 15:20:03,Perro,8,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00249,C000509,2022-09-02 18:57:52,Perro,dos,Sí,Alergia alimentaria,Recomendación del veterinario,No,1
+R00250,C000511,2022-09-07 17:51:10,Perro,menos de 1,Sí,Alergia alimentaria,Comodidad (envío a casa),No,1
+R00251,C000512,2022-08-31 10:34:05,PERRO,2 años,Sí,Intolerancia,Recomendación del veterinario,Sí,2
+R00252,,2022-09-15 20:06:16,Gato,3 años,Sí,Sobrepeso,Precio,No,1
+R00253,C000516,2022-09-20 20:09:23,gato,3,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00254,C000517,2022-09-26 16:16:41,Gato,8,Sí,Problema urinario,Precio,Quizá,1
+R00255,C000518,2022-09-21 21:33:25,Perro,6,Sí,Piel sensible / picores,Precio,Sí,2
+R00256,C000519,2022-09-21 13:02:15,Perro,7,Sí,Sobrepeso,Calidad de ingredientes,Sí,2
+R00257,C000521,2022-09-08 10:43:54,Perro,aprox 3,Sí,Sobrepeso,Precio,Sí,1
+R00258,C000523,2022-09-29 11:35:18,Perro,dos,Sí,Problemas digestivos,Precio,Sí,2
+R00259,C000524,2022-09-26 10:31:27,gatito ,1,Sí,Problema renal,Recomendación del veterinario,Quizá,2
+R00260,C000528,2022-09-18 19:05:20,Gato,1,Sí,Intolerancia,Recomendación del veterinario,Sí,2
+R00261,C000530,2022-10-05 20:39:06,perro,4 y medio,Sí,Problemas digestivos,Calidad de ingredientes,Quizá,1
+R00262,C000530,2022-10-05 20:49:06,perro,4 y medio,Sí,Problemas digestivos,Calidad de ingredientes,Quizá,1
+R00263,C000536,2022-10-11 16:56:24,Perro,3,Sí,Problema renal,Precio,Sí,2
+R00264,C000538,2022-09-30 18:39:48,Perro,7,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00265,C000540,2022-09-24 15:58:17,GATO,6 años,Sí,Sobrepeso,Precio,Sí,1
+R00266,C000542,2022-10-19 22:48:18,GATO,8 años,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00267,C000544,2022-09-26 21:57:21,GATO,6 meses,Sí,Problema renal,Precio,Sí,1
+R00268,,2022-09-28 10:50:44,perro,8m,Sí,Alergia alimentaria,Calidad de ingredientes,Sí,1
+R00269,C000546,2022-10-06 12:01:18,Perro,5,Sí,Alergia alimentaria,Calidad de ingredientes,Quizá,1
+R00270,C000551,2022-10-16 19:47:44,perro,2 meses,Sí,Problemas digestivos,Precio,Quizá,1
+R00271,,2022-10-27 16:25:49,Perro,aprox 6,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00272,C000557,2022-10-14 22:18:34,Gato,3,Sí,Alergia alimentaria,Precio,Quizá,2
+R00273,C000561,2022-10-16 22:32:03,Gato,7,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R00274,C000569,2022-11-02 10:08:40,gato,5,Sí,Alergia alimentaria,Precio,Sí,3
+R00275,C000571,2022-10-26 19:50:31,Perro,2,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,2
+R00276,C000572,2022-11-04 10:44:24,Perro,8 años,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00277,C000574,2022-10-26 08:52:39,Perro,1 años,Sí,Alergia alimentaria,Calidad de ingredientes,Sí,1
+R00278,C000576,2022-10-15 16:10:07,Perro,6 años y pico,Sí,Intolerancia,Comodidad (envío a casa),No,1
+R00279,C000577,2022-10-24 19:14:01,Gato,1,Sí,Problema renal,Precio,Sí,3
+R00280,C000578,2022-10-23 11:42:53,Perro,"5,5",Sí,Sobrepeso,Calidad de ingredientes,No,1
+R00281,C000580,2022-11-07 09:56:58,Gato,3,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00282,C000590,2022-11-11 21:26:48,Perro,6,Sí,Problemas digestivos,Precio,Quizá,1
+R00283,C000590,2022-11-11 21:49:48,Perro,6,Sí,Problemas digestivos,Precio,Quizá,1
+R00284,C000595,2022-11-16 21:10:46,Perro,3 años y pico,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00285,C000596,2022-11-12 21:25:39,perro,2,Sí,Problemas digestivos,Precio,Sí,1
+R00286,C000597,2022-11-02 16:16:25,Gato,7,Sí,Alergia alimentaria,Precio,Sí,2
+R00287,C000599,2022-11-08 12:12:20,Gato,6m,Sí,Problemas digestivos,Precio,Sí,1
+R00288,,2022-11-13 10:08:41,Gato,8,Sí,Problema renal,Precio,Sí,1
+R00289,C000603,2022-11-28 20:26:50,Gato,8,Sí,Sobrepeso,Calidad de ingredientes,Sí,2
+R00290,C000604,2022-11-26 13:11:33,PERRO,6 años y pico,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00291,C000608,2022-11-20 23:14:27,Perro,7,Sí,Sobrepeso,Calidad de ingredientes,Quizá,1
+R00292,C000609,2022-11-13 10:13:30,Perro,aprox 3,Sí,Sobrepeso,Calidad de ingredientes,Sí,2
+R00293,,2022-12-07 15:27:57,Perro,2,Sí,Piel sensible / picores,Recomendación del veterinario,No,1
+R00294,C000618,2022-12-03 16:18:16,gato,3 años,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,3
+R00295,C000619,2022-11-29 10:00:53,perrito ,cachorro,Sí,Alergia alimentaria,Precio,Quizá,2
+R00296,C000621,2022-12-07 18:03:47,Perro,5 meses,Sí,Alergia alimentaria,Precio,Quizá,1
+R00297,C000626,2022-12-15 10:25:55,perro,4,Sí,Sobrepeso,Calidad de ingredientes,Quizá,1
+R00298,C000627,2022-12-15 23:36:24,Perro,3 y medio,Sí,Problema renal,Precio,Sí,1
+R00299,C000628,2022-12-05 21:31:17,Gato,5 años,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00300,C000630,2022-12-07 23:12:13,Gato,4,Sí,Sobrepeso,Recomendación del veterinario,Quizá,2
+R00301,C000632,2022-11-30 19:28:58,PERRO,2 meses,Sí,Piel sensible / picores,Recomendación del veterinario,Sí,1
+R00302,C000633,2022-11-27 10:15:32,Perro,dos,Sí,Sobrepeso,Precio,Sí,1
+R00303,C000634,2022-12-02 13:48:26,perro,3m,Sí,Piel sensible / picores,Precio,Quizá,1
+R00304,C000635,2022-12-22 17:04:01,Gato,6 años,Sí,Sobrepeso,Precio,Quizá,1
+R00305,C000636,2022-12-19 13:24:24,Perro,1 años,Sí,Problemas digestivos,Precio,Quizá,1
+R00306,C000638,2022-11-30 20:33:16,Perro,1,Sí,Problemas digestivos,Recomendación del veterinario,Sí,1
+R00307,C000639,2022-12-07 18:29:03,Gato,4,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,1
+R00308,C000640,2022-12-06 17:29:21,Perro,2 años,Sí,Intolerancia,Recomendación del veterinario,No,1
+R00309,C000641,2022-12-01 16:36:30,Perro,8 años,Sí,Intolerancia,Precio,Sí,1
+R00310,C000644,2022-12-21 10:58:29,Gato,2 años,Sí,Problema renal,Precio,Sí,1
+R00311,C000647,2022-12-26 18:19:12,Perro,ocho,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00312,C000649,2022-12-23 18:57:51,Perro,8,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00313,C000655,2022-12-28 19:51:09,Perro,4,Sí,Alergia alimentaria,Precio,Sí,1
+R00314,C000659,2022-12-28 23:46:07,Perro,4,Sí,Sobrepeso,Comodidad (envío a casa),Sí,2
+R00315,C000662,2022-12-17 14:18:50,gatito ,3,Sí,Sobrepeso,Calidad de ingredientes,No,1
+R00316,C000664,2022-12-27 18:07:25,Perro,1 años,Sí,Piel sensible / picores,Precio,No,1
+R00317,C000666,2022-12-17 18:58:47,GATO,1,Sí,Problema renal,Precio,Quizá,1
+R00318,C000667,2022-12-15 18:03:52,perro,menos de 1,Sí,Intolerancia,Precio,Sí,1
+R00319,C000670,2022-12-24 13:55:58,Gato,3 meses,Sí,Problema urinario,Precio,Sí,1
+R00320,C000671,2022-12-31 12:28:58,Gato,1 años,Sí,Problemas digestivos,Comodidad (envío a casa),No,1
+R00321,C000674,2023-01-09 11:02:02,gato,5,Sí,Problema renal,Calidad de ingredientes,Sí,1
+R00322,C000675,2022-12-31 10:48:51,PERRO,4,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R00323,C000676,2023-01-14 22:19:59,Perro,seis,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00324,C000677,2023-01-10 08:06:58,Gato,6,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00325,C000678,2023-01-08 19:48:16,Gato,4 años,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00326,C000680,2023-01-16 21:26:59,Perro,1 años,Sí,Problemas digestivos,Precio,Sí,1
+R00327,C000681,2023-01-07 14:56:32,GATO,3,Sí,Problema urinario,Recomendación del veterinario,Sí,1
+R00328,C000684,2022-12-24 17:05:15,Gato,2,Sí,Problemas digestivos,Precio,Quizá,1
+R00329,C000687,2022-12-28 12:03:34,PERRO,3,Sí,Piel sensible / picores,Precio,Quizá,1
+R00330,C000688,2022-12-30 10:05:10,Gato,menos de 1,Sí,Problemas digestivos,Precio,Quizá,1
+R00331,C000688,2022-12-30 10:15:10,Gato,menos de 1,Sí,Problemas digestivos,Precio,Quizá,1
+R00332,C000689,2022-12-27 19:08:00,Gato,6 años,Sí,Problema urinario,Calidad de ingredientes,Quizá,1
+R00333,C000691,2023-01-17 18:19:06,Gato,5 años,Sí,Alergia alimentaria,Precio,Sí,2
+R00334,C000692,2023-01-14 10:23:26,Gato,6 años y pico,Sí,Alergia alimentaria,Precio,Quizá,1
+R00335,,2023-01-14 12:07:42,gato,5,Sí,Problema renal,Recomendación del veterinario,Quizá,1
+R00336,C000701,2023-01-14 09:01:14,Perro,2 años,Sí,Alergia alimentaria,Precio,Sí,2
+R00337,C000703,2023-01-28 21:36:42,Gato,1 años,Sí,Intolerancia,Precio,Sí,2
+R00338,C000705,2023-01-08 18:04:26,Gato,6 años,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00339,,2023-01-15 17:58:28,Gato,6,Sí,Intolerancia,Comodidad (envío a casa),Sí,1
+R00340,,2023-01-15 18:24:28,Gato,6,Sí,Intolerancia,Comodidad (envío a casa),Sí,1
+R00341,C000709,2023-01-18 11:42:47,Perro,7 meses,Sí,Intolerancia,Recomendación del veterinario,Sí,1
+R00342,C000710,2023-01-27 20:14:42,Perro,3,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R00343,,2023-01-25 22:34:33,Perro,1 años y pico,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,2
+R00344,C000713,2023-01-29 16:32:09,Perro,aprox 8,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00345,C000714,2023-01-23 09:08:00,Perro,3,Sí,Sobrepeso,Calidad de ingredientes,Quizá,1
+R00346,,2023-02-06 22:04:39,Gato,6m,Sí,Intolerancia,Recomendación del veterinario,Sí,2
+R00347,C000726,2023-01-29 08:53:31,gato,4,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00348,C000727,2023-02-03 16:38:57,GATO,aprox 1,Sí,Intolerancia,Precio,Sí,1
+R00349,C000731,2023-02-02 15:08:19,Perro,cinco,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00350,C000734,2023-01-29 23:01:26,Gato,3 años,Sí,Sobrepeso,Precio,Sí,2
+R00351,C000738,2023-02-06 19:06:54,Gato,cachorro,Sí,Intolerancia,Comodidad (envío a casa),Sí,1
+R00352,C000739,2023-02-08 10:38:19,gatito ,"7,5",Sí,Sobrepeso,Comodidad (envío a casa),Sí,2
+R00353,C000740,2023-02-11 16:51:16,Perro,4,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00354,C000742,2023-02-04 20:51:35,gato,6 años,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00355,C000743,2023-02-18 21:25:27,Gato,cachorro,Sí,Problema renal,Comodidad (envío a casa),Quizá,2
+R00356,C000746,2023-01-31 23:02:12,perrito ,6 meses,Sí,Problemas digestivos,Recomendación del veterinario,Sí,1
+R00357,C000750,2023-02-10 09:08:01,Perro,"7,5",Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00358,C000751,2023-02-11 16:16:59,Perro,menos de 1,Sí,Alergia alimentaria,Precio,Sí,1
+R00359,C000753,2023-02-09 11:43:58,Gato,siete,Sí,Sobrepeso,Precio,Sí,1
+R00360,C000754,2023-02-12 10:37:46,Gato,2,Sí,Problema urinario,Precio,Sí,1
+R00361,,2023-02-27 13:46:20,Gato,menos de 1,Sí,Problema renal,Precio,Sí,2
+R00362,C000762,2023-03-03 13:56:13,gato,1,Sí,Problemas digestivos,Comodidad (envío a casa),Quizá,1
+R00363,C000768,2023-02-16 16:19:37,Gato,4,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00364,C000772,2023-02-18 12:31:00,Perro,1 años,Sí,Alergia alimentaria,Precio,No,1
+R00365,C000775,2023-03-09 18:37:27,perro,6,Sí,Sobrepeso,Precio,Sí,1
+R00366,C000778,2023-03-02 20:04:28,Perro,4 años,Sí,Sobrepeso,Precio,Quizá,1
+R00367,C000779,2023-02-27 11:24:31,Gato,6,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00368,C000780,2023-02-25 11:08:15,Perro,7 años,Sí,Alergia alimentaria,Precio,No,1
+R00369,C000781,2023-03-09 12:45:17,Gato,3,Sí,Sobrepeso,Calidad de ingredientes,No,1
+R00370,C000786,2023-03-05 21:52:34,Gato,cachorro,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R00371,C000787,2023-03-06 08:25:07,Gato,2,Sí,Alergia alimentaria,Comodidad (envío a casa),Quizá,1
+R00372,C000788,2023-02-28 09:54:07,Perro,cuatro,Sí,Sobrepeso,Calidad de ingredientes,No,1
+R00373,C000789,2023-03-10 11:50:15,perrito ,2,Sí,Sobrepeso,Calidad de ingredientes,No,1
+R00374,C000790,2023-03-14 08:35:04,Gato,cachorro,Sí,Problema urinario,Precio,No,1
+R00375,C000792,2023-03-21 14:33:47,perro,8,Sí,Sobrepeso,Calidad de ingredientes,No,1
+R00376,C000798,2023-03-18 19:53:18,otro,2,No,,Comodidad (envío a casa),Sí,1
+R00377,C000800,2023-03-03 17:48:10,Perro,7 años,Sí,Problemas digestivos,Recomendación del veterinario,Quizá,1
+R00378,C000804,2023-03-25 23:22:36,perrito ,4,No,,Precio,No,1
+R00379,C000806,2023-03-28 19:49:32,gato,7,Sí,Problema renal,Precio,Sí,2
+R00380,C000814,2023-03-12 08:25:00,gato,3,No,,Calidad de ingredientes,Sí,1
+R00381,C000818,2023-03-20 20:55:39,Perro,7,Sí,Intolerancia,Calidad de ingredientes,Sí,1
+R00382,C000821,2023-03-31 12:52:50,Perro,cachorro,No,,Comodidad (envío a casa),No,1
+R00383,C000823,2023-03-22 09:02:35,Perro,2,Sí,Sobrepeso,Calidad de ingredientes,Quizá,2
+R00384,C000826,2023-03-27 21:47:19,Gato,seis,Sí,Problema renal,Precio,Quizá,2
+R00385,,2023-03-22 20:07:34,Perro,6 años y pico,No,,Comodidad (envío a casa),No,1
+R00386,,2023-03-17 22:46:48,Perro,aprox 1,No,,Comodidad (envío a casa),Sí,1
+R00387,C000839,2023-03-25 17:16:30,Perro,cachorro,Sí,Intolerancia,Precio,Sí,1
+R00388,C000847,2023-04-04 09:59:30,Perro,2,No,,Comodidad (envío a casa),Sí,1
+R00389,C000849,2023-04-06 22:08:44,Gato,aprox 6,Sí,Intolerancia,Recomendación del veterinario,No,2
+R00390,C000861,2023-04-02 14:52:20,Gato,3,Sí,Problemas digestivos,Precio,Sí,1
+R00391,C000862,2023-04-12 14:32:08,Gato,uno,Sí,Problema urinario,Comodidad (envío a casa),Sí,1
+R00392,C000864,2023-03-27 17:17:39,Perro,3 meses,Sí,Problema renal,Precio,Sí,1
+R00393,C000865,2023-04-05 11:35:28,gato,3m,Sí,Intolerancia,Comodidad (envío a casa),Quizá,2
+R00394,C000867,2023-04-15 22:40:22,Perro,1,No,,Precio,No,1
+R00395,C000867,2023-04-15 22:48:22,Perro,1,No,,Precio,No,1
+R00396,,2023-04-13 14:15:02,Perro,"2,5",No,,Comodidad (envío a casa),Quizá,1
+R00397,C000871,2023-04-01 19:46:31,PERRO,3m,No,,Comodidad (envío a casa),No,1
+R00398,C000874,2023-04-11 11:13:12,gato,6,No,,Precio,Sí,2
+R00399,C000875,2023-04-03 15:11:20,gato,5 años,No,,Comodidad (envío a casa),No,1
+R00400,C000878,2023-03-28 14:01:42,Gato,1,No,,Precio,Quizá,1
+R00401,C000881,2023-04-16 11:46:15,Perro,aprox 3,No,,Calidad de ingredientes,Sí,2
+R00402,C000885,2023-04-13 20:38:14,Gato,menos de 1,No,,Recomendación del veterinario,No,1
+R00403,C000895,2023-04-19 23:01:36,Perro,11 meses,Sí,Intolerancia,Recomendación del veterinario,No,1
+R00404,C000896,2023-04-23 22:29:54,perro,1,Sí,Intolerancia,Precio,Sí,1
+R00405,C000900,2023-04-17 15:53:58,Otro (cobaya),3,No,,Comodidad (envío a casa),Sí,1
+R00406,C000902,2023-04-15 19:03:18,Gato,6 meses,No,,Precio,Quizá,1
+R00407,C000904,2023-04-11 13:38:47,Gato,2,No,,Comodidad (envío a casa),No,1
+R00408,C000905,2023-05-02 11:30:57,Perro,2,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00409,C000909,2023-04-20 15:15:02,perro,1,No,,Precio,Quizá,2
+R00410,C000911,2023-04-20 19:23:10,Gato,1,No,,Recomendación del veterinario,No,1
+R00411,C000915,2023-04-22 15:33:54,gato,menos de 1,No,,Comodidad (envío a casa),No,1
+R00412,C000917,2023-05-05 11:54:20,Perro,7 años,No,,Calidad de ingredientes,No,1
+R00413,C000919,2023-04-23 08:53:10,Perro,2,No,,Precio,No,2
+R00414,C000920,2023-04-29 10:33:15,Perro,6 años,No,,Comodidad (envío a casa),Sí,1
+R00415,C000924,2023-04-20 19:57:43,Perro,aprox 1,Sí,Intolerancia,Recomendación del veterinario,No,1
+R00416,C000925,2023-05-06 20:38:14,GATO,6,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R00417,C000932,2023-04-27 16:22:52,peces,3 años,No,,Comodidad (envío a casa),Sí,1
+R00418,C000934,2023-04-30 14:46:29,gato,1,No,,Comodidad (envío a casa),Sí,2
+R00419,C000934,2023-04-30 14:50:29,gato,1,No,,Comodidad (envío a casa),Sí,2
+R00420,C000952,2023-04-30 09:55:00,perro,6,No,,Calidad de ingredientes,Quizá,1
+R00421,C000955,2023-05-17 08:42:51,Perro,6,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00422,C000958,2023-05-24 11:11:25,Gato,1,No,,Comodidad (envío a casa),Quizá,1
+R00423,C000970,2023-05-05 22:41:22,PERRO,6m,No,,Comodidad (envío a casa),No,2
+R00424,C000979,2023-05-25 14:38:51,gato,cachorro,Sí,Problema urinario,Precio,Quizá,1
+R00425,C000982,2023-05-27 23:03:21,gatito ,8,No,,Comodidad (envío a casa),No,1
+R00426,C000983,2023-05-30 13:44:50,PERRO,4,No,,Precio,Quizá,1
+R00427,C000985,2023-06-03 22:56:55,Gato,cachorro,Sí,Problema urinario,Precio,Sí,2
+R00428,C000990,2023-05-28 20:11:46,Perro,2,No,,Precio,Quizá,2
+R00429,C000991,2023-05-13 23:35:45,Perro,3 años,No,,Recomendación del veterinario,No,1
+R00430,C000997,2023-06-02 10:50:11,Perro,cachorro,No,,Comodidad (envío a casa),No,1
+R00431,C000999,2023-05-20 09:41:47,gatito ,"6,5",Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00432,,2023-05-30 20:16:13,Perro,1,Sí,Problema renal,Calidad de ingredientes,Sí,1
+R00433,C001004,2023-05-20 21:00:24,Gato,2,Sí,Problema renal,Calidad de ingredientes,Quizá,1
+R00434,C001010,2023-05-20 16:04:02,PERRO,1,No,,Precio,No,1
+R00435,C001019,2023-06-11 15:32:45,Gato,4 años,No,,Comodidad (envío a casa),No,1
+R00436,C001021,2023-06-12 22:14:32,Perro,3,No,,Precio,No,2
+R00437,C001021,2023-06-12 22:25:32,Perro,3,No,,Precio,No,2
+R00438,C001023,2023-06-13 12:07:08,Perro,4,No,,Recomendación del veterinario,Quizá,2
+R00439,,2023-06-09 18:31:03,Perro,aprox 3,No,,Comodidad (envío a casa),Sí,1
+R00440,C001028,2023-05-25 12:26:13,Gato,11 meses,No,,Calidad de ingredientes,Quizá,2
+R00441,C001029,2023-06-02 16:47:43,gato,aprox 2,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R00442,C001031,2023-05-26 21:27:46,Gato,8,Sí,Intolerancia,Calidad de ingredientes,Sí,1
+R00443,C001032,2023-06-11 13:46:19,Perro,4,Sí,Intolerancia,Comodidad (envío a casa),No,2
+R00444,C001035,2023-06-16 14:07:54,gato,dos,Sí,Intolerancia,Recomendación del veterinario,No,2
+R00445,C001041,2023-06-11 14:30:32,Perro,6 años,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00446,C001042,2023-06-06 22:22:57,Gato,2,No,,Precio,Quizá,1
+R00447,C001045,2023-06-05 13:05:04,Gato,4,No,,Precio,Quizá,1
+R00448,C001047,2023-05-31 10:43:54,Perro,7,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R00449,C001053,2023-06-14 19:53:33,Otro,dos,No,,Comodidad (envío a casa),No,1
+R00450,C001058,2023-06-22 13:11:16,perro,2,Sí,Problemas digestivos,Calidad de ingredientes,Sí,1
+R00451,C001064,2023-06-27 15:48:18,Gato,cachorro,No,,Precio,Sí,1
+R00452,,2023-06-24 15:49:32,Gato,4 y medio,No,,Calidad de ingredientes,Sí,1
+R00453,C001071,2023-06-30 12:25:52,Perro,8,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00454,C001072,2023-06-14 08:41:31,Perro,3 meses,No,,Comodidad (envío a casa),Sí,1
+R00455,C001074,2023-06-29 17:32:06,conejo,2 años,No,,Comodidad (envío a casa),Sí,1
+R00456,C001075,2023-06-09 15:19:55,Perro,3,No,,Comodidad (envío a casa),Quizá,1
+R00457,C001077,2023-07-03 22:35:18,Perro,2,No,,Comodidad (envío a casa),Sí,1
+R00458,C001078,2023-07-03 16:17:43,PERRO,3,No,,Comodidad (envío a casa),Sí,1
+R00459,C001082,2023-06-14 19:36:13,Gato,5,No,,Calidad de ingredientes,Quizá,1
+R00460,C001097,2023-07-01 09:52:38,Gato,1,No,,Precio,No,1
+R00461,C001099,2023-07-08 11:01:39,Perro,5,Sí,Problemas digestivos,Precio,Sí,2
+R00462,C001101,2023-06-21 16:16:27,Perro,aprox 4,Sí,Sobrepeso,Precio,Quizá,1
+R00463,C001101,2023-06-21 16:29:27,Perro,aprox 4,Sí,Sobrepeso,Precio,Quizá,1
+R00464,C001105,2023-07-04 22:10:06,Gato,3 meses,Sí,Intolerancia,Recomendación del veterinario,Sí,2
+R00465,C001106,2023-06-23 13:23:28,gatito ,5 meses,No,,Comodidad (envío a casa),Sí,1
+R00466,C001108,2023-06-23 18:42:42,Perro,4,No,,Precio,No,1
+R00467,C001110,2023-07-12 18:16:53,gatito ,"2,5",No,,Comodidad (envío a casa),No,1
+R00468,C001115,2023-07-02 19:20:33,Gato,3,Sí,Alergia alimentaria,Calidad de ingredientes,Sí,2
+R00469,,2023-07-20 13:47:15,Otro (huron),2,No,,Comodidad (envío a casa),No,1
+R00470,C001121,2023-06-30 10:52:09,Gato,2,No,,Comodidad (envío a casa),Quizá,1
+R00471,C001127,2023-07-01 10:58:02,Gato,cachorro,No,,Precio,No,2
+R00472,C001134,2023-07-05 18:11:17,Gato,4,No,,Calidad de ingredientes,Quizá,2
+R00473,C001138,2023-07-24 15:57:26,Gato,5 años y pico,Sí,Problema renal,Comodidad (envío a casa),No,1
+R00474,C001145,2023-07-08 09:14:10,Gato,5,No,,Precio,No,2
+R00475,C001151,2023-07-16 16:16:15,Perro,2 años y pico,No,,Comodidad (envío a casa),No,1
+R00476,C001152,2023-07-08 22:50:34,perrito ,aprox 7,No,,Recomendación del veterinario,Quizá,1
+R00477,C001154,2023-07-25 13:59:48,Gato,11m,No,,Comodidad (envío a casa),No,1
+R00478,C001158,2023-07-19 21:24:36,Perro,8 meses,Sí,Alergia alimentaria,Comodidad (envío a casa),No,1
+R00479,C001159,2023-07-26 14:54:22,perro,2,No,,Precio,Quizá,2
+R00480,C001160,2023-07-21 11:47:46,Perro,2,Sí,Problemas digestivos,Recomendación del veterinario,No,1
+R00481,C001162,2023-07-20 16:10:51,Perro,6,Sí,Intolerancia,Precio,Sí,1
+R00482,,2023-07-21 21:01:47,Perro,seis,No,,Precio,No,1
+R00483,C001177,2023-07-17 17:45:23,Perro,5,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00484,C001186,2023-07-24 18:47:34,PERRO,5,No,,Calidad de ingredientes,Quizá,1
+R00485,C001189,2023-07-19 17:48:00,Gato,5,No,,Comodidad (envío a casa),No,1
+R00486,C001189,2023-07-19 18:03:00,Gato,5,No,,Comodidad (envío a casa),No,1
+R00487,C001193,2023-07-24 10:33:30,Perro,2,No,,Comodidad (envío a casa),No,1
+R00488,C001196,2023-08-01 14:31:17,Otro,cachorro,No,,Comodidad (envío a casa),Sí,1
+R00489,C001199,2023-08-01 09:56:35,periquito,10m,No,,Comodidad (envío a casa),No,2
+R00490,C001202,2023-07-21 21:46:21,Perro,3,Sí,Sobrepeso,Precio,Quizá,1
+R00491,C001203,2023-07-17 17:34:43,Perro,3 años,No,,Comodidad (envío a casa),No,2
+R00492,C001207,2023-07-27 15:14:30,Perro,6 y medio,No,,Precio,No,1
+R00493,C001209,2023-08-05 22:36:06,Perro,5,Sí,Alergia alimentaria,Precio,Sí,1
+R00494,,2023-08-11 16:47:08,Perro,7 años,Sí,Sobrepeso,Precio,Sí,1
+R00495,C001214,2023-08-04 09:08:13,perro,6 años y pico,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00496,C001226,2023-08-02 15:55:26,Perro,tres,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00497,C001229,2023-08-18 21:09:05,Perro,5,No,,Comodidad (envío a casa),No,1
+R00498,C001233,2023-08-16 08:56:30,gatito ,5,Sí,Sobrepeso,Recomendación del veterinario,Quizá,3
+R00499,C001237,2023-08-12 10:02:34,PERRO,siete,Sí,Piel sensible / picores,Precio,Quizá,1
+R00500,C001238,2023-08-14 21:14:22,GATO,6,No,,Precio,Quizá,1
+R00501,,2023-08-04 14:20:09,Gato,6,No,,Precio,No,2
+R00502,C001248,2023-08-03 17:37:51,Perro,2,No,,Comodidad (envío a casa),Sí,1
+R00503,C001249,2023-08-06 22:07:47,perro,1,Sí,Problemas digestivos,Recomendación del veterinario,Sí,1
+R00504,C001251,2023-08-05 11:14:17,Perro,tres,No,,Comodidad (envío a casa),No,1
+R00505,C001252,2023-08-20 09:26:18,Gato,6,Sí,Alergia alimentaria,Calidad de ingredientes,No,1
+R00506,C001257,2023-08-15 18:31:17,gato,2,No,,Precio,Quizá,1
+R00507,C001259,2023-08-24 16:50:40,Gato,2 años,No,,Calidad de ingredientes,No,1
+R00508,,2023-08-07 19:18:14,Gato,3,Sí,Problemas digestivos,Comodidad (envío a casa),Quizá,2
+R00509,C001267,2023-08-20 12:09:42,Perro,menos de 1,No,,Comodidad (envío a casa),No,1
+R00510,,2023-08-09 14:31:40,Gato,menos de 1,No,,Comodidad (envío a casa),Quizá,1
+R00511,C001274,2023-08-31 19:18:11,Gato,6,Sí,Sobrepeso,Precio,Quizá,1
+R00512,C001276,2023-08-19 21:28:34,Perro,8 años y pico,Sí,Alergia alimentaria,Precio,No,1
+R00513,C001277,2023-08-10 11:37:54,Gato,6,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00514,C001280,2023-08-21 18:07:31,Gato,2,No,,Recomendación del veterinario,No,2
+R00515,C001283,2023-08-26 16:06:02,Perro,2,No,,Recomendación del veterinario,Quizá,1
+R00516,C001284,2023-08-14 17:35:47,Gato,cachorro,No,,Comodidad (envío a casa),Sí,1
+R00517,C001287,2023-08-18 15:07:42,PERRO,4,No,,Calidad de ingredientes,No,1
+R00518,C001293,2023-08-21 18:47:05,Gato,7 años,Sí,Problemas digestivos,Precio,Sí,1
+R00519,C001299,2023-09-14 12:34:50,GATO,7 años,No,,Precio,No,1
+R00520,,2023-08-22 14:41:59,Gato,5 y medio,Sí,Problema renal,Precio,Quizá,1
+R00521,C001302,2023-09-02 23:42:55,perro,6m,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,2
+R00522,C001304,2023-08-28 12:48:36,Gato,aprox 4,Sí,Problema urinario,Precio,Sí,1
+R00523,C001306,2023-09-13 21:11:54,Perro,cuatro,No,,Comodidad (envío a casa),Quizá,1
+R00524,C001308,2023-09-13 13:08:59,Perro,7m,Sí,Alergia alimentaria,Precio,Sí,1
+R00525,C001312,2023-09-13 22:36:23,Perro,tres,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R00526,C001313,2023-09-08 09:46:09,Perro,6,No,,Calidad de ingredientes,Quizá,1
+R00527,C001314,2023-08-28 15:54:25,Gato,1,No,,Calidad de ingredientes,Quizá,2
+R00528,C001317,2023-09-20 19:20:24,Perro,aprox 3,No,,Precio,Quizá,1
+R00529,C001321,2023-09-04 15:37:46,Gato,aprox 5,Sí,Sobrepeso,Precio,Quizá,2
+R00530,,2023-09-04 23:33:52,Otro,2,No,,Precio,Sí,2
+R00531,C001326,2023-09-05 16:24:02,Perro,dos,No,,Comodidad (envío a casa),No,2
+R00532,C001328,2023-09-18 15:52:18,Perro,4,Sí,Sobrepeso,Precio,Quizá,1
+R00533,C001332,2023-09-05 18:24:39,Perro,1 años,No,,Recomendación del veterinario,No,1
+R00534,,2023-09-20 12:19:59,Perro,8 meses,No,,Calidad de ingredientes,No,1
+R00535,C001337,2023-09-24 08:35:09,Gato,6,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R00536,C001340,2023-09-23 09:33:13,gato,2 y medio,No,,Recomendación del veterinario,No,1
+R00537,C001348,2023-09-25 11:16:07,Perro,dos,Sí,Problema renal,Precio,Sí,1
+R00538,C001353,2023-09-10 19:53:20,conejo,menos de 1,No,,Recomendación del veterinario,Sí,1
+R00539,C001357,2023-09-24 09:58:55,perrito ,2,No,,Precio,Quizá,1
+R00540,C001360,2023-09-17 16:42:45,Gato,dos,Sí,Sobrepeso,Recomendación del veterinario,No,2
+R00541,C001361,2023-09-27 12:42:19,PERRO,3,No,,Precio,Quizá,1
+R00542,C001362,2023-10-04 13:22:07,Perro,5 años y pico,No,,Precio,Sí,1
+R00543,C001366,2023-09-21 22:30:14,gato,8 meses,No,,Comodidad (envío a casa),Quizá,1
+R00544,C001367,2023-09-29 10:43:53,Perro,"4,5",No,,Calidad de ingredientes,No,1
+R00545,C001368,2023-09-25 21:05:43,Gato,2 años,No,,Recomendación del veterinario,Sí,1
+R00546,C001371,2023-09-21 09:46:32,Perro,1,No,,Calidad de ingredientes,Quizá,1
+R00547,C001372,2023-10-01 18:02:13,Perro,4,No,,Comodidad (envío a casa),No,1
+R00548,C001373,2023-09-24 10:03:14,Perro,7,No,,Calidad de ingredientes,No,1
+R00549,,2023-09-28 11:03:18,Gato,6 años,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00550,,2023-09-17 12:10:55,Perro,2,Sí,Sobrepeso,Precio,No,1
+R00551,C001376,2023-10-08 11:22:32,GATO,5,No,,Comodidad (envío a casa),No,2
+R00552,C001377,2023-09-17 08:56:36,perro,aprox 4,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,2
+R00553,C001382,2023-09-29 20:13:44,Gato,4,No,,Calidad de ingredientes,No,1
+R00554,C001385,2023-10-02 09:23:26,Perro,aprox 2,Sí,Alergia alimentaria,Precio,Quizá,1
+R00555,C001391,2023-10-09 12:53:00,gato,menos de 1,Sí,Problema renal,Precio,Quizá,1
+R00556,C001397,2023-10-04 11:37:56,GATO,5,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00557,C001398,2023-10-03 20:01:41,perro,6 y medio,Sí,Intolerancia,Comodidad (envío a casa),Sí,2
+R00558,C001400,2023-10-07 12:21:24,Perro,aprox 1,Sí,Problema renal,Precio,Sí,2
+R00559,C001401,2023-10-15 16:32:06,perro,8,Sí,Sobrepeso,Precio,Sí,1
+R00560,C001406,2023-09-28 20:07:48,Gato,6 años,Sí,Intolerancia,Recomendación del veterinario,Sí,1
+R00561,C001416,2023-10-06 21:06:07,perrito ,3 años,Sí,Alergia alimentaria,Precio,Quizá,1
+R00562,C001420,2023-09-30 11:43:39,Perro,5,No,,Precio,No,1
+R00563,C001425,2023-10-01 09:51:36,Gato,2,No,,Recomendación del veterinario,No,1
+R00564,C001429,2023-10-08 19:40:01,Perro,3,No,,Precio,Sí,1
+R00565,C001431,2023-10-20 12:42:17,perro,7,Sí,Piel sensible / picores,Precio,Quizá,2
+R00566,,2023-10-23 15:33:46,PERRO,7,No,,Comodidad (envío a casa),Quizá,2
+R00567,C001436,2023-10-07 12:26:52,gato,4 años y pico,Sí,Intolerancia,Precio,Sí,1
+R00568,C001439,2023-10-20 20:51:06,Perro,aprox 6,No,,Comodidad (envío a casa),Quizá,1
+R00569,C001441,2023-10-21 16:55:54,Perro,3,Sí,Intolerancia,Comodidad (envío a casa),Sí,2
+R00570,C001444,2023-10-10 16:19:08,Gato,menos de 1,Sí,Alergia alimentaria,Precio,Quizá,2
+R00571,C001445,2023-10-20 19:53:15,Perro,5,No,,Calidad de ingredientes,Sí,1
+R00572,C001448,2023-10-28 09:59:47,Gato,aprox 2,No,,Recomendación del veterinario,No,1
+R00573,C001453,2023-10-13 16:16:14,Perro,3,No,,Comodidad (envío a casa),Sí,2
+R00574,,2023-11-02 10:44:19,perro,4 años,Sí,Sobrepeso,Precio,Sí,2
+R00575,C001459,2023-11-01 19:55:49,perro,3 meses,No,,Comodidad (envío a casa),No,2
+R00576,C001462,2023-10-19 12:50:20,Perro,4 años,No,,Comodidad (envío a casa),No,1
+R00577,C001463,2023-11-04 20:43:50,Perro,1,No,,Recomendación del veterinario,No,2
+R00578,C001464,2023-11-06 11:42:59,gatito ,4,Sí,Intolerancia,Precio,Sí,1
+R00579,C001478,2023-11-04 13:48:13,gatito ,6,No,,Precio,No,2
+R00580,C001479,2023-11-01 10:52:43,gatito ,4 años,No,,Calidad de ingredientes,No,2
+R00581,C001480,2023-11-04 23:26:31,GATO,2,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00582,C001484,2023-11-07 21:09:51,GATO,8 años,Sí,Sobrepeso,Calidad de ingredientes,Quizá,2
+R00583,,2023-10-27 14:44:21,Otro,cachorro,No,,Precio,Sí,1
+R00584,,2023-11-11 17:56:39,Otro (periquito),aprox 3,No,,Precio,Sí,1
+R00585,C001490,2023-10-29 09:34:05,Gato,1,Sí,Alergia alimentaria,Precio,Quizá,1
+R00586,C001496,2023-10-25 08:47:33,Otro,7m,No,,Comodidad (envío a casa),Quizá,1
+R00587,C001500,2023-11-10 16:10:56,Gato,dos,Sí,Sobrepeso,Precio,Sí,1
+R00588,C001502,2023-11-10 18:45:07,perro,2,No,,Comodidad (envío a casa),Sí,2
+R00589,C001503,2023-11-02 21:45:32,Perro,8 y medio,No,,Calidad de ingredientes,No,2
+R00590,C001505,2023-11-02 18:32:28,Perro,8m,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R00591,C001507,2023-10-29 19:58:11,Gato,2,No,,Comodidad (envío a casa),Sí,1
+R00592,C001509,2023-11-16 13:04:10,Gato,7,No,,Comodidad (envío a casa),No,1
+R00593,C001517,2023-11-14 14:50:42,Gato,1,No,,Precio,Sí,1
+R00594,C001522,2023-11-18 18:06:11,Perro,3 años,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00595,C001527,2023-11-21 09:00:16,Perro,2,Sí,Piel sensible / picores,Precio,Sí,2
+R00596,C001529,2023-11-05 08:26:44,tortuga,2 años,No,,Comodidad (envío a casa),Quizá,1
+R00597,C001533,2023-11-20 11:04:21,perro,tres,Sí,Alergia alimentaria,Precio,No,1
+R00598,C001538,2023-11-06 18:56:58,Perro,5,Sí,Problemas digestivos,Precio,Sí,1
+R00599,C001544,2023-11-24 12:43:40,GATO,8m,No,,Recomendación del veterinario,No,1
+R00600,C001553,2023-11-26 23:04:46,Gato,"7,5",No,,Calidad de ingredientes,No,2
+R00601,C001558,2023-11-29 23:11:08,Gato,tres,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00602,C001562,2023-11-13 09:31:14,Perro,2 y medio,Sí,Piel sensible / picores,Precio,Quizá,1
+R00603,C001563,2023-11-14 10:35:17,Perro,6 años,No,,Comodidad (envío a casa),No,1
+R00604,C001568,2023-11-20 10:24:13,Gato,3,No,,Comodidad (envío a casa),Quizá,2
+R00605,C001570,2023-11-30 12:03:46,PERRO,4,No,,Precio,Quizá,1
+R00606,,2023-12-05 18:11:17,Gato,4 y medio,No,,Comodidad (envío a casa),No,2
+R00607,C001582,2023-11-24 15:40:59,Gato,6,Sí,Alergia alimentaria,Precio,Sí,1
+R00608,C001589,2023-11-27 14:09:22,Perro,"7,5",No,,Calidad de ingredientes,Quizá,1
+R00609,,2023-12-10 16:12:50,Gato,5,No,,Comodidad (envío a casa),Quizá,1
+R00610,C001598,2023-11-28 12:26:19,gato,cinco,Sí,Problema urinario,Calidad de ingredientes,No,2
+R00611,C001608,2023-12-04 10:07:54,PERRO,menos de 1,Sí,Problemas digestivos,Precio,Sí,1
+R00612,C001612,2023-12-13 18:44:29,gato,5,Sí,Alergia alimentaria,Precio,Sí,1
+R00613,C001614,2023-12-08 14:35:11,Gato,6,No,,Comodidad (envío a casa),Quizá,1
+R00614,C001615,2023-12-09 08:47:11,Perro,3 años,No,,Calidad de ingredientes,Quizá,1
+R00615,C001618,2023-12-05 12:17:50,Perro,aprox 7,No,,Calidad de ingredientes,Sí,2
+R00616,C001620,2023-12-08 12:39:37,perrito ,3 años,Sí,Sobrepeso,Precio,Sí,2
+R00617,C001621,2023-12-03 09:34:17,Perro,9m,No,,Recomendación del veterinario,No,1
+R00618,C001625,2023-12-08 19:19:23,Gato,8 años y pico,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R00619,C001628,2023-12-09 11:50:52,Perro,aprox 1,Sí,Alergia alimentaria,Precio,No,1
+R00620,C001632,2023-11-29 09:39:20,Perro,1,No,,Comodidad (envío a casa),Quizá,3
+R00621,C001634,2023-12-01 20:38:09,Perro,1 años y pico,Sí,Intolerancia,Precio,No,1
+R00622,C001638,2023-12-10 15:42:12,Perro,6,No,,Calidad de ingredientes,Sí,2
+R00623,C001647,2023-12-13 11:55:31,Perro,cachorro,No,,Comodidad (envío a casa),Quizá,1
+R00624,C001649,2023-12-14 11:41:47,Gato,4,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00625,C001656,2023-12-19 19:36:36,perro,6,Sí,Sobrepeso,Calidad de ingredientes,No,1
+R00626,C001657,2023-12-05 09:44:01,gatito ,1 años,No,,Comodidad (envío a casa),Quizá,1
+R00627,C001658,2023-12-05 12:25:35,gatito ,4,No,,Calidad de ingredientes,No,1
+R00628,C001661,2023-12-12 10:40:57,Gato,6 meses,No,,Precio,Sí,1
+R00629,C001664,2023-12-27 19:40:36,gato,6,No,,Comodidad (envío a casa),Quizá,1
+R00630,,2023-12-16 22:01:24,Perro,7,No,,Calidad de ingredientes,Quizá,2
+R00631,C001672,2023-12-27 13:10:48,perrito ,3,No,,Comodidad (envío a casa),Quizá,1
+R00632,C001673,2023-12-28 23:26:18,Perro,3 años,No,,Calidad de ingredientes,No,1
+R00633,C001677,2024-01-04 09:18:23,Gato,"6,5",No,,Comodidad (envío a casa),No,1
+R00634,C001680,2023-12-29 09:41:06,Perro,10m,No,,Precio,Quizá,1
+R00635,,2024-01-05 08:50:16,perro,5,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,2
+R00636,C001683,2023-12-27 17:26:10,Gato,menos de 1,No,,Recomendación del veterinario,Sí,1
+R00637,C001688,2024-01-04 18:48:54,PERRO,cuatro,Sí,Problema renal,Precio,Quizá,1
+R00638,C001690,2023-12-31 15:53:59,otro,2,No,,Comodidad (envío a casa),Quizá,1
+R00639,,2024-01-02 14:49:33,Gato,4,No,,Comodidad (envío a casa),Quizá,1
+R00640,,2024-01-09 18:58:32,perro,6,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00641,C001714,2024-01-07 09:40:51,Gato,1,No,,Precio,Quizá,1
+R00642,C001715,2024-01-11 21:36:18,perro,8,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00643,C001724,2024-01-05 14:50:15,Perro,seis,No,,Comodidad (envío a casa),No,2
+R00644,C001725,2024-01-14 19:02:53,Perro,2,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00645,C001726,2024-01-03 12:09:48,perro,4,No,,Calidad de ingredientes,Sí,1
+R00646,C001727,2024-01-15 12:57:18,Gato,2 años,No,,Comodidad (envío a casa),No,1
+R00647,C001732,2024-01-13 12:14:35,Gato,"7,5",No,,Calidad de ingredientes,No,1
+R00648,C001735,2024-01-13 08:50:36,otro,2,No,,Comodidad (envío a casa),Quizá,1
+R00649,C001735,2024-01-13 08:51:36,otro,2,No,,Comodidad (envío a casa),Quizá,1
+R00650,C001736,2024-01-01 19:24:54,PERRO,8 meses,No,,Calidad de ingredientes,No,1
+R00651,C001740,2023-12-28 21:15:29,Gato,2,Sí,Intolerancia,Precio,Quizá,2
+R00652,C001742,2024-01-21 09:09:53,Perro,2,No,,Comodidad (envío a casa),No,1
+R00653,C001749,2024-01-17 20:38:28,Perro,6m,Sí,Alergia alimentaria,Calidad de ingredientes,No,1
+R00654,C001755,2023-12-31 14:22:04,Perro,1 años y pico,Sí,Problemas digestivos,Precio,Quizá,2
+R00655,,2024-01-18 11:56:09,Gato,"2,5",Sí,Problemas digestivos,Recomendación del veterinario,Sí,1
+R00656,C001766,2024-01-26 18:38:58,PERRO,2,No,,Comodidad (envío a casa),Quizá,1
+R00657,C001767,2024-01-04 22:23:48,Perro,4 años y pico,No,,Precio,Quizá,2
+R00658,C001772,2024-01-06 10:02:07,conejo,2 y medio,No,,Precio,Quizá,1
+R00659,,2024-01-12 22:46:11,GATO,7,Sí,Sobrepeso,Precio,Sí,1
+R00660,C001781,2024-01-08 16:50:10,Gato,6 años,Sí,Problema urinario,Recomendación del veterinario,Sí,1
+R00661,C001795,2024-02-03 18:28:21,Gato,3 años y pico,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R00662,,2024-02-02 17:31:11,perrito ,6,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00663,,2024-01-24 15:43:04,GATO,"2,5",Sí,Alergia alimentaria,Precio,Sí,1
+R00664,C001808,2024-01-30 09:46:06,Perro,4,No,,Comodidad (envío a casa),Sí,2
+R00665,C001809,2024-02-06 10:53:21,PERRO,7m,Sí,Intolerancia,Precio,Quizá,1
+R00666,,2024-01-28 20:08:06,gato,ocho,No,,Precio,Quizá,1
+R00667,C001821,2024-02-09 21:58:18,PERRO,4,Sí,Sobrepeso,Precio,No,1
+R00668,C001833,2024-02-01 20:44:57,Gato,1 años,Sí,Intolerancia,Precio,Quizá,2
+R00669,C001834,2024-02-13 19:59:35,Perro,8,No,,Comodidad (envío a casa),Sí,1
+R00670,C001834,2024-02-13 20:12:35,Perro,8,No,,Comodidad (envío a casa),Sí,1
+R00671,,2024-01-21 11:42:33,Gato,5,No,,Comodidad (envío a casa),No,1
+R00672,C001838,2024-01-31 18:07:13,perro,1,Sí,Intolerancia,Recomendación del veterinario,No,2
+R00673,C001840,2024-02-07 11:23:22,Gato,aprox 4,Sí,Problemas digestivos,Recomendación del veterinario,Quizá,1
+R00674,C001846,2024-02-07 10:28:41,Perro,5,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R00675,C001853,2024-02-14 23:23:34,Perro,7 años y pico,Sí,Intolerancia,Recomendación del veterinario,Sí,1
+R00676,C001858,2024-02-09 13:33:08,Gato,3,No,,Comodidad (envío a casa),Quizá,1
+R00677,C001863,2024-01-31 15:21:30,gato,3 años,Sí,Sobrepeso,Precio,Sí,1
+R00678,C001872,2024-02-10 13:55:36,Perro,7,Sí,Problemas digestivos,Calidad de ingredientes,Quizá,1
+R00679,C001881,2024-02-03 14:37:31,Gato,7,Sí,Sobrepeso,Precio,Sí,2
+R00680,C001886,2024-02-12 13:21:05,Perro,5,Sí,Sobrepeso,Precio,Sí,1
+R00681,,2024-02-08 20:33:42,Perro,seis,Sí,Problemas digestivos,Comodidad (envío a casa),Quizá,1
+R00682,C001890,2024-02-26 17:34:09,gato,dos,Sí,Problema renal,Comodidad (envío a casa),Sí,1
+R00683,C001891,2024-02-17 10:08:16,Perro,7,No,,Comodidad (envío a casa),Quizá,1
+R00684,C001892,2024-02-04 15:21:27,Perro,3,No,,Comodidad (envío a casa),No,2
+R00685,C001893,2024-02-20 13:57:51,gatito ,3 años y pico,Sí,Problema urinario,Recomendación del veterinario,Quizá,2
+R00686,C001896,2024-02-29 16:52:27,Perro,5,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00687,C001904,2024-03-04 23:41:49,Perro,3,No,,Calidad de ingredientes,No,2
+R00688,C001906,2024-02-15 21:10:03,Perro,8,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00689,,2024-03-06 23:05:31,Perro,6,Sí,Intolerancia,Precio,Sí,1
+R00690,C001913,2024-02-18 21:47:49,PERRO,1,Sí,Problemas digestivos,Precio,Sí,1
+R00691,C001916,2024-02-29 11:52:39,otro,1 años,No,,Comodidad (envío a casa),No,1
+R00692,C001917,2024-03-07 13:04:16,Gato,aprox 7,No,,Precio,Quizá,1
+R00693,,2024-03-07 17:16:55,Perro,10 meses,No,,Precio,Quizá,1
+R00694,C001921,2024-02-27 16:31:15,Perro,1,Sí,Piel sensible / picores,Precio,Sí,1
+R00695,,2024-03-03 10:24:41,perro,4 años,Sí,Problema renal,Recomendación del veterinario,Quizá,2
+R00696,C001933,2024-03-11 22:55:27,Gato,9m,Sí,Problemas digestivos,Precio,Sí,1
+R00697,,2024-02-28 09:36:23,Gato,2 años,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00698,C001936,2024-03-12 19:04:19,perrito ,7,Sí,Intolerancia,Precio,Quizá,2
+R00699,C001940,2024-02-23 22:44:40,PERRO,dos,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R00700,C001945,2024-02-29 12:11:44,perro,6m,No,,Calidad de ingredientes,Quizá,1
+R00701,C001947,2024-02-27 14:59:29,Perro,1,Sí,Alergia alimentaria,Precio,Sí,1
+R00702,C001948,2024-03-05 08:33:11,Perro,3,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00703,C001950,2024-03-04 17:03:03,Gato,7,No,,Comodidad (envío a casa),Quizá,1
+R00704,C001952,2024-03-06 18:56:16,gato,2 años,No,,Calidad de ingredientes,Quizá,2
+R00705,C001954,2024-03-04 16:46:09,GATO,"5,5",No,,Calidad de ingredientes,Sí,1
+R00706,C001955,2024-03-14 14:07:05,Perro,3,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00707,C001958,2024-03-17 11:02:16,perro,3 años,No,,Calidad de ingredientes,Sí,1
+R00708,C001959,2024-02-27 13:14:06,Gato,6 años,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R00709,C001964,2024-03-12 11:03:38,perro,3,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R00710,C001968,2024-03-17 22:14:44,Perro,8,No,,Comodidad (envío a casa),No,1
+R00711,C001970,2024-03-13 09:32:31,Perro,3,Sí,Problemas digestivos,Calidad de ingredientes,No,1
+R00712,,2024-03-11 09:56:58,Gato,6m,No,,Precio,No,2
+R00713,C001983,2024-03-22 08:52:16,GATO,2,No,,Precio,No,1
+R00714,C001990,2024-03-08 11:19:07,perro,3 años,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00715,C001991,2024-03-20 13:43:27,Gato,2 años,No,,Precio,Quizá,2
+R00716,C001993,2024-03-31 17:59:09,Gato,8 meses,No,,Precio,Quizá,1
+R00717,C001996,2024-03-12 19:23:24,Gato,4 años,No,,Calidad de ingredientes,Quizá,1
+R00718,C001997,2024-03-16 20:22:44,Perro,cachorro,Sí,Problemas digestivos,Recomendación del veterinario,Sí,1
+R00719,C001998,2024-03-22 12:48:16,Gato,4,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00720,C002008,2024-03-17 22:28:16,Gato,2 años y pico,Sí,Problema urinario,Precio,Sí,2
+R00721,C002014,2024-04-02 11:10:58,Perro,2,No,,Precio,Sí,2
+R00722,C002018,2024-04-04 12:26:44,gato,6,No,,Comodidad (envío a casa),Quizá,1
+R00723,C002019,2024-04-01 16:32:53,Otro (hamster),"3,5",No,,Comodidad (envío a casa),Sí,1
+R00724,C002020,2024-04-04 12:10:27,perro,cachorro,No,,Precio,No,2
+R00725,C002021,2024-03-26 16:32:52,perro,"1,5",Sí,Problema renal,Precio,Sí,1
+R00726,C002022,2024-04-06 17:12:15,gatito ,5,Sí,Sobrepeso,Comodidad (envío a casa),Sí,3
+R00727,C002035,2024-04-03 11:06:34,Perro,tres,No,,Calidad de ingredientes,No,1
+R00728,C002039,2024-03-23 09:35:43,Perro,3 años,Sí,Sobrepeso,Precio,Sí,2
+R00729,C002045,2024-04-01 15:40:44,gato,2,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00730,C002045,2024-04-01 15:41:44,gato,2,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00731,C002049,2024-03-30 14:38:27,Perro,3m,No,,Comodidad (envío a casa),No,1
+R00732,C002050,2024-03-30 17:06:36,Perro,1,Sí,Intolerancia,Recomendación del veterinario,Quizá,2
+R00733,C002054,2024-04-13 19:01:42,Gato,5 años,Sí,Alergia alimentaria,Precio,Sí,1
+R00734,,2024-04-10 13:54:25,PERRO,1,No,,Calidad de ingredientes,Sí,1
+R00735,C002057,2024-04-11 14:27:53,Gato,2,No,,Calidad de ingredientes,No,1
+R00736,C002059,2024-04-12 17:24:47,Perro,4,No,,Comodidad (envío a casa),No,1
+R00737,C002060,2024-04-13 19:09:00,Perro,3 años,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00738,,2024-03-27 21:24:46,Perro,7,Sí,Sobrepeso,Calidad de ingredientes,No,2
+R00739,C002063,2024-03-30 21:49:38,PERRO,7 años,Sí,Sobrepeso,Precio,Sí,1
+R00740,C002068,2024-03-30 20:26:06,Gato,2 años,No,,Calidad de ingredientes,No,1
+R00741,C002073,2024-04-22 09:55:59,gato,5,No,,Precio,Sí,1
+R00742,C002082,2024-04-15 16:49:23,perro,6 años,Sí,Problemas digestivos,Precio,Sí,1
+R00743,C002083,2024-04-05 23:19:30,Gato,menos de 1,No,,Comodidad (envío a casa),Quizá,1
+R00744,C002097,2024-04-23 11:20:07,Perro,4 años,No,,Recomendación del veterinario,Quizá,1
+R00745,C002098,2024-04-27 19:52:30,PERRO,5,No,,Comodidad (envío a casa),No,2
+R00746,C002103,2024-04-20 10:16:19,canario,3 años,No,,Calidad de ingredientes,Quizá,1
+R00747,,2024-04-29 11:32:01,perro,5,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00748,C002109,2024-04-27 21:11:05,perro,aprox 5,Sí,Alergia alimentaria,Calidad de ingredientes,Sí,1
+R00749,C002111,2024-04-19 14:39:15,Perro,2,Sí,Problema renal,Calidad de ingredientes,Sí,1
+R00750,C002117,2024-04-22 22:20:44,Perro,6 años y pico,No,,Calidad de ingredientes,No,2
+R00751,C002122,2024-05-01 15:41:02,Otro,1,No,,Precio,Sí,1
+R00752,C002124,2024-05-02 13:54:18,Perro,7,Sí,Piel sensible / picores,Calidad de ingredientes,No,1
+R00753,C002127,2024-04-24 15:14:09,Perro,3 años,No,,Precio,No,1
+R00754,,2024-04-19 15:27:26,Perro,1 años y pico,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,1
+R00755,C002139,2024-04-28 10:36:26,Perro,2,Sí,Problema renal,Calidad de ingredientes,No,1
+R00756,C002141,2024-04-29 18:29:14,Gato,cachorro,No,,Calidad de ingredientes,Sí,2
+R00757,C002145,2024-05-07 09:54:31,perro,7m,Sí,Alergia alimentaria,Precio,Quizá,1
+R00758,C002146,2024-05-12 17:39:09,Gato,7,No,,Recomendación del veterinario,Quizá,1
+R00759,C002149,2024-05-11 20:20:51,Perro,2,Sí,Problemas digestivos,Precio,Quizá,1
+R00760,C002151,2024-05-06 21:16:06,periquito,1 años y pico,No,,Comodidad (envío a casa),No,1
+R00761,C002158,2024-05-17 22:17:27,Gato,6,No,,Comodidad (envío a casa),Quizá,1
+R00762,C002159,2024-05-07 20:04:33,otro,"2,5",No,,Calidad de ingredientes,Sí,2
+R00763,C002160,2024-05-14 19:28:58,Gato,7,No,,Precio,Sí,1
+R00764,,2024-05-21 17:36:11,Perro,menos de 1,No,,Calidad de ingredientes,Sí,1
+R00765,C002172,2024-05-22 21:53:13,Gato,2,No,,Precio,Quizá,1
+R00766,C002175,2024-05-26 09:33:10,Gato,6 meses,No,,Comodidad (envío a casa),Sí,1
+R00767,C002178,2024-05-04 22:19:01,gatito ,6,No,,Precio,No,1
+R00768,C002179,2024-05-17 13:46:20,gato,cachorro,No,,Precio,No,2
+R00769,C002188,2024-05-23 12:56:34,Perro,2 años,Sí,Sobrepeso,Recomendación del veterinario,Quizá,2
+R00770,C002196,2024-05-13 19:09:27,PERRO,1 años,No,,Calidad de ingredientes,No,1
+R00771,C002198,2024-05-23 17:49:43,Gato,5 años,No,,Comodidad (envío a casa),Sí,1
+R00772,C002199,2024-06-03 21:56:07,Gato,2 años,No,,Comodidad (envío a casa),No,2
+R00773,C002202,2024-06-03 12:04:30,Perro,4,No,,Comodidad (envío a casa),No,1
+R00774,C002204,2024-05-28 21:31:55,GATO,4,Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,2
+R00775,C002212,2024-05-20 15:14:46,Gato,7,Sí,Problema renal,Precio,Sí,1
+R00776,,2024-06-05 22:14:54,Perro,4,No,,Comodidad (envío a casa),No,1
+R00777,,2024-06-06 16:44:11,Otro,menos de 1,No,,Comodidad (envío a casa),Quizá,1
+R00778,C002219,2024-05-30 16:34:26,Gato,6m,Sí,Problema renal,Precio,Sí,1
+R00779,C002225,2024-06-05 12:24:43,gato,3,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00780,C002226,2024-06-08 20:28:39,GATO,4,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00781,C002230,2024-06-01 16:10:55,Gato,aprox 4,Sí,Problema urinario,Precio,Sí,1
+R00782,C002234,2024-05-30 09:29:33,Otro,3 años,No,,Calidad de ingredientes,No,1
+R00783,C002239,2024-06-13 09:51:15,Perro,5,No,,Comodidad (envío a casa),No,1
+R00784,C002241,2024-05-28 18:37:58,Gato,uno,No,,Comodidad (envío a casa),Quizá,1
+R00785,C002244,2024-06-14 18:08:58,perrito ,"3,5",Sí,Problema renal,Precio,No,1
+R00786,C002244,2024-06-14 18:12:58,perrito ,"3,5",Sí,Problema renal,Precio,No,1
+R00787,C002245,2024-06-11 12:54:11,Gato,1,Sí,Problemas digestivos,Precio,Sí,1
+R00788,C002247,2024-05-26 10:19:50,Perro,1,No,,Precio,Quizá,2
+R00789,,2024-06-09 21:45:24,Gato,4,No,,Precio,Sí,1
+R00790,C002253,2024-06-13 14:21:11,Perro,6,No,,Precio,Sí,2
+R00791,C002261,2024-06-13 15:12:30,Gato,4,No,,Comodidad (envío a casa),Sí,1
+R00792,C002263,2024-06-22 15:30:40,Gato,3,No,,Calidad de ingredientes,Sí,1
+R00793,C002269,2024-06-02 20:45:25,Gato,menos de 1,No,,Comodidad (envío a casa),Quizá,1
+R00794,C002270,2024-06-09 22:48:23,PERRO,menos de 1,No,,Recomendación del veterinario,Sí,1
+R00795,C002271,2024-06-10 14:59:06,Perro,3,Sí,Sobrepeso,Precio,Quizá,1
+R00796,C002276,2024-06-17 10:03:44,gato,8,No,,Comodidad (envío a casa),No,1
+R00797,C002279,2024-06-18 09:18:37,gato,3,No,,Comodidad (envío a casa),Quizá,1
+R00798,C002287,2024-06-19 23:19:07,Perro,6 años y pico,Sí,Sobrepeso,Calidad de ingredientes,Sí,2
+R00799,C002288,2024-06-13 08:51:46,Gato,7m,No,,Calidad de ingredientes,No,1
+R00800,C002292,2024-06-09 15:24:17,Perro,2,No,,Comodidad (envío a casa),No,2
+R00801,,2024-06-28 19:49:47,Gato,2,Sí,Sobrepeso,Precio,Sí,2
+R00802,,2024-06-28 20:01:47,Gato,2,Sí,Sobrepeso,Precio,Sí,2
+R00803,C002303,2024-06-28 20:33:07,Perro,1,No,,Precio,No,1
+R00804,C002321,2024-06-30 10:56:14,Perro,5 años,Sí,Problemas digestivos,Precio,No,2
+R00805,C002326,2024-06-21 16:19:25,perrito ,3,Sí,Piel sensible / picores,Precio,Sí,1
+R00806,C002332,2024-06-25 08:59:52,Gato,2 años y pico,No,,Comodidad (envío a casa),Sí,1
+R00807,C002334,2024-06-28 19:28:59,gato,7,Sí,Sobrepeso,Precio,Sí,1
+R00808,C002335,2024-06-25 17:47:16,Gato,1 y medio,No,,Precio,No,1
+R00809,C002338,2024-06-28 18:34:01,Perro,menos de 1,Sí,Intolerancia,Comodidad (envío a casa),Sí,2
+R00810,C002339,2024-07-06 18:57:50,Otro (conejo),dos,No,,Precio,No,1
+R00811,C002344,2024-06-21 17:23:48,Perro,7 meses,Sí,Problemas digestivos,Recomendación del veterinario,No,1
+R00812,C002344,2024-06-21 17:51:48,Perro,7 meses,Sí,Problemas digestivos,Recomendación del veterinario,No,1
+R00813,C002345,2024-06-24 10:47:49,gato,1 años,Sí,Alergia alimentaria,Calidad de ingredientes,Quizá,2
+R00814,C002351,2024-07-01 10:14:28,Gato,6,No,,Precio,No,1
+R00815,C002354,2024-07-13 21:26:21,Gato,1,No,,Precio,Quizá,1
+R00816,C002357,2024-07-08 11:38:06,Perro,5,Sí,Piel sensible / picores,Calidad de ingredientes,Quizá,2
+R00817,C002363,2024-07-13 08:36:22,Perro,menos de 1,Sí,Piel sensible / picores,Precio,Quizá,1
+R00818,C002364,2024-07-12 18:35:04,perro,2,No,,Precio,Sí,1
+R00819,C002367,2024-07-13 14:03:07,gatito ,11m,No,,Precio,Sí,1
+R00820,,2024-07-11 10:21:03,perro,4,Sí,Piel sensible / picores,Comodidad (envío a casa),Quizá,1
+R00821,C002374,2024-07-12 22:11:42,Otro (conejo),menos de 1,No,,Comodidad (envío a casa),Quizá,1
+R00822,,2024-07-03 19:13:00,Perro,7 años,No,,Comodidad (envío a casa),No,1
+R00823,C002380,2024-07-10 11:17:17,Otro (huron),1,No,,Precio,Quizá,1
+R00824,C002385,2024-07-12 15:06:46,Perro,seis,No,,Calidad de ingredientes,No,1
+R00825,C002386,2024-07-07 14:23:20,Gato,1,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R00826,,2024-07-18 23:09:09,Gato,1,Sí,Problema urinario,Precio,No,1
+R00827,C002403,2024-07-21 18:49:00,Gato,8 años,Sí,Problema renal,Calidad de ingredientes,Quizá,1
+R00828,C002409,2024-07-14 17:30:36,Perro,6,No,,Calidad de ingredientes,No,2
+R00829,C002410,2024-07-14 14:16:24,gato,menos de 1,Sí,Alergia alimentaria,Precio,Sí,1
+R00830,C002411,2024-07-31 13:25:03,Perro,1,No,,Precio,No,1
+R00831,C002416,2024-07-24 18:55:19,gato,5,No,,Calidad de ingredientes,No,1
+R00832,C002417,2024-07-18 22:54:38,Perro,7 años,Sí,Alergia alimentaria,Precio,Sí,1
+R00833,C002421,2024-07-21 15:04:53,Perro,tres,No,,Precio,Quizá,1
+R00834,C002421,2024-07-21 15:28:53,Perro,tres,No,,Precio,Quizá,1
+R00835,C002423,2024-07-16 08:35:57,perro,6,No,,Recomendación del veterinario,Quizá,2
+R00836,C002428,2024-07-31 22:39:53,PERRO,4,No,,Recomendación del veterinario,No,1
+R00837,C002431,2024-07-30 15:40:47,Perro,8,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R00838,C002432,2024-07-28 15:00:32,Perro,6,No,,Calidad de ingredientes,Sí,1
+R00839,C002433,2024-07-16 12:24:49,otro,1,No,,Precio,Quizá,1
+R00840,,2024-07-31 10:43:31,perro,aprox 7,No,,Precio,No,1
+R00841,C002438,2024-07-19 14:56:33,perro,5,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00842,C002440,2024-07-30 14:01:43,Perro,4,No,,Calidad de ingredientes,Sí,1
+R00843,C002441,2024-07-28 19:25:44,perrito ,6 años y pico,Sí,Problemas digestivos,Precio,Sí,1
+R00844,C002446,2024-08-11 15:31:05,Gato,6,Sí,Sobrepeso,Precio,Quizá,1
+R00845,C002447,2024-07-25 19:45:41,Perro,1 años,No,,Calidad de ingredientes,Quizá,2
+R00846,C002449,2024-08-06 09:57:22,Gato,8 años,Sí,Problema renal,Precio,Quizá,2
+R00847,C002458,2024-07-28 20:50:46,otro,2 años,No,,Precio,No,2
+R00848,C002460,2024-08-13 20:20:20,PERRO,uno,Sí,Intolerancia,Precio,Sí,2
+R00849,C002460,2024-08-13 20:46:20,PERRO,uno,Sí,Intolerancia,Precio,Sí,2
+R00850,C002463,2024-08-19 18:34:18,Perro,2,No,,Comodidad (envío a casa),Sí,1
+R00851,C002464,2024-07-27 22:42:27,Perro,4 años,No,,Precio,Quizá,1
+R00852,C002468,2024-07-27 21:40:30,Gato,aprox 3,No,,Precio,No,1
+R00853,C002469,2024-08-17 23:18:34,gatito ,4,Sí,Problemas digestivos,Precio,No,2
+R00854,C002470,2024-07-30 11:14:27,Gato,8,No,,Comodidad (envío a casa),No,1
+R00855,C002471,2024-08-03 08:54:13,Perro,seis,Sí,Alergia alimentaria,Precio,No,1
+R00856,C002473,2024-08-10 11:25:23,Perro,7 años y pico,Sí,Sobrepeso,Comodidad (envío a casa),Sí,2
+R00857,C002474,2024-07-30 19:55:43,Perro,1 años,No,,Precio,Quizá,1
+R00858,C002477,2024-08-15 10:04:27,perrito ,aprox 4,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00859,C002484,2024-08-15 13:26:28,Gato,4,No,,Recomendación del veterinario,Quizá,2
+R00860,C002490,2024-08-18 09:24:05,Gato,dos,No,,Calidad de ingredientes,Sí,1
+R00861,C002493,2024-08-07 22:36:21,perro,aprox 7,No,,Calidad de ingredientes,Quizá,1
+R00862,C002497,2024-08-04 20:48:31,gatito ,1,No,,Precio,No,1
+R00863,C002501,2024-08-07 18:23:22,Perro,4,Sí,Sobrepeso,Precio,Quizá,1
+R00864,C002502,2024-08-20 19:22:07,Perro,1,No,,Comodidad (envío a casa),No,1
+R00865,,2024-08-17 15:52:35,PERRO,11m,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R00866,C002516,2024-08-31 17:24:32,perro,cachorro,No,,Calidad de ingredientes,No,1
+R00867,C002519,2024-08-30 22:14:03,GATO,3 años,No,,Calidad de ingredientes,Quizá,1
+R00868,C002523,2024-09-04 22:23:03,Perro,5,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00869,C002524,2024-08-20 17:03:15,Gato,aprox 2,Sí,Sobrepeso,Calidad de ingredientes,Sí,2
+R00870,C002530,2024-08-20 13:37:14,perro,2,Sí,Alergia alimentaria,Precio,Sí,1
+R00871,C002531,2024-08-30 18:22:48,Perro,1 años,Sí,Alergia alimentaria,Recomendación del veterinario,No,1
+R00872,C002538,2024-09-09 19:19:04,Perro,5,No,,Calidad de ingredientes,No,2
+R00873,C002542,2024-09-09 09:22:16,Gato,1,No,,Precio,Sí,1
+R00874,C002544,2024-08-23 20:03:31,Perro,6,Sí,Sobrepeso,Precio,Sí,1
+R00875,C002549,2024-08-27 09:35:58,Perro,2,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,1
+R00876,C002552,2024-09-08 16:07:39,Gato,2 años y pico,No,,Precio,Quizá,1
+R00877,C002554,2024-09-04 10:09:14,Perro,3,No,,Comodidad (envío a casa),Sí,2
+R00878,C002557,2024-09-10 17:54:52,perro,6,Sí,Sobrepeso,Recomendación del veterinario,Quizá,2
+R00879,C002561,2024-09-02 13:52:29,Perro,4,No,,Precio,No,1
+R00880,C002563,2024-08-27 14:35:40,Gato,menos de 1,No,,Precio,Quizá,1
+R00881,C002564,2024-09-02 15:36:26,Perro,5,Sí,Sobrepeso,Precio,No,1
+R00882,C002565,2024-09-12 21:59:46,perro,3 años,No,,Comodidad (envío a casa),Quizá,2
+R00883,C002566,2024-09-08 11:48:21,otro,1,No,,Precio,Quizá,1
+R00884,C002570,2024-08-31 19:58:02,peces,2 años,No,,Comodidad (envío a casa),No,1
+R00885,C002575,2024-09-11 10:49:19,Perro,5,No,,Comodidad (envío a casa),Quizá,1
+R00886,C002578,2024-09-06 13:42:17,PERRO,2,No,,Comodidad (envío a casa),Quizá,1
+R00887,C002580,2024-08-30 21:38:16,Gato,5,No,,Comodidad (envío a casa),Quizá,1
+R00888,C002583,2024-09-20 15:54:20,Gato,3,No,,Recomendación del veterinario,Quizá,2
+R00889,C002588,2024-09-12 22:28:59,Perro,1,Sí,Intolerancia,Precio,Sí,1
+R00890,C002591,2024-09-22 10:24:45,Gato,2,No,,Calidad de ingredientes,No,1
+R00891,C002592,2024-09-03 15:48:09,Perro,1,No,,Recomendación del veterinario,Sí,1
+R00892,C002598,2024-09-08 10:39:22,gato,5 años y pico,No,,Precio,Quizá,1
+R00893,C002599,2024-09-25 16:10:43,gato,11 meses,Sí,Problema urinario,Recomendación del veterinario,Sí,1
+R00894,C002609,2024-09-12 09:57:13,PERRO,7,No,,Precio,Quizá,1
+R00895,C002612,2024-09-25 21:57:21,gato,4 años,No,,Comodidad (envío a casa),No,1
+R00896,C002614,2024-09-11 14:01:45,Perro,tres,No,,Comodidad (envío a casa),No,1
+R00897,C002616,2024-09-14 20:11:46,Perro,8,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00898,C002616,2024-09-14 20:32:46,Perro,8,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00899,C002618,2024-09-28 12:52:03,PERRO,8,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00900,C002624,2024-09-21 13:25:39,Gato,aprox 6,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R00901,C002625,2024-10-04 13:44:02,Perro,5,No,,Precio,No,2
+R00902,C002630,2024-09-24 20:44:13,Perro,4,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00903,C002635,2024-09-26 21:09:37,Perro,aprox 2,No,,Calidad de ingredientes,No,1
+R00904,C002636,2024-10-06 09:24:29,Perro,2,No,,Comodidad (envío a casa),Quizá,1
+R00905,C002637,2024-09-17 09:51:11,Otro (hamster),9 meses,No,,Precio,Sí,1
+R00906,C002639,2024-09-24 16:32:55,Gato,7,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00907,C002641,2024-10-02 22:40:25,GATO,seis,No,,Comodidad (envío a casa),Quizá,1
+R00908,C002643,2024-09-17 15:07:55,Perro,1 años,Sí,Intolerancia,Comodidad (envío a casa),Quizá,1
+R00909,C002648,2024-09-18 19:21:55,PERRO,4,No,,Precio,Quizá,3
+R00910,C002649,2024-09-17 16:20:02,Perro,4 años y pico,No,,Precio,Sí,1
+R00911,C002651,2024-09-30 12:59:26,Perro,9m,No,,Precio,Quizá,2
+R00912,C002663,2024-10-07 20:43:03,Gato,menos de 1,No,,Comodidad (envío a casa),Quizá,2
+R00913,C002667,2024-09-22 14:46:19,Perro,7,Sí,Piel sensible / picores,Recomendación del veterinario,Sí,1
+R00914,C002668,2024-09-29 13:28:21,Perro,cachorro,No,,Comodidad (envío a casa),No,1
+R00915,C002671,2024-09-30 15:03:11,GATO,2,No,,Calidad de ingredientes,No,2
+R00916,C002678,2024-10-01 09:52:31,Perro,"2,5",No,,Comodidad (envío a casa),Sí,1
+R00917,C002679,2024-10-06 18:38:33,perrito ,2,No,,Precio,Sí,1
+R00918,C002683,2024-10-04 15:43:39,Perro,2,No,,Precio,Quizá,1
+R00919,C002687,2024-10-08 08:52:48,Perro,9m,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R00920,,2024-10-11 08:55:59,Perro,2,No,,Comodidad (envío a casa),No,1
+R00921,C002702,2024-10-14 14:55:18,Perro,aprox 2,No,,Calidad de ingredientes,Quizá,1
+R00922,C002711,2024-10-14 16:46:24,Perro,5,No,,Calidad de ingredientes,No,1
+R00923,C002713,2024-10-05 12:22:06,Perro,1,No,,Precio,No,1
+R00924,,2024-10-28 20:57:38,PERRO,2,Sí,Problemas digestivos,Precio,No,2
+R00925,C002717,2024-10-12 19:33:56,Perro,4,Sí,Problemas digestivos,Precio,Sí,1
+R00926,C002721,2024-10-28 15:49:05,Gato,4,No,,Calidad de ingredientes,No,1
+R00927,C002724,2024-10-12 22:04:42,Gato,4m,No,,Precio,Sí,1
+R00928,C002729,2024-11-01 08:25:49,Perro,4 meses,No,,Comodidad (envío a casa),Quizá,1
+R00929,C002730,2024-11-01 09:48:18,PERRO,2,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R00930,C002731,2024-10-27 15:45:37,Perro,cuatro,Sí,Alergia alimentaria,Precio,Quizá,1
+R00931,C002738,2024-11-04 17:50:14,perro,7 años,No,,Precio,Quizá,1
+R00932,C002739,2024-10-20 19:44:09,Perro,2,No,,Calidad de ingredientes,No,1
+R00933,C002740,2024-10-30 14:27:31,perro,7,Sí,Sobrepeso,Precio,Quizá,1
+R00934,C002743,2024-10-31 12:32:41,Perro,6,Sí,Problemas digestivos,Precio,Quizá,1
+R00935,C002750,2024-10-21 17:23:29,Gato,2 años,No,,Calidad de ingredientes,Quizá,1
+R00936,C002759,2024-10-16 21:16:18,Gato,7,No,,Comodidad (envío a casa),Quizá,2
+R00937,C002761,2024-10-29 09:26:12,Perro,7,No,,Precio,No,1
+R00938,C002767,2024-10-24 21:08:08,Perro,menos de 1,No,,Precio,Quizá,1
+R00939,C002769,2024-10-20 13:50:43,Gato,5 y medio,No,,Calidad de ingredientes,Quizá,1
+R00940,C002782,2024-11-14 23:22:42,Perro,8,No,,Precio,No,1
+R00941,C002784,2024-11-17 11:37:39,perrito ,1 y medio,No,,Precio,Sí,1
+R00942,C002785,2024-11-06 10:24:18,Perro,3 y medio,Sí,Sobrepeso,Calidad de ingredientes,No,1
+R00943,C002793,2024-11-16 20:01:03,perrito ,6,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R00944,C002794,2024-11-10 16:30:21,Perro,8,No,,Precio,No,1
+R00945,C002795,2024-10-26 17:15:35,Perro,8 y medio,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R00946,C002796,2024-11-17 21:02:09,perro,6 años y pico,Sí,Problemas digestivos,Calidad de ingredientes,Sí,3
+R00947,C002804,2024-11-13 09:05:59,perrito ,2,No,,Precio,No,1
+R00948,,2024-11-11 13:36:30,Gato,2 y medio,No,,Calidad de ingredientes,Quizá,1
+R00949,C002813,2024-11-21 08:25:29,Perro,tres,No,,Calidad de ingredientes,No,1
+R00950,C002825,2024-11-26 21:19:49,perro,5,No,,Calidad de ingredientes,Sí,1
+R00951,C002829,2024-11-08 10:18:56,Gato,cachorro,No,,Precio,No,1
+R00952,C002831,2024-11-10 21:11:49,Gato,4,No,,Comodidad (envío a casa),Quizá,1
+R00953,,2024-11-10 22:29:42,Perro,5 años,No,,Precio,No,1
+R00954,C002851,2024-11-24 18:36:09,perro,5,No,,Comodidad (envío a casa),Sí,1
+R00955,C002852,2024-11-21 09:54:27,Perro,2 años y pico,No,,Comodidad (envío a casa),Quizá,1
+R00956,C002856,2024-11-18 13:43:42,gato,4 años,No,,Recomendación del veterinario,No,1
+R00957,C002858,2024-11-17 22:04:07,Otro,1 y medio,No,,Comodidad (envío a casa),No,2
+R00958,C002859,2024-11-17 17:28:00,Perro,aprox 5,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00959,C002860,2024-11-11 23:17:53,Perro,6 años,No,,Precio,Quizá,1
+R00960,C002869,2024-11-22 16:27:10,perrito ,1 años y pico,Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,1
+R00961,C002870,2024-12-05 15:31:39,Gato,3,No,,Recomendación del veterinario,Sí,1
+R00962,C002873,2024-12-03 13:31:56,Perro,menos de 1,No,,Calidad de ingredientes,Sí,1
+R00963,C002876,2024-11-24 20:45:30,perro,4,No,,Calidad de ingredientes,No,1
+R00964,C002877,2024-11-13 16:32:29,otro,3,No,,Comodidad (envío a casa),No,1
+R00965,C002878,2024-12-04 21:23:44,gato,7,Sí,Problema urinario,Precio,Sí,2
+R00966,C002880,2024-11-28 18:26:02,Gato,2,No,,Precio,No,1
+R00967,C002881,2024-11-13 11:39:20,Gato,2,No,,Calidad de ingredientes,Quizá,1
+R00968,C002883,2024-11-27 15:55:34,GATO,7,Sí,Sobrepeso,Comodidad (envío a casa),Sí,2
+R00969,C002884,2024-11-27 09:20:30,Perro,1,No,,Precio,No,1
+R00970,C002889,2024-12-04 11:34:55,Gato,2,Sí,Problemas digestivos,Recomendación del veterinario,Quizá,1
+R00971,,2024-12-09 20:36:03,Gato,5 años y pico,No,,Precio,Sí,1
+R00972,C002907,2024-12-02 09:12:06,perrito ,dos,Sí,Problema renal,Precio,Sí,1
+R00973,C002915,2024-12-10 21:54:02,perro,5,Sí,Piel sensible / picores,Precio,Sí,1
+R00974,C002916,2024-11-28 14:33:32,Perro,cachorro,No,,Calidad de ingredientes,No,1
+R00975,C002924,2024-11-28 11:52:06,perro,1,No,,Comodidad (envío a casa),No,1
+R00976,C002927,2024-12-05 21:38:56,Perro,2 años,Sí,Intolerancia,Precio,Sí,1
+R00977,C002928,2024-11-25 14:26:59,perro,6m,Sí,Piel sensible / picores,Precio,Quizá,1
+R00978,C002932,2024-11-30 15:19:40,gato,2,No,,Comodidad (envío a casa),Quizá,1
+R00979,C002933,2024-12-16 23:08:11,Perro,2,No,,Precio,No,1
+R00980,C002936,2024-12-10 22:41:52,Perro,3 años,No,,Precio,No,1
+R00981,C002941,2024-12-06 17:08:55,Gato,3 años,No,,Precio,No,1
+R00982,C002944,2024-12-12 11:56:34,perro,6 años,No,,Comodidad (envío a casa),No,1
+R00983,C002947,2024-12-06 09:47:30,gato,1 años,No,,Precio,Sí,2
+R00984,C002951,2024-12-12 11:43:48,Gato,1,No,,Comodidad (envío a casa),Quizá,3
+R00985,C002955,2024-12-01 08:43:50,Perro,8 años,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R00986,C002965,2024-12-01 19:02:21,gatito ,3 años,No,,Calidad de ingredientes,No,2
+R00987,C002977,2024-12-01 19:12:41,Perro,7 años,No,,Recomendación del veterinario,Quizá,1
+R00988,C002981,2024-12-04 12:34:33,Gato,4,Sí,Problema renal,Comodidad (envío a casa),Sí,1
+R00989,C002983,2024-12-09 10:39:16,Perro,11m,No,,Precio,Sí,1
+R00990,,2024-12-16 16:48:45,Perro,5,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R00991,C002998,2024-12-15 18:03:50,Perro,10 meses,No,,Precio,Quizá,2
+R00992,C002999,2024-12-21 14:32:01,GATO,3m,No,,Calidad de ingredientes,No,1
+R00993,C003002,2024-12-22 20:29:33,perro,9m,Sí,Alergia alimentaria,Precio,Sí,1
+R00994,,2024-12-26 12:07:17,conejo,dos,No,,Precio,Sí,1
+R00995,,2024-12-24 22:22:27,Gato,8,No,,Precio,Quizá,1
+R00996,C003010,2024-12-27 17:56:45,gatito ,11 meses,No,,Calidad de ingredientes,Quizá,1
+R00997,C003012,2024-12-20 15:31:46,Gato,aprox 2,No,,Precio,No,1
+R00998,C003014,2024-12-26 15:09:05,Otro (huron),2,No,,Comodidad (envío a casa),No,1
+R00999,C003016,2024-12-08 15:25:01,Gato,cuatro,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R01000,C003019,2024-12-29 13:12:00,Perro,3 años,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R01001,C003020,2024-12-16 17:49:05,perro,7,No,,Recomendación del veterinario,Sí,1
+R01002,C003025,2024-12-27 21:29:46,Perro,2,No,,Comodidad (envío a casa),Sí,1
+R01003,C003026,2024-12-11 17:07:43,perro,seis,No,,Calidad de ingredientes,Sí,1
+R01004,C003029,2024-12-11 14:57:20,Perro,3,No,,Calidad de ingredientes,No,1
+R01005,C003030,2024-12-27 11:10:51,Perro,6,Sí,Intolerancia,Precio,Sí,1
+R01006,C003038,2024-12-19 17:33:29,Gato,7,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,2
+R01007,C003040,2024-12-15 10:23:33,Gato,6 años y pico,No,,Comodidad (envío a casa),No,1
+R01008,C003046,2024-12-22 11:34:45,Gato,4,No,,Precio,No,1
+R01009,,2024-12-30 16:21:45,Perro,7,No,,Precio,No,1
+R01010,C003048,2024-12-31 10:55:27,Gato,3,Sí,Sobrepeso,Precio,Sí,1
+R01011,C003052,2024-12-29 17:18:56,Perro,3,No,,Comodidad (envío a casa),Sí,2
+R01012,,2024-12-29 16:05:44,Gato,1 y medio,No,,Precio,No,1
+R01013,C003059,2024-12-19 11:46:16,gato,4 años,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R01014,,2024-12-23 17:42:49,Gato,5,Sí,Sobrepeso,Precio,Quizá,1
+R01015,C003066,2025-01-08 10:12:37,Perro,cinco,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R01016,C003072,2024-12-19 13:57:00,Perro,6,Sí,Piel sensible / picores,Precio,Sí,1
+R01017,C003074,2024-12-27 15:47:17,Perro,6,No,,Calidad de ingredientes,Quizá,1
+R01018,,2024-12-22 20:44:38,gatito ,5,No,,Calidad de ingredientes,Sí,1
+R01019,C003083,2024-12-28 20:48:40,perrito ,"1,5",No,,Recomendación del veterinario,Sí,1
+R01020,C003087,2024-12-24 15:32:21,Gato,2,No,,Calidad de ingredientes,Quizá,1
+R01021,C003089,2024-12-27 11:47:22,Gato,7,Sí,Problemas digestivos,Comodidad (envío a casa),Quizá,2
+R01022,C003095,2025-01-04 11:16:41,Perro,2,Sí,Intolerancia,Precio,Sí,1
+R01023,C003100,2025-01-07 13:59:48,Perro,10 meses,Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,1
+R01024,C003102,2024-12-29 12:05:17,Gato,"4,5",Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01025,C003107,2025-01-11 10:46:29,Perro,4 años,No,,Comodidad (envío a casa),Quizá,1
+R01026,C003117,2025-01-22 22:24:09,PERRO,5,No,,Calidad de ingredientes,Quizá,2
+R01027,C003119,2025-01-03 09:54:42,Gato,dos,Sí,Problema renal,Recomendación del veterinario,Sí,1
+R01028,C003121,2025-01-04 21:36:41,perro,5 años,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R01029,C003123,2025-01-18 14:02:29,Perro,8 años,No,,Comodidad (envío a casa),Quizá,2
+R01030,C003124,2025-01-11 22:01:55,Perro,3 años,Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,2
+R01031,,2025-01-14 20:04:07,Gato,7,Sí,Alergia alimentaria,Precio,Sí,1
+R01032,C003131,2025-01-22 15:17:58,Perro,1,No,,Comodidad (envío a casa),Quizá,1
+R01033,C003136,2025-01-06 11:57:48,gatito ,5,No,,Comodidad (envío a casa),Quizá,2
+R01034,C003138,2025-01-27 17:50:01,gato,5,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01035,,2025-01-25 10:36:24,Perro,cinco,No,,Precio,No,1
+R01036,C003145,2025-01-25 15:16:44,Gato,2 años,No,,Recomendación del veterinario,Sí,1
+R01037,C003147,2025-01-30 15:45:35,Gato,1 años,No,,Recomendación del veterinario,Quizá,1
+R01038,C003148,2025-01-16 17:32:16,Gato,3,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R01039,C003151,2025-01-21 21:51:19,GATO,7 años,Sí,Intolerancia,Recomendación del veterinario,Quizá,1
+R01040,C003152,2025-01-14 23:02:32,Gato,"3,5",No,,Comodidad (envío a casa),No,1
+R01041,C003158,2025-01-15 08:48:04,gatito ,7,No,,Comodidad (envío a casa),No,1
+R01042,C003164,2025-01-25 22:05:44,Perro,10 meses,No,,Precio,Quizá,2
+R01043,C003166,2025-01-25 11:26:35,Gato,3,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R01044,C003172,2025-01-17 09:36:34,PERRO,menos de 1,No,,Precio,Quizá,1
+R01045,C003174,2025-02-04 11:15:44,GATO,5m,Sí,Alergia alimentaria,Precio,Sí,1
+R01046,C003181,2025-02-01 23:38:32,Gato,cachorro,No,,Comodidad (envío a casa),Quizá,2
+R01047,C003183,2025-02-02 15:32:07,Gato,4 años,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R01048,C003187,2025-01-21 21:58:53,Perro,3 años,No,,Comodidad (envío a casa),No,1
+R01049,C003189,2025-01-31 09:04:17,Gato,6,Sí,Sobrepeso,Calidad de ingredientes,No,2
+R01050,C003190,2025-02-09 12:33:18,otro,dos,No,,Precio,No,1
+R01051,C003193,2025-02-02 11:06:34,Perro,2,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01052,C003196,2025-01-23 10:04:55,Perro,3,Sí,Problemas digestivos,Precio,Quizá,1
+R01053,C003197,2025-02-04 15:00:04,Perro,4 años,No,,Comodidad (envío a casa),No,1
+R01054,C003201,2025-01-21 23:07:46,Perro,3,No,,Calidad de ingredientes,Sí,2
+R01055,C003206,2025-01-28 22:19:01,perrito ,2,No,,Precio,No,1
+R01056,C003211,2025-02-09 21:47:07,perro,5,No,,Precio,Quizá,1
+R01057,C003213,2025-01-30 18:28:41,Gato,"4,5",Sí,Problema renal,Precio,Quizá,1
+R01058,C003214,2025-02-06 19:16:43,Perro,cachorro,No,,Calidad de ingredientes,No,1
+R01059,,2025-02-13 20:39:42,perrito ,4 meses,No,,Precio,Quizá,1
+R01060,,2025-01-27 11:07:39,Gato,dos,No,,Precio,No,1
+R01061,C003228,2025-01-31 16:07:14,Gato,menos de 1,No,,Comodidad (envío a casa),No,1
+R01062,C003229,2025-02-05 19:45:34,Gato,6 meses,No,,Calidad de ingredientes,Quizá,1
+R01063,C003232,2025-02-12 11:57:11,Gato,4 años,No,,Comodidad (envío a casa),Sí,1
+R01064,C003241,2025-02-14 18:25:15,Gato,"5,5",Sí,Sobrepeso,Comodidad (envío a casa),No,2
+R01065,C003247,2025-02-12 22:03:25,perro,4 años,No,,Comodidad (envío a casa),Quizá,1
+R01066,C003249,2025-02-15 19:43:41,Perro,6,No,,Comodidad (envío a casa),Sí,1
+R01067,C003258,2025-02-15 10:09:13,Perro,8,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R01068,C003260,2025-02-13 10:24:56,Gato,aprox 3,No,,Comodidad (envío a casa),Quizá,1
+R01069,C003266,2025-02-04 13:04:03,Perro,5 años,No,,Recomendación del veterinario,No,1
+R01070,C003268,2025-02-14 12:12:47,perrito ,4 años,No,,Recomendación del veterinario,Quizá,1
+R01071,C003270,2025-02-25 20:18:17,Perro,6,Sí,Sobrepeso,Precio,No,1
+R01072,C003274,2025-02-18 17:02:01,Gato,2,Sí,Sobrepeso,Precio,Sí,2
+R01073,C003275,2025-03-03 19:44:40,Gato,"5,5",Sí,Problemas digestivos,Precio,Quizá,1
+R01074,C003276,2025-02-20 19:33:51,Perro,2,No,,Recomendación del veterinario,Sí,1
+R01075,C003278,2025-02-17 22:05:38,perrito ,menos de 1,No,,Precio,No,1
+R01076,C003289,2025-02-26 19:42:01,Perro,1,No,,Precio,Quizá,1
+R01077,C003291,2025-02-28 17:44:08,Perro,5,Sí,Sobrepeso,Precio,Sí,2
+R01078,C003298,2025-03-06 22:43:00,Gato,2 años,No,,Calidad de ingredientes,No,2
+R01079,C003299,2025-02-20 18:21:04,perro,4 años,No,,Precio,Sí,1
+R01080,C003300,2025-02-18 10:43:41,Perro,4m,No,,Calidad de ingredientes,Quizá,2
+R01081,C003302,2025-02-15 17:51:38,gato,8,Sí,Problema renal,Comodidad (envío a casa),Sí,1
+R01082,C003303,2025-03-04 22:48:56,Perro,4,No,,Precio,No,1
+R01083,C003308,2025-02-18 16:22:25,Gato,8 años,Sí,Sobrepeso,Recomendación del veterinario,Quizá,2
+R01084,C003310,2025-03-01 10:41:20,gato,cachorro,Sí,Problemas digestivos,Precio,Sí,1
+R01085,C003315,2025-03-12 16:00:54,Perro,7 años,No,,Calidad de ingredientes,No,1
+R01086,C003316,2025-03-09 16:29:31,gatito ,6,Sí,Sobrepeso,Precio,Quizá,1
+R01087,C003321,2025-02-28 16:25:26,gato,cachorro,No,,Calidad de ingredientes,Quizá,1
+R01088,C003323,2025-02-28 21:32:59,Gato,dos,Sí,Problema renal,Precio,Sí,1
+R01089,C003325,2025-03-07 11:15:49,gatito ,4 años,No,,Precio,Sí,1
+R01090,,2025-02-23 18:52:06,gatito ,3,Sí,Problemas digestivos,Comodidad (envío a casa),No,1
+R01091,C003335,2025-02-25 10:10:00,PERRO,6 años,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R01092,C003340,2025-03-17 15:29:30,Gato,6,Sí,Problemas digestivos,Precio,Sí,1
+R01093,C003344,2025-02-28 22:32:57,perrito ,5,Sí,Problemas digestivos,Calidad de ingredientes,Quizá,1
+R01094,C003346,2025-03-01 22:21:12,Gato,cachorro,No,,Comodidad (envío a casa),No,1
+R01095,C003350,2025-03-13 21:56:24,GATO,8m,No,,Comodidad (envío a casa),No,1
+R01096,,2025-03-11 12:42:50,Perro,2,No,,Precio,Quizá,2
+R01097,C003354,2025-03-23 20:53:27,Perro,7,Sí,Problemas digestivos,Recomendación del veterinario,Quizá,2
+R01098,C003358,2025-03-18 20:06:20,Perro,4,No,,Precio,No,1
+R01099,,2025-03-13 12:52:40,GATO,seis,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R01100,C003375,2025-03-09 21:30:30,Gato,"6,5",Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,1
+R01101,C003378,2025-03-15 10:00:29,perro,2,No,,Comodidad (envío a casa),No,2
+R01102,C003380,2025-03-23 18:56:04,canario,1,No,,Comodidad (envío a casa),No,1
+R01103,C003381,2025-03-24 22:20:12,Perro,1,Sí,Problema renal,Precio,Quizá,1
+R01104,C003383,2025-03-14 09:22:54,Perro,seis,No,,Comodidad (envío a casa),No,1
+R01105,C003388,2025-03-26 19:06:13,GATO,cachorro,No,,Precio,Quizá,1
+R01106,,2025-04-02 08:39:35,Perro,4,Sí,Alergia alimentaria,Precio,No,1
+R01107,C003392,2025-03-21 17:47:05,gatito ,6 y medio,Sí,Alergia alimentaria,Precio,Sí,1
+R01108,C003394,2025-03-25 19:04:14,Gato,2m,No,,Calidad de ingredientes,No,1
+R01109,C003395,2025-04-03 19:46:51,Perro,6 años,Sí,Sobrepeso,Comodidad (envío a casa),Sí,3
+R01110,C003397,2025-03-22 22:10:39,Perro,4,No,,Calidad de ingredientes,No,1
+R01111,C003399,2025-03-26 10:07:16,Gato,menos de 1,Sí,Problema renal,Calidad de ingredientes,Sí,1
+R01112,C003400,2025-03-23 09:13:36,Gato,2,No,,Comodidad (envío a casa),Sí,1
+R01113,C003401,2025-04-04 08:43:34,gato,3 años,No,,Precio,No,1
+R01114,C003404,2025-03-29 22:23:14,perro,"2,5",Sí,Alergia alimentaria,Precio,Quizá,2
+R01115,C003405,2025-03-23 20:56:31,Gato,7,No,,Calidad de ingredientes,No,2
+R01116,C003407,2025-03-22 21:00:27,Gato,7m,No,,Comodidad (envío a casa),No,1
+R01117,,2025-03-28 20:04:29,Perro,2,Sí,Piel sensible / picores,Comodidad (envío a casa),Sí,1
+R01118,C003410,2025-03-17 19:28:58,Gato,2,No,,Precio,No,1
+R01119,C003412,2025-04-09 20:39:41,Gato,11m,No,,Comodidad (envío a casa),Sí,1
+R01120,C003416,2025-04-06 17:21:23,Gato,1,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,1
+R01121,C003424,2025-04-01 14:25:52,Perro,2 años,No,,Precio,No,1
+R01122,C003425,2025-04-06 12:33:28,perro,5 años y pico,No,,Comodidad (envío a casa),No,1
+R01123,,2025-03-28 09:17:22,Gato,1,No,,Recomendación del veterinario,Quizá,1
+R01124,,2025-03-28 09:35:22,Gato,1,No,,Recomendación del veterinario,Quizá,1
+R01125,C003430,2025-03-28 11:59:04,perrito ,menos de 1,Sí,Piel sensible / picores,Comodidad (envío a casa),No,1
+R01126,C003436,2025-03-21 18:52:28,Gato,8,No,,Calidad de ingredientes,Quizá,1
+R01127,,2025-03-28 09:39:00,Gato,2,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R01128,C003449,2025-04-01 22:32:40,PERRO,3m,No,,Comodidad (envío a casa),No,1
+R01129,C003454,2025-03-27 14:00:03,Perro,1 años,No,,Comodidad (envío a casa),Quizá,1
+R01130,,2025-03-28 12:57:17,perrito ,6 años,No,,Calidad de ingredientes,Sí,2
+R01131,C003460,2025-04-14 13:02:07,Perro,3,No,,Calidad de ingredientes,No,2
+R01132,C003474,2025-04-18 14:04:28,Perro,3 años,Sí,Problemas digestivos,Precio,No,1
+R01133,C003477,2025-04-07 16:09:03,Perro,7,No,,Comodidad (envío a casa),Quizá,2
+R01134,C003479,2025-03-30 12:45:54,Perro,1,No,,Precio,No,2
+R01135,C003484,2025-04-06 13:43:22,Perro,5 años,No,,Calidad de ingredientes,No,1
+R01136,C003486,2025-04-22 16:04:06,Perro,tres,Sí,Problemas digestivos,Recomendación del veterinario,Sí,2
+R01137,C003488,2025-04-10 19:44:57,Perro,4,No,,Comodidad (envío a casa),Quizá,2
+R01138,C003490,2025-04-10 21:58:53,Perro,6,No,,Comodidad (envío a casa),No,1
+R01139,C003491,2025-04-10 18:10:07,Perro,3 años,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01140,C003494,2025-04-24 19:16:57,PERRO,1,Sí,Problemas digestivos,Precio,Sí,1
+R01141,C003498,2025-04-19 12:47:09,Perro,menos de 1,No,,Calidad de ingredientes,No,1
+R01142,C003505,2025-04-15 23:05:05,Gato,5 años y pico,No,,Calidad de ingredientes,No,1
+R01143,C003506,2025-04-28 14:14:42,Gato,aprox 6,No,,Comodidad (envío a casa),No,2
+R01144,C003511,2025-04-14 12:08:34,Otro (hamster),2,No,,Precio,Sí,1
+R01145,C003526,2025-04-19 13:30:31,Perro,5,No,,Comodidad (envío a casa),No,2
+R01146,C003527,2025-04-10 22:22:02,Perro,aprox 4,Sí,Alergia alimentaria,Calidad de ingredientes,Quizá,2
+R01147,C003528,2025-05-02 10:27:10,Gato,1 y medio,No,,Precio,No,1
+R01148,C003531,2025-04-23 14:52:15,Perro,cinco,Sí,Piel sensible / picores,Calidad de ingredientes,No,1
+R01149,C003532,2025-04-28 14:44:09,Perro,3,Sí,Piel sensible / picores,Recomendación del veterinario,No,2
+R01150,C003536,2025-05-03 16:58:52,Otro (hamster),3 años,No,,Comodidad (envío a casa),Sí,1
+R01151,C003539,2025-04-13 11:48:02,Perro,7,Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,1
+R01152,C003541,2025-05-07 16:21:06,Perro,1,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R01153,C003544,2025-04-18 15:11:58,PERRO,3m,No,,Calidad de ingredientes,Quizá,1
+R01154,C003546,2025-04-21 18:33:17,Gato,6,Sí,Sobrepeso,Precio,No,1
+R01155,C003548,2025-05-09 13:47:08,Perro,3 años y pico,Sí,Sobrepeso,Precio,Sí,1
+R01156,C003552,2025-05-06 21:45:49,perro,5,No,,Precio,Quizá,1
+R01157,C003553,2025-04-22 09:52:33,gato,1,No,,Precio,Quizá,1
+R01158,C003554,2025-04-20 20:22:25,Gato,1,Sí,Problema renal,Recomendación del veterinario,Sí,1
+R01159,C003557,2025-04-20 15:54:44,GATO,cachorro,No,,Calidad de ingredientes,Sí,3
+R01160,C003562,2025-04-26 20:28:03,Perro,"5,5",No,,Calidad de ingredientes,Quizá,1
+R01161,C003564,2025-05-15 17:05:06,perro,6 años,Sí,Problema renal,Recomendación del veterinario,Sí,1
+R01162,C003568,2025-05-08 22:13:07,Perro,tres,Sí,Sobrepeso,Recomendación del veterinario,Quizá,2
+R01163,C003569,2025-05-14 13:34:54,Perro,2,No,,Comodidad (envío a casa),No,1
+R01164,C003582,2025-05-03 16:16:02,Perro,7,No,,Comodidad (envío a casa),No,1
+R01165,C003596,2025-04-30 09:39:01,conejo,7m,No,,Precio,Sí,2
+R01166,C003600,2025-04-30 11:23:54,GATO,8,Sí,Sobrepeso,Precio,Sí,1
+R01167,C003605,2025-05-12 10:57:14,Perro,5,Sí,Intolerancia,Precio,Sí,1
+R01168,C003607,2025-05-18 13:11:36,Perro,5 meses,No,,Comodidad (envío a casa),Sí,1
+R01169,C003613,2025-05-14 16:48:44,perrito ,4,No,,Precio,Quizá,1
+R01170,C003614,2025-05-18 17:38:30,perro,4 años,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,2
+R01171,C003616,2025-05-15 13:31:00,PERRO,3,Sí,Problemas digestivos,Precio,Quizá,1
+R01172,C003617,2025-05-17 22:28:32,Gato,2,No,,Calidad de ingredientes,Quizá,1
+R01173,C003627,2025-05-28 11:25:51,Perro,4 años,Sí,Sobrepeso,Precio,No,1
+R01174,C003628,2025-05-29 13:17:37,Otro (hamster),tres,No,,Comodidad (envío a casa),Quizá,1
+R01175,C003630,2025-05-22 21:57:58,Perro,4,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R01176,C003632,2025-05-14 13:45:17,Gato,1,No,,Precio,No,1
+R01177,C003634,2025-05-10 09:25:07,Perro,4 años y pico,No,,Calidad de ingredientes,Quizá,2
+R01178,C003641,2025-05-15 20:18:44,Gato,8 años y pico,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R01179,C003642,2025-05-17 08:16:35,Gato,8,No,,Precio,No,1
+R01180,C003645,2025-05-24 20:24:05,Gato,2,No,,Calidad de ingredientes,Quizá,1
+R01181,,2025-06-01 20:44:03,PERRO,1 años y pico,No,,Comodidad (envío a casa),Quizá,1
+R01182,,2025-06-01 20:53:03,PERRO,1 años y pico,No,,Comodidad (envío a casa),Quizá,1
+R01183,C003648,2025-05-20 17:29:05,Perro,2,No,,Precio,No,1
+R01184,C003653,2025-06-05 11:59:20,otro,3,No,,Comodidad (envío a casa),No,1
+R01185,C003655,2025-05-25 15:41:35,Perro,2 años,Sí,Problemas digestivos,Precio,Sí,1
+R01186,C003657,2025-05-25 14:22:00,Gato,4,No,,Calidad de ingredientes,Sí,1
+R01187,C003658,2025-05-29 15:46:04,perrito ,2,Sí,Problema renal,Recomendación del veterinario,Sí,2
+R01188,,2025-06-04 08:58:19,Perro,2 años y pico,No,,Precio,No,1
+R01189,C003663,2025-05-22 22:56:07,conejo,menos de 1,No,,Recomendación del veterinario,Quizá,1
+R01190,C003667,2025-06-09 16:36:39,Perro,2,Sí,Problemas digestivos,Precio,Sí,2
+R01191,,2025-06-07 10:20:29,Gato,7,Sí,Sobrepeso,Calidad de ingredientes,Sí,2
+R01192,C003674,2025-05-19 22:47:14,Perro,4 años,No,,Calidad de ingredientes,Quizá,2
+R01193,C003676,2025-05-25 20:33:03,Gato,aprox 2,Sí,Problema urinario,Precio,Quizá,1
+R01194,C003679,2025-05-23 20:07:53,PERRO,2,No,,Comodidad (envío a casa),Sí,1
+R01195,C003684,2025-06-12 13:46:24,conejo,3,No,,Comodidad (envío a casa),No,2
+R01196,,2025-05-26 19:22:33,Gato,aprox 2,No,,Comodidad (envío a casa),No,1
+R01197,,2025-05-30 10:41:48,Perro,2 años,Sí,Sobrepeso,Calidad de ingredientes,No,1
+R01198,C003710,2025-05-26 10:42:06,perro,4,No,,Calidad de ingredientes,No,1
+R01199,C003712,2025-06-18 08:50:37,Gato,7,No,,Precio,Quizá,1
+R01200,,2025-06-09 23:05:44,Perro,aprox 4,Sí,Intolerancia,Precio,No,1
+R01201,C003718,2025-06-01 12:51:04,Perro,aprox 2,No,,Calidad de ingredientes,No,1
+R01202,C003721,2025-06-16 11:05:21,Gato,6,No,,Comodidad (envío a casa),Quizá,1
+R01203,C003724,2025-06-08 15:41:33,Gato,6,No,,Comodidad (envío a casa),Sí,2
+R01204,C003725,2025-06-14 13:09:31,Perro,7,No,,Precio,Sí,1
+R01205,C003735,2025-06-17 18:09:01,Perro,7,No,,Precio,Sí,1
+R01206,C003736,2025-06-20 22:29:48,Perro,7,Sí,Alergia alimentaria,Precio,Sí,1
+R01207,C003737,2025-06-23 13:37:51,perro,siete,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R01208,C003738,2025-06-16 23:36:52,Perro,6,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R01209,C003739,2025-06-12 09:37:59,Gato,7,Sí,Problema renal,Precio,No,1
+R01210,,2025-06-06 22:59:19,Gato,5,No,,Comodidad (envío a casa),Quizá,2
+R01211,C003743,2025-06-16 17:12:57,Perro,4 y medio,No,,Precio,No,1
+R01212,C003744,2025-06-20 12:59:59,Gato,tres,Sí,Problema urinario,Precio,Quizá,2
+R01213,C003749,2025-06-14 09:27:04,Otro,1,No,,Comodidad (envío a casa),No,1
+R01214,C003754,2025-06-27 20:10:12,Gato,6 años,Sí,Problemas digestivos,Calidad de ingredientes,Quizá,1
+R01215,C003755,2025-06-14 20:48:43,perrito ,aprox 6,No,,Calidad de ingredientes,Sí,1
+R01216,C003764,2025-06-19 14:45:51,Gato,2 años,No,,Calidad de ingredientes,Quizá,1
+R01217,C003773,2025-06-20 21:18:26,Gato,2,Sí,Problemas digestivos,Precio,Quizá,1
+R01218,,2025-06-26 10:25:07,GATO,menos de 1,No,,Calidad de ingredientes,Quizá,1
+R01219,C003783,2025-06-30 20:57:46,Otro (peces),1,No,,Comodidad (envío a casa),Quizá,2
+R01220,C003786,2025-06-14 19:22:11,Gato,cachorro,No,,Recomendación del veterinario,No,1
+R01221,C003787,2025-07-03 15:59:32,Gato,2,Sí,Problema renal,Recomendación del veterinario,No,2
+R01222,C003788,2025-06-27 15:04:03,Perro,2,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,1
+R01223,C003790,2025-06-26 15:09:33,Perro,8,Sí,Piel sensible / picores,Calidad de ingredientes,Sí,1
+R01224,C003793,2025-07-06 12:19:59,Gato,5,No,,Recomendación del veterinario,No,1
+R01225,C003794,2025-07-02 16:10:19,Perro,uno,No,,Comodidad (envío a casa),No,1
+R01226,C003799,2025-06-24 21:47:33,Otro (cobaya),aprox 2,No,,Comodidad (envío a casa),Quizá,1
+R01227,C003800,2025-06-30 09:12:27,otro,2,No,,Comodidad (envío a casa),Quizá,1
+R01228,C003801,2025-07-05 18:03:58,Gato,cuatro,No,,Precio,Sí,1
+R01229,C003803,2025-06-28 12:10:26,Perro,5,Sí,Alergia alimentaria,Precio,Sí,1
+R01230,C003804,2025-07-04 13:04:03,Gato,4 años,No,,Comodidad (envío a casa),No,1
+R01231,C003806,2025-07-10 13:55:36,Perro,8m,No,,Comodidad (envío a casa),Sí,1
+R01232,C003809,2025-06-19 17:37:34,Perro,5,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R01233,C003812,2025-07-04 12:51:59,perro,3,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R01234,C003815,2025-07-01 20:02:42,Gato,4m,No,,Calidad de ingredientes,No,1
+R01235,C003817,2025-06-27 10:57:06,Gato,2,No,,Calidad de ingredientes,Quizá,2
+R01236,C003820,2025-07-13 15:59:43,Perro,2,Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,1
+R01237,C003823,2025-06-25 16:32:53,Perro,uno,No,,Comodidad (envío a casa),Quizá,1
+R01238,C003824,2025-07-11 22:28:00,Otro,2 años y pico,No,,Calidad de ingredientes,Sí,2
+R01239,C003825,2025-06-27 10:27:06,Gato,6 años,No,,Comodidad (envío a casa),Sí,1
+R01240,,2025-07-08 08:57:35,Perro,4,No,,Recomendación del veterinario,Sí,1
+R01241,C003841,2025-07-02 12:40:34,PERRO,3 y medio,No,,Comodidad (envío a casa),No,1
+R01242,C003842,2025-07-06 18:34:35,gatito ,2,No,,Comodidad (envío a casa),No,1
+R01243,C003843,2025-07-06 21:09:29,otro,3 años,No,,Calidad de ingredientes,Sí,1
+R01244,C003847,2025-07-01 17:48:38,PERRO,2,No,,Calidad de ingredientes,Quizá,1
+R01245,C003854,2025-07-14 19:43:01,Gato,2,No,,Comodidad (envío a casa),No,2
+R01246,C003856,2025-07-12 14:04:08,Perro,10m,Sí,Problemas digestivos,Recomendación del veterinario,Quizá,1
+R01247,C003858,2025-07-14 11:43:43,perro,tres,No,,Recomendación del veterinario,No,1
+R01248,C003862,2025-06-28 10:56:24,gato,7 meses,No,,Precio,No,1
+R01249,C003864,2025-07-12 19:48:54,Perro,cachorro,No,,Precio,No,1
+R01250,,2025-07-19 12:57:27,Gato,1 años,Sí,Problemas digestivos,Recomendación del veterinario,Quizá,1
+R01251,C003872,2025-07-15 22:52:40,Gato,2,No,,Calidad de ingredientes,No,2
+R01252,C003874,2025-07-10 13:43:08,Gato,5 años,Sí,Sobrepeso,Precio,No,1
+R01253,C003875,2025-07-16 21:53:24,GATO,2,Sí,Problema renal,Calidad de ingredientes,No,1
+R01254,,2025-07-24 20:35:58,Perro,2,No,,Comodidad (envío a casa),No,1
+R01255,C003877,2025-07-05 10:03:36,perrito ,2,No,,Precio,Sí,1
+R01256,C003882,2025-07-15 16:29:49,Gato,6,No,,Comodidad (envío a casa),No,1
+R01257,C003882,2025-07-15 16:38:49,Gato,6,No,,Comodidad (envío a casa),No,1
+R01258,C003883,2025-07-13 17:03:40,Perro,cachorro,No,,Calidad de ingredientes,Quizá,1
+R01259,,2025-07-12 14:43:52,Perro,2,Sí,Problemas digestivos,Calidad de ingredientes,Quizá,1
+R01260,C003886,2025-07-08 18:55:59,GATO,3,No,,Comodidad (envío a casa),Quizá,1
+R01261,C003887,2025-07-17 18:06:33,Perro,aprox 2,No,,Precio,No,1
+R01262,C003891,2025-07-23 08:43:04,Gato,siete,Sí,Problema urinario,Comodidad (envío a casa),Sí,2
+R01263,C003893,2025-07-11 14:53:52,Gato,7,No,,Calidad de ingredientes,Quizá,1
+R01264,,2025-07-29 11:32:31,Perro,ocho,No,,Calidad de ingredientes,No,1
+R01265,C003898,2025-07-26 13:47:36,Gato,6 meses,Sí,Problema renal,Comodidad (envío a casa),Sí,1
+R01266,C003902,2025-07-24 22:11:34,Gato,4 años,Sí,Sobrepeso,Calidad de ingredientes,No,2
+R01267,C003903,2025-07-29 14:24:09,otro,tres,No,,Comodidad (envío a casa),No,2
+R01268,C003906,2025-07-21 18:01:42,Gato,cachorro,Sí,Problema renal,Recomendación del veterinario,Sí,2
+R01269,C003909,2025-07-21 22:30:18,Gato,2,Sí,Sobrepeso,Precio,Sí,1
+R01270,C003911,2025-07-17 14:38:27,perro,2,No,,Calidad de ingredientes,No,1
+R01271,C003915,2025-08-04 15:49:10,Gato,3 años,No,,Recomendación del veterinario,Quizá,1
+R01272,C003917,2025-07-20 18:14:25,Gato,7,No,,Precio,No,2
+R01273,C003919,2025-07-21 10:28:56,Gato,1 y medio,No,,Calidad de ingredientes,No,1
+R01274,C003922,2025-07-22 18:27:50,perrito ,aprox 4,No,,Precio,Quizá,2
+R01275,C003923,2025-07-23 20:19:02,Gato,menos de 1,No,,Comodidad (envío a casa),Sí,1
+R01276,C003927,2025-07-18 09:14:01,Perro,7,No,,Calidad de ingredientes,No,1
+R01277,C003932,2025-07-29 23:30:06,Gato,7 años,Sí,Problema urinario,Precio,No,1
+R01278,C003944,2025-07-20 10:01:45,PERRO,4 años,No,,Comodidad (envío a casa),No,2
+R01279,,2025-07-30 09:58:21,Perro,9m,Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,1
+R01280,C003949,2025-07-20 17:44:47,perro,2,No,,Precio,No,3
+R01281,C003951,2025-08-04 19:01:58,Gato,4,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01282,C003955,2025-08-01 17:03:27,Otro,uno,No,,Calidad de ingredientes,No,2
+R01283,C003973,2025-08-02 17:12:22,Perro,cinco,No,,Comodidad (envío a casa),Quizá,1
+R01284,C003974,2025-08-13 11:16:37,Perro,8 años y pico,No,,Precio,Sí,1
+R01285,C003977,2025-08-11 08:56:08,Perro,5,Sí,Sobrepeso,Precio,No,1
+R01286,C003979,2025-08-11 14:19:40,perro,1,No,,Precio,No,1
+R01287,C003981,2025-08-02 12:13:34,Perro,2,Sí,Piel sensible / picores,Recomendación del veterinario,Sí,2
+R01288,C003982,2025-08-11 15:09:53,Gato,2,Sí,Problema renal,Recomendación del veterinario,Sí,1
+R01289,C003983,2025-08-01 18:54:48,Perro,2 años,No,,Comodidad (envío a casa),No,1
+R01290,C003986,2025-08-08 18:06:43,Gato,2,No,,Precio,Sí,2
+R01291,C003988,2025-08-20 18:22:38,Perro,5,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R01292,C003993,2025-08-08 09:32:16,Perro,5 años y pico,No,,Precio,Sí,1
+R01293,C004011,2025-08-20 19:29:26,otro,aprox 3,No,,Precio,Sí,1
+R01294,C004014,2025-08-26 08:43:48,Perro,5,No,,Calidad de ingredientes,Quizá,2
+R01295,C004020,2025-08-14 12:58:43,Gato,4 años,Sí,Sobrepeso,Calidad de ingredientes,Quizá,3
+R01296,C004023,2025-08-11 19:03:46,perro,1,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R01297,,2025-08-11 08:35:01,Perro,menos de 1,No,,Calidad de ingredientes,No,1
+R01298,C004027,2025-08-15 23:16:51,Perro,cachorro,No,,Precio,Sí,1
+R01299,,2025-08-21 16:59:05,Gato,8 meses,Sí,Problema renal,Precio,Sí,1
+R01300,C004030,2025-08-22 20:14:27,Perro,2,No,,Calidad de ingredientes,No,1
+R01301,C004033,2025-08-09 15:25:23,Gato,7,No,,Precio,Quizá,1
+R01302,C004037,2025-08-17 11:04:50,Perro,8,No,,Precio,No,1
+R01303,C004050,2025-09-04 21:55:24,Perro,5,Sí,Piel sensible / picores,Precio,Quizá,2
+R01304,C004053,2025-08-24 20:36:33,Perro,1,No,,Comodidad (envío a casa),No,1
+R01305,C004056,2025-09-03 20:38:48,Perro,7m,Sí,Piel sensible / picores,Precio,No,1
+R01306,C004057,2025-08-19 15:50:13,Gato,5,Sí,Sobrepeso,Precio,Quizá,2
+R01307,C004059,2025-08-29 09:32:00,Perro,menos de 1,No,,Precio,Quizá,1
+R01308,C004068,2025-08-24 09:43:45,Perro,8 meses,Sí,Problema renal,Precio,Sí,2
+R01309,C004072,2025-08-22 09:17:28,perrito ,6,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01310,,2025-08-27 22:08:23,gato,4,No,,Calidad de ingredientes,Sí,1
+R01311,C004079,2025-09-07 13:56:24,Perro,ocho,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R01312,C004080,2025-08-26 09:44:07,Perro,8 años,No,,Recomendación del veterinario,No,1
+R01313,,2025-09-12 09:12:06,perro,aprox 5,No,,Precio,Sí,2
+R01314,C004099,2025-09-01 16:15:25,Perro,cachorro,No,,Precio,No,2
+R01315,C004101,2025-09-11 11:04:29,Gato,2,No,,Calidad de ingredientes,Sí,1
+R01316,C004102,2025-08-30 18:10:30,Gato,2 años,No,,Comodidad (envío a casa),Quizá,1
+R01317,C004103,2025-09-07 19:20:40,Gato,"6,5",No,,Calidad de ingredientes,No,2
+R01318,C004107,2025-09-16 20:36:09,Perro,2 años,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R01319,C004109,2025-09-19 10:41:42,Perro,3,No,,Comodidad (envío a casa),No,1
+R01320,C004116,2025-09-01 15:06:09,Gato,2,No,,Comodidad (envío a casa),No,1
+R01321,C004121,2025-09-03 16:33:45,perro,2 meses,No,,Comodidad (envío a casa),Quizá,1
+R01322,C004122,2025-09-07 16:32:52,Perro,7m,No,,Comodidad (envío a casa),Sí,1
+R01323,C004123,2025-09-19 16:16:10,Perro,5,Sí,Sobrepeso,Precio,Sí,2
+R01324,C004127,2025-09-12 09:05:51,Otro,3,No,,Comodidad (envío a casa),Sí,1
+R01325,C004128,2025-09-14 20:05:07,cobaya,2,No,,Comodidad (envío a casa),Sí,2
+R01326,C004129,2025-09-15 23:08:38,Perro,5,Sí,Problemas digestivos,Recomendación del veterinario,Quizá,1
+R01327,C004142,2025-09-24 22:53:32,Perro,5,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R01328,C004145,2025-09-28 20:17:40,perrito ,5 años y pico,Sí,Piel sensible / picores,Precio,No,3
+R01329,C004146,2025-09-07 23:18:25,Perro,siete,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R01330,C004148,2025-09-19 12:34:14,PERRO,aprox 2,No,,Comodidad (envío a casa),No,1
+R01331,,2025-09-28 15:48:42,Gato,menos de 1,No,,Precio,Quizá,2
+R01332,C004152,2025-09-20 11:21:52,Perro,cinco,No,,Calidad de ingredientes,Quizá,2
+R01333,C004155,2025-09-22 11:18:49,Gato,7,No,,Precio,No,2
+R01334,C004159,2025-09-26 16:13:57,GATO,6 años,No,,Precio,No,1
+R01335,C004162,2025-10-02 15:09:44,Perro,5 años,No,,Comodidad (envío a casa),No,3
+R01336,C004162,2025-10-02 15:24:44,Perro,5 años,No,,Comodidad (envío a casa),No,3
+R01337,C004166,2025-09-15 14:23:20,Gato,1 años,Sí,Problema renal,Recomendación del veterinario,Sí,1
+R01338,,2025-10-03 13:26:26,otro,3 años y pico,No,,Calidad de ingredientes,No,1
+R01339,,2025-09-24 09:59:57,Perro,4 años,No,,Comodidad (envío a casa),Quizá,1
+R01340,,2025-09-29 14:15:30,Perro,menos de 1,No,,Precio,No,1
+R01341,,2025-09-29 18:45:19,otro,2,No,,Precio,Quizá,1
+R01342,C004185,2025-09-21 09:07:14,perro,3 años y pico,No,,Calidad de ingredientes,Quizá,2
+R01343,C004187,2025-09-16 13:31:07,perrito ,3,No,,Precio,Quizá,1
+R01344,C004195,2025-09-27 11:06:47,PERRO,2 años,No,,Comodidad (envío a casa),Sí,1
+R01345,C004198,2025-09-26 09:37:43,Gato,5,Sí,Alergia alimentaria,Precio,No,1
+R01346,C004199,2025-10-02 20:46:14,Gato,5,Sí,Problema renal,Precio,Sí,1
+R01347,C004199,2025-10-02 20:49:14,Gato,5,Sí,Problema renal,Precio,Sí,1
+R01348,C004202,2025-10-05 22:21:46,gato,"2,5",No,,Recomendación del veterinario,Sí,1
+R01349,C004203,2025-09-30 14:43:21,Gato,3 y medio,Sí,Sobrepeso,Recomendación del veterinario,No,2
+R01350,C004206,2025-09-28 16:41:23,Gato,aprox 2,No,,Calidad de ingredientes,No,1
+R01351,C004207,2025-10-08 18:30:31,PERRO,aprox 2,No,,Calidad de ingredientes,Sí,2
+R01352,C004211,2025-10-06 21:48:52,Gato,7 años,No,,Comodidad (envío a casa),Quizá,1
+R01353,C004213,2025-10-01 14:36:36,Gato,2,Sí,Problema renal,Precio,Quizá,1
+R01354,C004219,2025-09-25 19:18:45,Gato,2,No,,Comodidad (envío a casa),No,2
+R01355,C004231,2025-10-15 12:15:47,Gato,uno,No,,Comodidad (envío a casa),No,1
+R01356,C004234,2025-10-07 17:29:48,Gato,4 años y pico,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R01357,C004236,2025-10-01 12:48:46,hamster,3,No,,Precio,Sí,2
+R01358,C004245,2025-10-01 11:16:54,Gato,6 meses,Sí,Problemas digestivos,Precio,No,1
+R01359,C004248,2025-10-18 13:29:20,Gato,4,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01360,C004250,2025-10-03 11:52:22,Perro,8,Sí,Intolerancia,Recomendación del veterinario,Sí,2
+R01361,C004255,2025-10-20 10:40:02,Perro,1 y medio,No,,Comodidad (envío a casa),Quizá,1
+R01362,C004260,2025-10-05 14:20:12,gato,6,No,,Calidad de ingredientes,No,2
+R01363,C004261,2025-10-14 10:53:03,Gato,2 años,Sí,Alergia alimentaria,Precio,Sí,1
+R01364,C004262,2025-10-11 12:40:14,GATO,6 años,Sí,Sobrepeso,Precio,Quizá,1
+R01365,C004265,2025-10-15 18:55:51,perro,5,Sí,Problemas digestivos,Recomendación del veterinario,Quizá,1
+R01366,C004267,2025-10-25 16:03:28,Perro,7,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R01367,C004270,2025-10-06 18:11:46,gato,3 meses,No,,Precio,No,1
+R01368,C004271,2025-10-18 23:17:36,Gato,4m,No,,Precio,Quizá,2
+R01369,C004273,2025-10-25 12:50:22,Gato,4,Sí,Sobrepeso,Precio,Sí,2
+R01370,C004274,2025-10-12 20:11:15,Gato,uno,No,,Recomendación del veterinario,No,2
+R01371,C004275,2025-10-08 10:24:52,perro,4m,No,,Comodidad (envío a casa),Sí,1
+R01372,C004278,2025-10-20 09:14:28,PERRO,1,No,,Calidad de ingredientes,Quizá,2
+R01373,C004286,2025-10-07 21:56:36,Gato,6 años,No,,Calidad de ingredientes,No,2
+R01374,,2025-10-20 19:52:17,gatito ,6,Sí,Sobrepeso,Precio,Sí,2
+R01375,C004294,2025-10-06 17:08:17,Perro,6 y medio,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R01376,C004295,2025-10-13 11:35:42,Perro,2,No,,Precio,Sí,1
+R01377,C004297,2025-10-24 21:10:02,Perro,8,Sí,Problemas digestivos,Precio,Sí,1
+R01378,C004301,2025-10-08 12:10:51,GATO,cachorro,Sí,Problemas digestivos,Precio,No,2
+R01379,C004306,2025-10-29 21:33:46,Perro,siete,No,,Comodidad (envío a casa),Sí,1
+R01380,C004309,2025-11-01 10:33:56,Gato,uno,No,,Comodidad (envío a casa),Sí,1
+R01381,C004311,2025-10-31 12:21:40,Gato,5 años,No,,Calidad de ingredientes,No,1
+R01382,C004315,2025-10-17 22:48:18,Gato,aprox 7,No,,Calidad de ingredientes,No,1
+R01383,C004318,2025-10-14 14:06:05,perro,2,No,,Calidad de ingredientes,No,1
+R01384,C004325,2025-10-29 12:40:17,PERRO,2,No,,Comodidad (envío a casa),No,1
+R01385,C004328,2025-10-26 11:01:19,Perro,9 meses,No,,Comodidad (envío a casa),Sí,1
+R01386,C004329,2025-10-29 09:41:46,Gato,1,Sí,Problemas digestivos,Recomendación del veterinario,Quizá,2
+R01387,C004330,2025-10-20 12:23:53,Perro,9 meses,No,,Comodidad (envío a casa),Quizá,1
+R01388,C004333,2025-11-04 13:24:19,Otro (peces),1 años,No,,Precio,No,1
+R01389,C004337,2025-11-06 12:15:34,Gato,uno,Sí,Problema renal,Precio,Quizá,1
+R01390,C004339,2025-11-03 13:55:42,Gato,1,No,,Calidad de ingredientes,No,1
+R01391,C004340,2025-11-05 11:53:40,Gato,4,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R01392,C004341,2025-10-19 09:40:20,gatito ,9 meses,No,,Calidad de ingredientes,Quizá,1
+R01393,C004346,2025-11-08 16:53:28,Gato,2,No,,Comodidad (envío a casa),No,1
+R01394,C004349,2025-10-21 20:53:04,hamster,1 años,No,,Comodidad (envío a casa),No,2
+R01395,C004353,2025-11-06 12:08:00,Perro,4 y medio,Sí,Sobrepeso,Recomendación del veterinario,Quizá,2
+R01396,C004355,2025-11-04 12:02:48,Perro,cuatro,No,,Recomendación del veterinario,Quizá,2
+R01397,,2025-11-04 08:11:55,perrito ,6 años,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,1
+R01398,,2025-11-09 12:42:40,cobaya,tres,No,,Precio,No,1
+R01399,C004363,2025-10-23 22:37:45,gatito ,1,Sí,Alergia alimentaria,Precio,Quizá,2
+R01400,C004366,2025-11-02 18:37:17,Perro,2,No,,Precio,Quizá,1
+R01401,C004368,2025-11-03 10:50:07,gato,7,No,,Precio,No,1
+R01402,C004373,2025-11-13 21:35:54,Perro,1,No,,Calidad de ingredientes,Quizá,1
+R01403,C004378,2025-10-30 14:22:59,Gato,menos de 1,No,,Calidad de ingredientes,No,2
+R01404,C004395,2025-11-01 23:32:37,Gato,4 años,No,,Comodidad (envío a casa),No,1
+R01405,C004402,2025-11-09 19:55:56,Perro,5,Sí,Sobrepeso,Calidad de ingredientes,Sí,1
+R01406,C004406,2025-11-14 10:54:30,Perro,5,No,,Precio,No,1
+R01407,C004412,2025-11-03 13:56:08,gatito ,7,Sí,Sobrepeso,Precio,Sí,1
+R01408,C004414,2025-11-05 21:30:26,Perro,7,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R01409,C004415,2025-11-16 17:32:11,PERRO,aprox 4,No,,Comodidad (envío a casa),Sí,1
+R01410,C004419,2025-11-15 18:51:58,perrito ,4m,No,,Comodidad (envío a casa),Quizá,2
+R01411,C004421,2025-11-18 17:20:30,Perro,"3,5",No,,Precio,Sí,1
+R01412,,2025-11-15 13:23:03,Perro,menos de 1,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R01413,C004427,2025-11-05 22:59:10,gatito ,cuatro,No,,Calidad de ingredientes,Quizá,1
+R01414,C004428,2025-11-15 17:22:34,Gato,2,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R01415,C004431,2025-11-24 20:27:28,Perro,8,No,,Comodidad (envío a casa),Quizá,1
+R01416,C004432,2025-11-14 18:44:23,Perro,3,No,,Comodidad (envío a casa),No,1
+R01417,C004434,2025-11-19 15:28:16,Perro,2,No,,Precio,No,1
+R01418,C004435,2025-11-17 22:00:54,Perro,6 años y pico,No,,Comodidad (envío a casa),No,2
+R01419,C004445,2025-11-09 12:26:11,Perro,7 años,No,,Comodidad (envío a casa),Sí,1
+R01420,C004450,2025-11-11 13:56:30,Perro,3,Sí,Problemas digestivos,Recomendación del veterinario,Sí,1
+R01421,,2025-11-11 08:37:07,Perro,1,No,,Precio,No,2
+R01422,C004459,2025-11-16 19:43:33,Perro,3,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,2
+R01423,C004460,2025-11-23 18:12:24,gatito ,6,No,,Precio,Quizá,2
+R01424,,2025-11-30 12:56:39,Perro,1,No,,Comodidad (envío a casa),Sí,1
+R01425,C004464,2025-11-14 09:31:24,Gato,7,No,,Calidad de ingredientes,Quizá,1
+R01426,C004465,2025-11-22 18:43:20,Perro,1,No,,Calidad de ingredientes,Sí,1
+R01427,C004466,2025-11-22 15:31:47,GATO,2,No,,Calidad de ingredientes,No,1
+R01428,C004467,2025-11-25 22:39:42,Perro,cachorro,No,,Calidad de ingredientes,No,1
+R01429,C004468,2025-11-18 13:15:46,Gato,"6,5",No,,Calidad de ingredientes,Quizá,2
+R01430,,2025-11-22 09:52:53,Perro,2,No,,Comodidad (envío a casa),No,1
+R01431,C004472,2025-11-30 18:45:46,Gato,6,No,,Comodidad (envío a casa),Sí,1
+R01432,C004473,2025-11-13 20:29:28,perro,3,Sí,Sobrepeso,Calidad de ingredientes,Sí,2
+R01433,C004475,2025-11-15 11:07:49,Gato,6,No,,Calidad de ingredientes,No,1
+R01434,C004478,2025-11-29 23:07:41,PERRO,aprox 2,No,,Precio,Quizá,1
+R01435,C004485,2025-12-03 08:55:35,Perro,4 años,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R01436,C004490,2025-11-25 16:20:10,GATO,7,No,,Comodidad (envío a casa),No,1
+R01437,C004492,2025-11-27 12:11:29,gatito ,9m,Sí,Problema renal,Precio,Sí,2
+R01438,C004494,2025-12-05 19:07:24,Gato,1,No,,Precio,Quizá,2
+R01439,,2025-11-26 17:23:30,Perro,3,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01440,C004503,2025-12-01 12:09:41,Perro,1,Sí,Alergia alimentaria,Calidad de ingredientes,Quizá,1
+R01441,,2025-12-04 11:55:37,gatito ,3,No,,Precio,No,1
+R01442,C004513,2025-11-21 22:09:05,Perro,4,Sí,Alergia alimentaria,Precio,Sí,1
+R01443,C004516,2025-12-06 19:35:00,Perro,4 años,No,,Calidad de ingredientes,Quizá,1
+R01444,C004519,2025-11-28 14:54:59,Gato,cinco,No,,Comodidad (envío a casa),Sí,1
+R01445,C004523,2025-11-25 17:54:37,Gato,aprox 2,Sí,Alergia alimentaria,Precio,Sí,1
+R01446,C004530,2025-12-11 19:56:25,Perro,2 años y pico,No,,Comodidad (envío a casa),Quizá,2
+R01447,C004537,2025-11-26 19:44:56,Perro,3,Sí,Alergia alimentaria,Precio,Sí,2
+R01448,C004539,2025-12-03 13:23:23,Gato,5,No,,Calidad de ingredientes,Sí,2
+R01449,C004546,2025-12-13 19:40:22,Otro,aprox 3,No,,Comodidad (envío a casa),No,1
+R01450,C004547,2025-12-10 21:42:30,Perro,8 años,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R01451,C004548,2025-12-09 17:02:02,Perro,menos de 1,No,,Precio,No,1
+R01452,C004557,2025-11-26 10:51:54,perro,2 meses,No,,Calidad de ingredientes,No,1
+R01453,,2025-11-25 12:08:02,Perro,6,No,,Precio,No,1
+R01454,C004565,2025-11-30 23:34:24,Perro,7,No,,Precio,No,1
+R01455,C004566,2025-12-03 13:02:37,Gato,siete,No,,Precio,No,1
+R01456,,2025-11-27 19:34:13,Perro,5,No,,Precio,Quizá,2
+R01457,C004569,2025-12-14 13:48:51,perro,5 años,No,,Comodidad (envío a casa),Quizá,1
+R01458,C004572,2025-12-01 08:58:41,gatito ,tres,No,,Comodidad (envío a casa),No,1
+R01459,C004578,2025-12-16 12:20:47,Gato,5 años,Sí,Intolerancia,Precio,Quizá,2
+R01460,C004581,2025-11-30 12:52:17,gato,2 y medio,No,,Comodidad (envío a casa),No,1
+R01461,C004582,2025-12-07 16:59:29,Perro,2,No,,Comodidad (envío a casa),Quizá,1
+R01462,C004584,2025-12-03 15:41:14,Gato,3,Sí,Problema renal,Calidad de ingredientes,Sí,2
+R01463,C004586,2025-12-19 20:05:00,PERRO,3,No,,Recomendación del veterinario,Sí,1
+R01464,C004587,2025-12-07 12:26:00,Otro (peces),1 y medio,No,,Precio,Quizá,1
+R01465,C004589,2025-12-09 17:34:11,perro,2,No,,Calidad de ingredientes,Sí,1
+R01466,C004594,2025-12-19 16:53:26,Perro,6,Sí,Problemas digestivos,Comodidad (envío a casa),No,1
+R01467,C004602,2025-12-02 15:51:03,perro,4 y medio,No,,Calidad de ingredientes,No,1
+R01468,C004614,2025-11-30 16:18:17,Perro,1,No,,Precio,Quizá,2
+R01469,C004615,2025-12-22 22:20:59,Perro,7,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R01470,C004617,2025-12-12 21:09:06,Gato,menos de 1,No,,Comodidad (envío a casa),Sí,1
+R01471,C004619,2025-12-11 17:05:07,Perro,6,Sí,Piel sensible / picores,Precio,Sí,1
+R01472,C004623,2025-12-17 12:59:25,Gato,2 y medio,No,,Comodidad (envío a casa),No,1
+R01473,C004628,2025-12-14 23:41:37,Perro,6 meses,Sí,Problema renal,Comodidad (envío a casa),Sí,1
+R01474,C004629,2025-12-16 12:39:02,Gato,2,No,,Comodidad (envío a casa),Quizá,1
+R01475,C004630,2025-12-18 13:16:13,Perro,4 años,Sí,Sobrepeso,Recomendación del veterinario,Quizá,2
+R01476,C004631,2025-12-09 11:23:34,perro,2,No,,Calidad de ingredientes,Sí,1
+R01477,C004633,2025-12-12 14:52:04,Perro,4,No,,Calidad de ingredientes,Sí,2
+R01478,C004640,2025-12-22 15:44:32,Perro,6,Sí,Problemas digestivos,Precio,Sí,1
+R01479,,2025-12-21 10:16:08,Perro,4m,No,,Comodidad (envío a casa),Quizá,1
+R01480,,2025-12-21 10:18:08,Perro,4m,No,,Comodidad (envío a casa),Quizá,1
+R01481,C004644,2025-12-19 17:07:43,conejo,10m,No,,Comodidad (envío a casa),No,1
+R01482,C004651,2025-12-20 16:50:53,Perro,6,No,,Comodidad (envío a casa),Sí,1
+R01483,C004653,2025-12-28 13:36:05,Perro,2 años,Sí,Problema renal,Precio,Sí,2
+R01484,C004656,2025-12-10 21:00:55,Perro,"8,5",Sí,Alergia alimentaria,Comodidad (envío a casa),Quizá,2
+R01485,,2025-12-29 09:53:35,Gato,5,Sí,Problema urinario,Precio,Sí,2
+R01486,C004661,2026-01-01 21:27:48,GATO,4,Sí,Alergia alimentaria,Calidad de ingredientes,No,1
+R01487,C004664,2026-01-03 12:30:29,Gato,8 y medio,No,,Precio,No,1
+R01488,C004680,2025-12-27 08:43:05,Perro,5,Sí,Piel sensible / picores,Precio,No,2
+R01489,C004683,2025-12-31 18:39:49,Gato,menos de 1,Sí,Problemas digestivos,Precio,Sí,1
+R01490,C004687,2025-12-24 19:21:51,Perro,8,Sí,Alergia alimentaria,Recomendación del veterinario,No,1
+R01491,C004688,2025-12-29 21:58:05,Perro,"7,5",No,,Calidad de ingredientes,No,2
+R01492,C004689,2026-01-02 21:22:16,Perro,7,Sí,Problema renal,Precio,Sí,1
+R01493,C004691,2025-12-29 17:11:35,perrito ,menos de 1,No,,Comodidad (envío a casa),No,2
+R01494,C004702,2026-01-08 21:04:40,gato,3,No,,Recomendación del veterinario,No,2
+R01495,C004704,2025-12-22 08:39:47,Perro,7,No,,Calidad de ingredientes,No,2
+R01496,C004706,2025-12-18 16:47:19,perro,3 y medio,Sí,Sobrepeso,Precio,Quizá,1
+R01497,,2025-12-25 22:39:29,Perro,1 años y pico,Sí,Piel sensible / picores,Precio,Quizá,1
+R01498,C004709,2026-01-02 21:03:53,Perro,2,No,,Calidad de ingredientes,Quizá,1
+R01499,C004710,2026-01-08 13:33:41,gato,3,Sí,Alergia alimentaria,Precio,Quizá,1
+R01500,C004715,2026-01-14 18:52:24,Gato,aprox 8,No,,Calidad de ingredientes,No,1
+R01501,C004716,2025-12-30 21:26:23,cobaya,2,No,,Calidad de ingredientes,Sí,2
+R01502,C004718,2025-12-26 18:46:50,Perro,11m,No,,Comodidad (envío a casa),Quizá,1
+R01503,C004719,2026-01-05 08:43:30,Gato,5,No,,Comodidad (envío a casa),No,1
+R01504,C004721,2025-12-25 16:27:20,Perro,3,No,,Precio,Sí,1
+R01505,C004723,2025-12-24 13:58:42,gato,2,No,,Precio,Quizá,1
+R01506,C004725,2025-12-29 17:42:51,Perro,4 años,No,,Precio,No,1
+R01507,C004737,2026-01-18 09:54:49,gatito ,2,Sí,Problema renal,Precio,Sí,1
+R01508,C004738,2026-01-07 12:52:34,Perro,5,No,,Precio,Quizá,1
+R01509,C004745,2026-01-17 17:01:41,GATO,3 años,Sí,Sobrepeso,Recomendación del veterinario,Quizá,2
+R01510,C004746,2026-01-16 09:11:07,PERRO,cachorro,No,,Precio,No,1
+R01511,C004748,2026-01-13 21:21:06,Gato,2,Sí,Sobrepeso,Precio,No,1
+R01512,C004749,2026-01-12 13:25:57,Gato,8 años,No,,Calidad de ingredientes,No,1
+R01513,C004758,2026-01-21 12:30:47,otro,2 años,No,,Precio,No,1
+R01514,C004762,2026-01-11 23:44:17,perro,5 años,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R01515,C004767,2026-01-11 17:31:52,Gato,1,Sí,Problema renal,Recomendación del veterinario,Quizá,1
+R01516,C004768,2026-01-14 20:42:28,Perro,8m,No,,Precio,No,1
+R01517,C004770,2026-01-05 14:41:29,Perro,2,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R01518,C004773,2026-01-26 16:28:01,GATO,"3,5",Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R01519,C004777,2026-01-23 14:13:38,perro,ocho,Sí,Problemas digestivos,Comodidad (envío a casa),Quizá,1
+R01520,C004778,2026-01-22 13:07:08,GATO,2 años,No,,Calidad de ingredientes,Quizá,1
+R01521,C004779,2026-01-04 17:53:41,Perro,3 meses,Sí,Alergia alimentaria,Calidad de ingredientes,Quizá,1
+R01522,C004781,2026-01-23 11:58:34,perrito ,5,No,,Calidad de ingredientes,No,2
+R01523,C004782,2026-01-06 23:20:17,Gato,menos de 1,No,,Calidad de ingredientes,No,1
+R01524,C004785,2026-01-19 11:37:24,GATO,5 años,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R01525,C004790,2026-01-11 10:03:03,PERRO,2,No,,Recomendación del veterinario,Quizá,2
+R01526,,2026-01-09 09:58:15,Perro,aprox 2,No,,Comodidad (envío a casa),Quizá,1
+R01527,C004795,2026-01-28 11:55:28,Perro,7m,No,,Comodidad (envío a casa),No,2
+R01528,C004796,2026-01-14 22:17:00,Gato,cachorro,No,,Comodidad (envío a casa),No,2
+R01529,C004797,2026-01-28 22:35:33,Gato,"2,5",Sí,Alergia alimentaria,Precio,Sí,1
+R01530,,2026-01-27 11:44:01,Gato,8,No,,Recomendación del veterinario,Sí,1
+R01531,C004800,2026-01-09 21:44:35,Perro,2,No,,Precio,Sí,1
+R01532,C004804,2026-01-11 18:03:47,Perro,cachorro,No,,Recomendación del veterinario,No,1
+R01533,C004808,2026-01-09 10:26:06,conejo,3 años,No,,Comodidad (envío a casa),No,1
+R01534,C004809,2026-01-09 21:17:11,Gato,7 años y pico,No,,Calidad de ingredientes,Sí,1
+R01535,C004810,2026-01-20 19:20:07,otro,aprox 2,No,,Precio,No,1
+R01536,C004811,2026-01-21 16:53:29,gato,1,No,,Comodidad (envío a casa),Quizá,1
+R01537,C004812,2026-02-01 21:49:12,Gato,8 y medio,Sí,Sobrepeso,Precio,Sí,1
+R01538,,2026-02-01 11:04:08,gato,"1,5",No,,Precio,No,1
+R01539,C004821,2026-01-10 23:14:42,Gato,cachorro,No,,Calidad de ingredientes,No,1
+R01540,C004827,2026-01-19 10:03:30,Otro (conejo),3,No,,Comodidad (envío a casa),Quizá,2
+R01541,C004832,2026-02-05 21:58:44,perro,cachorro,No,,Precio,Quizá,1
+R01542,C004836,2026-02-05 16:56:20,gato,7,No,,Calidad de ingredientes,Quizá,1
+R01543,C004838,2026-01-28 08:39:26,Perro,1,No,,Calidad de ingredientes,No,1
+R01544,C004846,2026-01-21 14:37:13,Gato,2,No,,Comodidad (envío a casa),Quizá,1
+R01545,,2026-01-29 21:52:56,Gato,2,No,,Precio,Quizá,2
+R01546,C004858,2026-01-26 14:43:28,perrito ,cachorro,No,,Comodidad (envío a casa),Sí,1
+R01547,C004860,2026-01-19 09:28:46,periquito,3 años y pico,No,,Precio,Sí,2
+R01548,C004861,2026-01-23 10:20:37,Perro,7,Sí,Intolerancia,Precio,Sí,1
+R01549,C004863,2026-01-28 08:57:36,Perro,2,No,,Comodidad (envío a casa),No,1
+R01550,C004868,2026-02-09 22:56:28,perro,1,No,,Calidad de ingredientes,No,1
+R01551,C004868,2026-02-09 23:05:28,perro,1,No,,Calidad de ingredientes,No,1
+R01552,C004869,2026-02-03 10:12:59,Otro,2,No,,Precio,No,1
+R01553,C004878,2026-01-28 13:04:41,Gato,3,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R01554,C004879,2026-02-05 21:05:29,Perro,7 años,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R01555,C004887,2026-02-04 10:14:41,gato,6 años,Sí,Sobrepeso,Comodidad (envío a casa),Sí,2
+R01556,C004898,2026-02-07 16:39:17,gato,cuatro,No,,Calidad de ingredientes,Quizá,1
+R01557,C004911,2026-02-11 20:08:27,Perro,2,No,,Comodidad (envío a casa),Quizá,1
+R01558,C004915,2026-02-14 12:49:18,Perro,2,No,,Comodidad (envío a casa),No,1
+R01559,,2026-01-29 12:48:36,perro,4 años,Sí,Alergia alimentaria,Precio,No,1
+R01560,C004922,2026-02-04 16:48:58,Perro,2 y medio,No,,Comodidad (envío a casa),No,1
+R01561,C004923,2026-02-08 14:48:03,Perro,5,No,,Calidad de ingredientes,No,1
+R01562,C004927,2026-02-15 22:07:45,Perro,7,No,,Comodidad (envío a casa),No,1
+R01563,C004930,2026-02-09 17:40:13,otro,3,No,,Precio,No,1
+R01564,C004941,2026-02-18 12:18:41,Perro,5,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R01565,C004942,2026-02-05 20:06:17,Perro,10 meses,Sí,Problemas digestivos,Recomendación del veterinario,Sí,1
+R01566,C004945,2026-02-07 19:54:30,Gato,tres,Sí,Alergia alimentaria,Precio,Quizá,2
+R01567,C004953,2026-02-22 15:05:10,Perro,6 años,No,,Calidad de ingredientes,No,1
+R01568,C004956,2026-02-11 15:08:37,Perro,5m,No,,Comodidad (envío a casa),No,1
+R01569,C004964,2026-02-28 18:15:13,gato,8,Sí,Problema renal,Precio,Sí,1
+R01570,C004968,2026-02-23 13:09:16,Perro,2,No,,Precio,No,1
+R01571,,2026-02-23 21:55:56,perrito ,6,No,,Calidad de ingredientes,No,1
+R01572,C004974,2026-02-15 22:41:30,perro,3,Sí,Sobrepeso,Recomendación del veterinario,Quizá,2
+R01573,C004984,2026-03-02 21:33:21,gato,4,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R01574,C004993,2026-02-26 14:14:46,perro,4,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R01575,C004995,2026-02-23 15:25:31,gato,menos de 1,No,,Calidad de ingredientes,Sí,1
+R01576,C004996,2026-03-06 11:44:25,Perro,8 meses,Sí,Piel sensible / picores,Precio,Sí,1
+R01577,C004998,2026-02-13 17:59:45,Perro,3,Sí,Sobrepeso,Precio,No,1
+R01578,C005002,2026-02-19 19:27:48,gato,4,No,,Comodidad (envío a casa),Sí,1
+R01579,C005003,2026-02-15 14:51:28,Gato,7 años,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,1
+R01580,C005005,2026-03-06 14:39:43,Gato,4,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R01581,C005015,2026-02-27 13:42:52,perro,5 años,Sí,Piel sensible / picores,Precio,No,1
+R01582,C005016,2026-03-07 22:16:50,Otro (tortuga),aprox 3,No,,Precio,Sí,2
+R01583,C005020,2026-02-24 13:33:47,Gato,5,No,,Comodidad (envío a casa),Sí,1
+R01584,C005022,2026-02-18 13:49:40,gatito ,2,No,,Calidad de ingredientes,Quizá,1
+R01585,C005022,2026-02-18 14:01:40,gatito ,2,No,,Calidad de ingredientes,Quizá,1
+R01586,C005025,2026-03-11 12:45:31,Perro,3 años,Sí,Sobrepeso,Calidad de ingredientes,No,1
+R01587,C005028,2026-02-24 18:30:15,Perro,5,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R01588,C005032,2026-03-06 14:04:11,gato,cachorro,No,,Precio,Quizá,1
+R01589,C005037,2026-03-15 23:44:05,perrito ,1,No,,Comodidad (envío a casa),Quizá,1
+R01590,,2026-02-26 10:46:51,Gato,cachorro,No,,Precio,Quizá,2
+R01591,,2026-03-15 10:42:05,Gato,1 años,No,,Precio,No,1
+R01592,C005042,2026-03-14 16:22:27,Perro,2,Sí,Problema renal,Recomendación del veterinario,Quizá,2
+R01593,C005045,2026-02-24 13:50:51,Gato,1,No,,Comodidad (envío a casa),Quizá,1
+R01594,C005052,2026-03-16 08:51:09,Gato,8,Sí,Intolerancia,Calidad de ingredientes,No,1
+R01595,C005062,2026-03-11 14:59:51,Gato,3 y medio,Sí,Problema urinario,Calidad de ingredientes,Quizá,2
+R01596,C005063,2026-03-23 12:05:54,Gato,uno,No,,Precio,No,1
+R01597,C005065,2026-03-06 18:25:50,Perro,5,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R01598,C005069,2026-03-04 11:30:36,gatito ,6,No,,Calidad de ingredientes,Sí,1
+R01599,C005070,2026-03-22 22:40:22,Perro,seis,Sí,Sobrepeso,Precio,No,1
+R01600,C005074,2026-03-14 14:05:07,Perro,5,No,,Recomendación del veterinario,No,1
+R01601,C005077,2026-03-16 13:09:00,perrito ,6 años,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R01602,C005080,2026-03-15 12:10:24,Otro (peces),9m,No,,Comodidad (envío a casa),Sí,1
+R01603,C005082,2026-03-19 15:05:10,Perro,5m,No,,Precio,Sí,1
+R01604,C005083,2026-03-26 17:40:58,gato,5,Sí,Sobrepeso,Recomendación del veterinario,Quizá,1
+R01605,C005084,2026-03-25 20:05:06,Perro,2,Sí,Intolerancia,Recomendación del veterinario,Quizá,1
+R01606,C005086,2026-03-26 09:37:14,Gato,3,No,,Calidad de ingredientes,No,1
+R01607,C005089,2026-03-07 12:28:38,Perro,5 años,Sí,Alergia alimentaria,Recomendación del veterinario,No,2
+R01608,C005092,2026-03-14 09:38:30,Gato,8 años,Sí,Problema renal,Precio,Sí,1
+R01609,C005095,2026-03-13 11:50:32,Gato,dos,Sí,Problema renal,Comodidad (envío a casa),Sí,1
+R01610,C005098,2026-03-15 19:51:45,Perro,2 años,No,,Calidad de ingredientes,Quizá,1
+R01611,C005101,2026-03-05 20:08:10,Perro,2,Sí,Alergia alimentaria,Comodidad (envío a casa),Sí,1
+R01612,C005105,2026-03-27 17:44:06,Gato,5,No,,Calidad de ingredientes,No,1
+R01613,C005106,2026-03-16 21:01:24,Gato,tres,No,,Recomendación del veterinario,Quizá,1
+R01614,C005117,2026-03-22 23:21:37,Perro,3,Sí,Alergia alimentaria,Calidad de ingredientes,No,1
+R01615,C005121,2026-03-23 12:27:02,Gato,6,Sí,Sobrepeso,Precio,Sí,1
+R01616,C005121,2026-03-23 12:53:02,Gato,6,Sí,Sobrepeso,Precio,Sí,1
+R01617,C005123,2026-03-31 19:59:07,perrito ,2,Sí,Problema renal,Comodidad (envío a casa),No,1
+R01618,,2026-03-11 14:14:45,PERRO,uno,No,,Precio,Sí,1
+R01619,,2026-04-03 23:33:49,Perro,cachorro,Sí,Alergia alimentaria,Precio,Sí,2
+R01620,C005143,2026-03-25 18:24:13,Perro,5,Sí,Sobrepeso,Calidad de ingredientes,Quizá,2
+R01621,C005144,2026-03-18 21:08:01,Perro,1,No,,Comodidad (envío a casa),No,1
+R01622,C005147,2026-03-25 09:40:35,perrito ,6,Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,1
+R01623,C005147,2026-03-25 09:55:35,perrito ,6,Sí,Alergia alimentaria,Recomendación del veterinario,Quizá,1
+R01624,C005148,2026-03-22 19:26:51,Gato,2 años y pico,No,,Precio,No,1
+R01625,C005149,2026-04-04 13:58:44,Gato,8,Sí,Sobrepeso,Calidad de ingredientes,Sí,2
+R01626,C005150,2026-03-18 17:39:21,GATO,8 años,Sí,Problema renal,Comodidad (envío a casa),Sí,2
+R01627,C005152,2026-03-27 20:35:53,Otro (cobaya),2,No,,Precio,No,3
+R01628,C005153,2026-03-28 14:09:59,gato,cachorro,No,,Calidad de ingredientes,Quizá,2
+R01629,C005160,2026-04-05 21:20:09,GATO,7,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R01630,,2026-04-04 14:34:39,GATO,6 años,No,,Calidad de ingredientes,Sí,1
+R01631,,2026-04-04 14:51:39,GATO,6 años,No,,Calidad de ingredientes,Sí,1
+R01632,C005165,2026-04-02 12:09:39,Gato,aprox 4,Sí,Sobrepeso,Precio,Quizá,1
+R01633,C005166,2026-04-01 17:03:49,Perro,6,No,,Recomendación del veterinario,Quizá,1
+R01634,C005170,2026-03-26 11:01:10,Perro,uno,No,,Recomendación del veterinario,Sí,1
+R01635,C005173,2026-04-12 13:58:20,PERRO,aprox 2,No,,Calidad de ingredientes,Sí,1
+R01636,C005182,2026-04-07 16:16:24,Perro,6 años,No,,Precio,Sí,1
+R01637,,2026-03-21 09:26:38,perro,2 años,Sí,Problemas digestivos,Precio,Quizá,1
+R01638,C005184,2026-03-22 21:52:49,Perro,3,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,2
+R01639,C005193,2026-04-01 22:43:30,Gato,2,No,,Comodidad (envío a casa),No,1
+R01640,C005201,2026-03-30 13:06:14,Perro,6 y medio,Sí,Piel sensible / picores,Precio,Quizá,1
+R01641,C005215,2026-04-21 09:37:20,perro,5 y medio,Sí,Alergia alimentaria,Precio,No,1
+R01642,C005226,2026-04-07 08:51:44,Perro,2,Sí,Intolerancia,Recomendación del veterinario,Quizá,1
+R01643,C005232,2026-04-04 22:27:21,Gato,5 y medio,No,,Recomendación del veterinario,No,1
+R01644,,2026-04-10 18:43:16,PERRO,3,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R01645,C005241,2026-04-28 22:14:53,gato,1,No,,Precio,No,1
+R01646,C005253,2026-04-16 16:07:07,gato,2,Sí,Problema renal,Precio,Sí,1
+R01647,,2026-04-30 12:11:28,Gato,5 años,No,,Calidad de ingredientes,Quizá,1
+R01648,C005257,2026-04-14 13:21:41,Perro,menos de 1,No,,Calidad de ingredientes,Sí,1
+R01649,,2026-04-20 13:10:57,Perro,"8,5",Sí,Problema renal,Comodidad (envío a casa),No,1
+R01650,C005260,2026-04-18 11:13:05,perro,8,No,,Comodidad (envío a casa),Quizá,1
+R01651,C005261,2026-04-26 08:40:12,gato,6 años,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R01652,C005268,2026-04-12 17:54:28,Gato,1,No,,Calidad de ingredientes,Quizá,1
+R01653,C005270,2026-04-14 12:02:43,perro,4,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01654,C005272,2026-05-03 19:30:32,Perro,2 años,No,,Comodidad (envío a casa),Quizá,2
+R01655,,2026-04-22 18:12:24,Otro (tortuga),2 años,No,,Comodidad (envío a casa),No,1
+R01656,,2026-04-14 19:10:37,PERRO,7,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01657,C005287,2026-05-06 19:16:17,Gato,2,No,,Recomendación del veterinario,Quizá,1
+R01658,C005288,2026-04-14 11:38:33,Gato,"2,5",No,,Comodidad (envío a casa),Sí,1
+R01659,C005289,2026-04-22 18:21:13,PERRO,2 años,No,,Calidad de ingredientes,Quizá,1
+R01660,C005293,2026-05-09 12:58:40,Perro,8m,No,,Comodidad (envío a casa),Sí,2
+R01661,C005297,2026-04-17 18:11:34,PERRO,4,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01662,C005299,2026-05-09 18:25:34,Perro,11 meses,No,,Comodidad (envío a casa),No,1
+R01663,C005301,2026-04-26 20:27:08,GATO,2,Sí,Problemas digestivos,Recomendación del veterinario,Sí,1
+R01664,C005313,2026-05-06 23:36:05,Perro,"8,5",Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R01665,C005314,2026-05-06 13:58:02,Perro,4,Sí,Intolerancia,Precio,Sí,1
+R01666,,2026-04-27 10:43:04,Gato,1 años,Sí,Problemas digestivos,Comodidad (envío a casa),Sí,2
+R01667,C005317,2026-05-06 09:50:11,gato,1,No,,Precio,Quizá,1
+R01668,C005319,2026-04-25 16:57:43,Gato,6,Sí,Sobrepeso,Calidad de ingredientes,No,1
+R01669,C005320,2026-05-13 14:56:15,PERRO,aprox 2,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R01670,C005322,2026-05-05 23:33:02,Perro,menos de 1,No,,Precio,Quizá,1
+R01671,C005331,2026-05-15 09:22:14,Perro,6m,Sí,Problemas digestivos,Precio,Sí,1
+R01672,C005333,2026-04-25 17:20:56,Gato,6 meses,No,,Precio,No,2
+R01673,C005335,2026-04-25 23:25:00,Gato,7,Sí,Sobrepeso,Precio,Sí,1
+R01674,C005338,2026-04-26 12:27:52,periquito,3,No,,Calidad de ingredientes,Sí,3
+R01675,C005339,2026-05-09 18:13:14,GATO,5 y medio,No,,Precio,Quizá,1
+R01676,C005349,2026-04-27 11:33:48,Perro,5,No,,Precio,Quizá,1
+R01677,C005350,2026-05-07 22:12:02,Gato,5,No,,Recomendación del veterinario,Quizá,1
+R01678,C005352,2026-05-04 10:03:05,Gato,5,No,,Calidad de ingredientes,Sí,2
+R01679,C005358,2026-05-21 20:17:19,Otro,2,No,,Comodidad (envío a casa),No,1
+R01680,,2026-05-23 10:53:18,Gato,7,No,,Calidad de ingredientes,Sí,1
+R01681,,2026-05-11 22:50:39,Gato,7,No,,Calidad de ingredientes,Sí,1
+R01682,C005375,2026-05-17 20:00:22,Gato,cachorro,No,,Calidad de ingredientes,No,1
+R01683,C005378,2026-05-11 17:28:29,Gato,2 años,No,,Precio,Sí,1
+R01684,C005382,2026-05-16 15:05:05,perro,1,Sí,Piel sensible / picores,Comodidad (envío a casa),No,2
+R01685,C005386,2026-05-28 18:57:01,Perro,5 años y pico,No,,Comodidad (envío a casa),Sí,1
+R01686,C005388,2026-05-06 10:29:22,Perro,seis,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01687,C005392,2026-05-09 16:24:33,Perro,6,No,,Comodidad (envío a casa),No,2
+R01688,C005406,2026-05-16 15:38:21,Perro,2,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R01689,C005407,2026-05-25 12:29:28,GATO,5 años,No,,Comodidad (envío a casa),No,2
+R01690,C005409,2026-05-30 23:18:06,Gato,2,No,,Precio,Quizá,2
+R01691,C005410,2026-05-17 14:58:08,GATO,2,Sí,Problema renal,Precio,Quizá,1
+R01692,C005413,2026-06-03 22:23:15,Gato,7 años,Sí,Sobrepeso,Precio,Sí,1
+R01693,C005414,2026-05-15 11:39:38,Gato,6 años,No,,Precio,No,2
+R01694,C005426,2026-05-28 21:04:49,Perro,1 años,No,,Comodidad (envío a casa),Quizá,1
+R01695,,2026-06-03 12:59:38,Perro,menos de 1,No,,Comodidad (envío a casa),No,2
+R01696,C005430,2026-05-20 15:43:22,Gato,4,No,,Precio,Sí,1
+R01697,C005432,2026-05-21 21:25:14,otro,1,No,,Recomendación del veterinario,Sí,1
+R01698,C005443,2026-05-29 15:39:23,gato,4,Sí,Sobrepeso,Comodidad (envío a casa),Sí,2
+R01699,C005449,2026-05-23 11:31:10,Perro,6,No,,Calidad de ingredientes,Quizá,2
+R01700,C005452,2026-05-21 13:25:46,Perro,3 años,No,,Comodidad (envío a casa),Quizá,1
+R01701,C005453,2026-06-08 22:45:46,Perro,cachorro,Sí,Problema renal,Recomendación del veterinario,Quizá,2
+R01702,C005456,2026-05-20 19:27:31,gatito ,menos de 1,Sí,Alergia alimentaria,Precio,Sí,1
+R01703,C005457,2026-06-06 10:37:36,Perro,2,Sí,Sobrepeso,Calidad de ingredientes,Sí,2
+R01704,C005461,2026-05-24 15:08:47,Perro,5,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R01705,C005468,2026-06-01 16:32:20,Perro,8 años,No,,Calidad de ingredientes,Sí,2
+R01706,C005469,2026-06-13 15:55:16,Gato,seis,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R01707,C005470,2026-06-02 12:51:45,Perro,1 años,Sí,Intolerancia,Precio,Sí,2
+R01708,,2026-05-26 19:06:57,Perro,5 años,No,,Calidad de ingredientes,No,2
+R01709,C005474,2026-05-23 21:48:50,Perro,4,Sí,Intolerancia,Comodidad (envío a casa),Quizá,1
+R01710,C005480,2026-05-26 10:18:18,Gato,4,Sí,Sobrepeso,Recomendación del veterinario,Sí,2
+R01711,,2026-06-16 17:47:46,Perro,7m,No,,Calidad de ingredientes,No,1
+R01712,C005486,2026-05-27 14:42:55,Perro,5,Sí,Intolerancia,Recomendación del veterinario,Sí,1
+R01713,C005493,2026-05-29 21:04:56,Gato,4,No,,Comodidad (envío a casa),Sí,1
+R01714,C005502,2026-06-10 21:20:16,Gato,1 años,Sí,Problema renal,Comodidad (envío a casa),Sí,1
+R01715,C005504,2026-06-03 23:22:00,Perro,2,Sí,Intolerancia,Precio,Sí,1
+R01716,,2026-06-12 21:33:43,Gato,6,No,,Comodidad (envío a casa),No,2
+R01717,C005506,2026-06-23 14:16:24,Perro,3 años,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R01718,C005512,2026-06-17 09:49:57,gato,2 y medio,No,,Precio,Quizá,1
+R01719,C005513,2026-06-10 13:20:44,Gato,6 meses,No,,Precio,Quizá,2
+R01720,C005518,2026-06-24 16:41:56,GATO,6 meses,Sí,Alergia alimentaria,Precio,No,1
+R01721,C005521,2026-06-23 18:21:02,Gato,7 años,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01722,C005524,2026-06-11 20:32:34,Gato,4 años,No,,Comodidad (envío a casa),Quizá,1
+R01723,C005527,2026-06-08 12:55:40,gato,4,Sí,Alergia alimentaria,Comodidad (envío a casa),No,1
+R01724,C005528,2026-06-24 10:35:53,Gato,8,Sí,Alergia alimentaria,Calidad de ingredientes,No,1
+R01725,C005530,2026-06-28 20:33:49,Perro,3 meses,No,,Calidad de ingredientes,Sí,1
+R01726,C005535,2026-06-07 18:42:20,PERRO,1 años,No,,Comodidad (envío a casa),No,2
+R01727,C005536,2026-06-08 15:42:10,gato,menos de 1,No,,Recomendación del veterinario,Quizá,1
+R01728,C005544,2026-06-29 18:56:16,Perro,cinco,Sí,Problemas digestivos,Precio,Sí,2
+R01729,C005545,2026-06-16 19:09:34,gato,6,Sí,Intolerancia,Precio,Quizá,1
+R01730,C005546,2026-06-29 17:21:10,gato,3 años,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R01731,C005554,2026-07-03 21:23:10,perro,1 años y pico,Sí,Problemas digestivos,Recomendación del veterinario,No,1
+R01732,C005557,2026-06-10 08:25:04,Perro,1,Sí,Piel sensible / picores,Recomendación del veterinario,Sí,1
+R01733,,2026-06-14 17:29:19,GATO,2 y medio,Sí,Intolerancia,Precio,Sí,1
+R01734,C005560,2026-06-27 11:23:28,Perro,6,Sí,Intolerancia,Precio,Quizá,2
+R01735,C005564,2026-06-14 17:55:25,Gato,9 meses,Sí,Problema urinario,Precio,No,2
+R01736,C005566,2026-07-02 17:19:46,Perro,8 años y pico,Sí,Alergia alimentaria,Precio,Quizá,2
+R01737,C005568,2026-07-02 18:16:15,Perro,3,No,,Precio,Sí,1
+R01738,C005574,2026-07-01 08:22:44,Gato,8,No,,Comodidad (envío a casa),Sí,1
+R01739,C005578,2026-06-21 12:02:53,Gato,11m,Sí,Problemas digestivos,Comodidad (envío a casa),No,1
+R01740,C005580,2026-06-19 18:40:34,PERRO,cachorro,No,,Comodidad (envío a casa),No,2
+R01741,C005582,2026-06-21 22:20:29,Perro,2,No,,Precio,Quizá,1
+R01742,C005583,2026-06-21 14:03:48,Perro,1 años,No,,Calidad de ingredientes,No,1
+R01743,,2026-06-20 14:43:33,Gato,8,Sí,Sobrepeso,Comodidad (envío a casa),No,2
+R01744,C005595,2026-06-28 23:19:56,Perro,11m,Sí,Problemas digestivos,Precio,Sí,1
+R01745,C005596,2026-06-21 14:31:49,canario,2,No,,Comodidad (envío a casa),No,2
+R01746,C005614,2026-06-24 19:12:56,gato,4 años y pico,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R01747,C005615,2026-06-30 09:48:05,Perro,5,No,,Comodidad (envío a casa),Sí,1
+R01748,C005616,2026-07-12 13:52:41,Gato,1 años,Sí,Problema renal,Precio,Quizá,2
+R01749,C005619,2026-06-24 08:49:52,perro,2 años,No,,Recomendación del veterinario,Quizá,1
+R01750,C005622,2026-07-09 13:34:56,perro,5 años,Sí,Sobrepeso,Precio,Quizá,1
+R01751,C005622,2026-07-09 13:54:56,perro,5 años,Sí,Sobrepeso,Precio,Quizá,1
+R01752,C005624,2026-07-11 11:56:48,Gato,2,Sí,Problema renal,Comodidad (envío a casa),Sí,1
+R01753,C005627,2026-07-13 21:57:13,Gato,6,Sí,Sobrepeso,Precio,Quizá,1
+R01754,C005633,2026-07-04 17:04:25,huron,7m,No,,Recomendación del veterinario,No,1
+R01755,C005641,2026-07-16 12:38:45,PERRO,6,Sí,Intolerancia,Precio,Quizá,1
+R01756,C005642,2026-07-15 20:50:54,Gato,1,Sí,Problemas digestivos,Recomendación del veterinario,Quizá,2
+R01757,C005643,2026-07-02 18:02:14,PERRO,2 años,No,,Calidad de ingredientes,No,1
+R01758,C005644,2026-07-16 21:54:19,perro,6,No,,Recomendación del veterinario,Quizá,1
+R01759,C005649,2026-07-14 20:41:16,Perro,1,Sí,Intolerancia,Recomendación del veterinario,Sí,2
+R01760,C005651,2026-07-06 20:20:48,perro,cuatro,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R01761,,2026-07-12 19:19:08,Gato,cinco,No,,Comodidad (envío a casa),No,1
+R01762,C005656,2026-07-16 10:15:28,Perro,5 años,No,,Comodidad (envío a casa),Sí,3
+R01763,C005659,2026-07-19 23:08:50,PERRO,2,No,,Precio,No,1
+R01764,C005661,2026-07-22 16:08:55,Perro,2,No,,Comodidad (envío a casa),No,1
+R01765,C005663,2026-07-16 20:53:16,Perro,2,No,,Precio,Quizá,1
+R01766,C005665,2026-07-17 16:30:47,otro,2 años,No,,Precio,Quizá,1
+R01767,C005669,2026-07-05 10:10:07,Gato,4,No,,Precio,No,1
+R01768,C005673,2026-07-05 10:06:30,Gato,4 años,No,,Comodidad (envío a casa),No,1
+R01769,C005675,2026-07-15 11:40:43,PERRO,tres,Sí,Sobrepeso,Calidad de ingredientes,No,2
+R01770,,2026-07-12 16:13:48,Perro,2m,Sí,Problema renal,Precio,Quizá,2
+R01771,C005680,2026-07-15 09:50:02,GATO,7,Sí,Problemas digestivos,Precio,No,2
+R01772,C005683,2026-07-16 17:08:24,Perro,3m,No,,Comodidad (envío a casa),No,1
+R01773,C005688,2026-07-16 21:31:37,Perro,1,No,,Calidad de ingredientes,No,1
+R01774,C005689,2026-07-15 18:38:26,otro,1,No,,Comodidad (envío a casa),No,1
+R01775,C005691,2026-07-17 08:51:47,Perro,5,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,2
+R01776,C005703,2026-07-28 15:43:53,Gato,cachorro,Sí,Problema urinario,Precio,Quizá,1
+R01777,C005707,2026-07-12 12:22:03,Gato,cachorro,No,,Calidad de ingredientes,Quizá,1
+R01778,C005711,2026-07-24 16:33:33,Otro (conejo),menos de 1,No,,Calidad de ingredientes,Sí,1
+R01779,C005720,2026-07-31 14:37:25,Perro,2,No,,Recomendación del veterinario,Sí,2
+R01780,C005727,2026-08-01 10:34:21,perrito ,5,No,,Calidad de ingredientes,Sí,1
+R01781,C005727,2026-08-01 10:58:21,perrito ,5,No,,Calidad de ingredientes,Sí,1
+R01782,,2026-08-04 21:23:29,PERRO,menos de 1,No,,Comodidad (envío a casa),Quizá,2
+R01783,C005731,2026-08-06 09:42:08,Gato,6 años,No,,Comodidad (envío a casa),Quizá,1
+R01784,C005734,2026-07-16 11:29:21,Perro,menos de 1,No,,Recomendación del veterinario,No,1
+R01785,,2026-08-06 12:05:43,Perro,5,No,,Precio,Sí,2
+R01786,C005740,2026-07-29 18:27:50,perro,7 y medio,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R01787,C005741,2026-07-15 16:43:12,Perro,3,No,,Comodidad (envío a casa),No,2
+R01788,C005742,2026-07-16 14:23:59,Perro,2 años,Sí,Alergia alimentaria,Recomendación del veterinario,Sí,1
+R01789,C005743,2026-08-02 13:43:16,Perro,1,No,,Precio,No,1
+R01790,,2026-07-16 19:50:44,gato,aprox 5,No,,Comodidad (envío a casa),No,1
+R01791,,2026-07-25 15:27:48,Perro,aprox 2,No,,Comodidad (envío a casa),Sí,1
+R01792,C005753,2026-07-23 22:36:20,Perro,tres,No,,Precio,Quizá,1
+R01793,C005764,2026-08-12 09:25:15,Gato,aprox 6,Sí,Sobrepeso,Precio,Quizá,1
+R01794,,2026-08-01 22:09:15,Perro,8,No,,Precio,Sí,1
+R01795,C005767,2026-08-04 09:59:57,Perro,7,No,,Precio,Quizá,2
+R01796,C005770,2026-08-02 23:32:51,Perro,3 y medio,No,,Precio,Quizá,1
+R01797,C005774,2026-07-28 18:55:07,gatito ,11m,Sí,Problemas digestivos,Comodidad (envío a casa),Quizá,1
+R01798,,2026-08-03 19:40:03,PERRO,8,No,,Comodidad (envío a casa),No,1
+R01799,C005778,2026-07-23 10:58:10,Gato,dos,Sí,Problema renal,Precio,No,1
+R01800,C005788,2026-08-15 23:39:20,perrito ,"3,5",No,,Comodidad (envío a casa),No,1
+R01801,,2026-08-13 15:33:41,Gato,3 años,Sí,Sobrepeso,Precio,Sí,2
+R01802,C005796,2026-08-08 08:45:47,gato,3,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R01803,C005798,2026-08-10 15:11:25,Gato,aprox 7,Sí,Alergia alimentaria,Recomendación del veterinario,No,2
+R01804,C005801,2026-08-18 16:19:23,GATO,6,Sí,Problemas digestivos,Precio,Quizá,1
+R01805,C005802,2026-08-16 22:41:54,Gato,3 años y pico,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01806,C005804,2026-08-15 09:45:51,Gato,4 años,No,,Comodidad (envío a casa),Quizá,2
+R01807,C005805,2026-08-01 10:46:38,perrito ,aprox 1,Sí,Intolerancia,Recomendación del veterinario,Sí,3
+R01808,C005806,2026-07-30 16:38:38,perro,3,No,,Comodidad (envío a casa),Sí,1
+R01809,C005809,2026-08-15 12:23:08,perrito ,2 años,Sí,Alergia alimentaria,Comodidad (envío a casa),No,2
+R01810,C005814,2026-08-21 17:05:24,perro,1,No,,Calidad de ingredientes,Quizá,1
+R01811,C005816,2026-08-10 11:51:10,Perro,1,No,,Precio,Sí,1
+R01812,C005818,2026-08-05 14:24:31,Perro,cinco,No,,Comodidad (envío a casa),Sí,1
+R01813,C005829,2026-08-23 09:25:31,Gato,1,Sí,Problema renal,Precio,No,1
+R01814,,2026-08-12 18:16:53,Otro (cobaya),2,No,,Comodidad (envío a casa),Quizá,1
+R01815,,2026-08-04 23:34:19,Otro (cobaya),3 años y pico,No,,Comodidad (envío a casa),Sí,1
+R01816,C005833,2026-08-05 20:41:49,Otro (cobaya),1,No,,Comodidad (envío a casa),No,2
+R01817,C005842,2026-08-06 14:46:29,Perro,7 meses,No,,Precio,No,1
+R01818,C005858,2026-08-16 18:50:07,gatito ,2 años,No,,Comodidad (envío a casa),No,1
+R01819,,2026-08-20 13:34:00,Gato,1 años,Sí,Alergia alimentaria,Precio,Sí,1
+R01820,C005870,2026-08-26 16:17:23,Gato,5 años y pico,No,,Precio,Sí,1
+R01821,,2026-09-05 13:46:38,otro,6m,No,,Comodidad (envío a casa),Quizá,2
+R01822,C005881,2026-09-08 16:09:57,perro,8,No,,Calidad de ingredientes,No,1
+R01823,C005882,2026-08-26 16:32:36,GATO,cachorro,Sí,Problema renal,Precio,Sí,2
+R01824,C005883,2026-08-21 12:18:36,Gato,1,No,,Calidad de ingredientes,Quizá,1
+R01825,C005884,2026-08-30 16:20:13,Perro,dos,Sí,Sobrepeso,Recomendación del veterinario,No,1
+R01826,C005886,2026-08-22 15:46:33,Perro,7,No,,Comodidad (envío a casa),No,1
+R01827,C005890,2026-08-29 21:42:25,Perro,4 años y pico,No,,Comodidad (envío a casa),No,1
+R01828,C005897,2026-09-06 22:36:43,Perro,5,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R01829,C005903,2026-09-15 09:55:50,perro,2,No,,Comodidad (envío a casa),Quizá,2
+R01830,C005909,2026-09-03 12:33:51,Perro,2,No,,Precio,No,1
+R01831,C005910,2026-09-09 13:13:44,Gato,1,No,,Recomendación del veterinario,Sí,1
+R01832,C005911,2026-09-03 19:23:52,Perro,menos de 1,No,,Precio,Quizá,1
+R01833,C005915,2026-09-04 20:57:43,Perro,2,No,,Comodidad (envío a casa),No,1
+R01834,,2026-08-26 11:51:27,Perro,3,Sí,Piel sensible / picores,Precio,Quizá,1
+R01835,C005922,2026-08-28 18:18:58,perrito ,aprox 3,Sí,Sobrepeso,Precio,Sí,2
+R01836,C005923,2026-08-29 18:47:11,Perro,4 años y pico,No,,Comodidad (envío a casa),Sí,1
+R01837,,2026-08-29 14:53:51,Perro,1,No,,Precio,Quizá,1
+R01838,C005931,2026-09-04 14:10:43,gatito ,4 años,Sí,Alergia alimentaria,Precio,Sí,1
+R01839,C005936,2026-09-12 10:35:18,Perro,5 meses,Sí,Piel sensible / picores,Precio,Sí,1
+R01840,C005938,2026-09-18 18:12:18,Perro,8 años,No,,Calidad de ingredientes,No,1
+R01841,C005945,2026-08-31 16:12:45,Otro (huron),menos de 1,No,,Comodidad (envío a casa),Quizá,1
+R01842,C005948,2026-09-16 13:12:51,otro,1,No,,Precio,Quizá,1
+R01843,C005949,2026-09-18 16:08:20,Perro,menos de 1,No,,Comodidad (envío a casa),No,2
+R01844,C005952,2026-09-23 13:07:48,hamster,2,No,,Comodidad (envío a casa),No,2
+R01845,,2026-09-23 12:51:13,Gato,aprox 8,Sí,Problemas digestivos,Recomendación del veterinario,Sí,1
+R01846,C005959,2026-09-27 15:20:23,gatito ,cachorro,Sí,Problema renal,Comodidad (envío a casa),No,1
+R01847,C005970,2026-09-10 10:56:52,Perro,3,Sí,Sobrepeso,Comodidad (envío a casa),Quizá,1
+R01848,,2026-09-29 09:09:19,Gato,3,Sí,Sobrepeso,Calidad de ingredientes,Sí,2
+R01849,C005980,2026-09-30 09:56:33,Perro,7 años,Sí,Problema renal,Recomendación del veterinario,Sí,2
+R01850,C005984,2026-09-15 19:29:41,Gato,2,No,,Recomendación del veterinario,Quizá,1
+R01851,C005986,2026-09-13 22:10:21,Perro,3m,No,,Comodidad (envío a casa),Quizá,1
+R01852,C005987,2026-09-24 22:19:23,Gato,2,Sí,Intolerancia,Precio,Sí,1
+R01853,C005993,2026-09-28 14:57:27,Perro,6,No,,Comodidad (envío a casa),Quizá,2
+R01854,C005994,2026-09-22 13:52:07,Gato,4,No,,Calidad de ingredientes,No,1
+R01855,C005995,2026-10-02 09:30:04,Gato,6,No,,Recomendación del veterinario,Quizá,1
+R01856,C005997,2026-10-01 23:03:35,Gato,4,Sí,Alergia alimentaria,Comodidad (envío a casa),Quizá,2
+R01857,C006002,2026-09-19 18:35:59,gatito ,3,No,,Calidad de ingredientes,Quizá,1
+R01858,C006004,2026-09-28 11:29:38,Perro,siete,Sí,Sobrepeso,Recomendación del veterinario,Sí,1
+R01859,C006011,2026-09-30 13:08:25,gatito ,2,No,,Recomendación del veterinario,Sí,1
+R01860,C006015,2026-09-27 21:56:23,gato,3,Sí,Problema renal,Precio,Sí,2
+R01861,C006017,2026-10-05 22:24:59,Otro,2,No,,Comodidad (envío a casa),No,1
+R01862,C006026,2026-09-26 17:59:23,peces,2,No,,Calidad de ingredientes,Quizá,1
+R01863,C006034,2026-10-13 18:43:30,Otro,10 meses,No,,Calidad de ingredientes,Quizá,2
+R01864,C006035,2026-10-07 13:19:02,Otro,2 años,No,,Precio,Sí,2
+R01865,C006039,2026-09-21 22:58:52,Perro,"1,5",No,,Comodidad (envío a casa),Quizá,2
+R01866,C006040,2026-09-29 22:38:55,perrito ,1,Sí,Alergia alimentaria,Precio,Sí,1
+R01867,C006043,2026-09-30 21:59:15,gatito ,5,No,,Recomendación del veterinario,Quizá,1
+R01868,C006046,2026-09-23 17:04:01,Perro,menos de 1,Sí,Intolerancia,Calidad de ingredientes,No,2
+R01869,C006047,2026-10-13 15:51:23,Perro,4m,No,,Precio,No,1
+R01870,C006053,2026-09-26 08:26:09,PERRO,7 años,Sí,Sobrepeso,Comodidad (envío a casa),Sí,1
+R01871,,2026-10-05 20:32:46,Perro,6 años,No,,Calidad de ingredientes,Sí,2
+R01872,C006060,2026-10-14 13:15:17,Perro,4 años y pico,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R01873,,2026-10-09 19:04:31,gato,2 años,No,,Precio,No,1
+R01874,C006063,2026-09-28 20:39:29,PERRO,6 años,Sí,Sobrepeso,Comodidad (envío a casa),No,2
+R01875,C006072,2026-10-01 08:26:54,Perro,"8,5",Sí,Sobrepeso,Precio,No,1
+R01876,C006074,2026-10-02 22:46:34,Perro,aprox 6,Sí,Piel sensible / picores,Precio,Sí,1
+R01877,C006075,2026-10-13 09:10:10,Perro,aprox 8,Sí,Sobrepeso,Comodidad (envío a casa),No,1
+R01878,C006081,2026-10-01 18:43:51,perro,"1,5",No,,Comodidad (envío a casa),No,1
+R01879,C006084,2026-10-11 13:54:40,perro,5 años y pico,No,,Calidad de ingredientes,Sí,1
+R01880,C006089,2026-10-17 13:27:52,perro,"1,5",No,,Calidad de ingredientes,No,1
+R01881,C006090,2026-09-29 12:42:29,PERRO,uno,Sí,Problemas digestivos,Precio,Quizá,2
+R01882,,2026-10-17 13:57:56,Gato,6,No,,Precio,Sí,1
+R01883,C006100,2026-10-05 10:54:44,Gato,2,Sí,Problema renal,Precio,Quizá,1
+R01884,C006102,2026-10-04 22:43:13,Perro,7 años,Sí,Problemas digestivos,Precio,Sí,1
+R01885,C006103,2026-10-06 21:32:05,Gato,3,No,,Precio,Quizá,1
+R01886,C006105,2026-10-09 16:34:06,gatito ,8 años,No,,Calidad de ingredientes,Quizá,1
+R01887,C006118,2026-10-27 20:56:51,Gato,3,No,,Comodidad (envío a casa),Sí,1
+R01888,,2026-10-18 17:22:59,Gato,menos de 1,Sí,Problema urinario,Precio,Sí,1
+R01889,C006120,2026-10-22 20:54:42,perrito ,"1,5",Sí,Alergia alimentaria,Recomendación del veterinario,Sí,3
+R01890,,2026-10-10 08:42:36,Perro,5,No,,Calidad de ingredientes,Quizá,2
+R01891,C006130,2026-10-26 16:45:57,Gato,7 años,No,,Comodidad (envío a casa),Sí,1
+R01892,C006132,2026-10-14 20:04:24,gato,3 meses,Sí,Problemas digestivos,Recomendación del veterinario,Sí,1
+R01893,,2026-10-26 17:47:39,PERRO,3 años,No,,Comodidad (envío a casa),Sí,1
+R01894,C006139,2026-10-24 12:01:34,perro,menos de 1,No,,Comodidad (envío a casa),No,1
+R01895,C006141,2026-10-19 15:20:33,Perro,7,Sí,Problemas digestivos,Precio,Sí,2
+R01896,C006143,2026-10-21 11:35:28,Otro,1,No,,Calidad de ingredientes,No,1
+R01897,C006148,2026-10-25 11:46:48,Perro,aprox 3,No,,Precio,Quizá,1
+R01898,C006149,2026-10-16 10:15:42,Perro,4,No,,Comodidad (envío a casa),No,1
+R01899,C006155,2026-10-18 14:32:49,Perro,4 y medio,Sí,Alergia alimentaria,Precio,Quizá,2
+R01900,C006160,2026-10-25 09:17:30,Perro,6 años,No,,Comodidad (envío a casa),No,1
+R01901,C006175,2026-10-27 21:01:06,PERRO,2,No,,Comodidad (envío a casa),Quizá,2
+R01902,C006185,2026-10-24 22:36:21,Gato,cuatro,No,,Calidad de ingredientes,No,1
+R01903,C006192,2026-10-21 16:11:56,Gato,7,No,,Comodidad (envío a casa),Quizá,1
+R01904,C006193,2026-10-22 17:11:25,Perro,10m,No,,Calidad de ingredientes,No,2

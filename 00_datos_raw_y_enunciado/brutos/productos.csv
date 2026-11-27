@@ -1,0 +1,165 @@
+﻿sku,nombre_producto,linea,especie,receta,formato_kg,pvp,coste_unitario,canales_disponibles,fecha_alta_catalogo,activo
+HF-OFE-P-001,Básico Adulto Pollo Perro 3 kg,oferta,perro,Básico Adulto Pollo,3.0,7.95,4.86,web|amazon|distribuidor,2023-03-01,True
+HF-OFE-P-002,Básico Adulto Pollo Perro 12 kg,oferta,perro,Básico Adulto Pollo,12.0,26.95,17.39,web|amazon|distribuidor,2023-03-01,True
+HF-OFE-P-003,Básico Adulto Ternera Perro 3 kg,oferta,perro,Básico Adulto Ternera,3.0,7.95,4.89,web|amazon|distribuidor,2023-03-01,True
+HF-OFE-P-004,Básico Adulto Ternera Perro 12 kg,oferta,perro,Básico Adulto Ternera,12.0,26.95,17.24,web|amazon|distribuidor,2023-03-01,True
+HF-OFE-P-005,Básico Cachorro Perro 3 kg,oferta,perro,Básico Cachorro,3.0,7.95,5.23,web|amazon|distribuidor,2023-03-01,True
+HF-OFE-P-006,Básico Cachorro Perro 12 kg,oferta,perro,Básico Cachorro,12.0,26.95,16.93,web|amazon|distribuidor,2023-03-01,True
+HF-OFE-G-001,"Básico Adulto Pescado Gato 1,5 kg",oferta,gato,Básico Adulto Pescado,1.5,4.95,3.06,web|amazon|distribuidor,2023-03-01,True
+HF-OFE-G-002,Básico Adulto Pescado Gato 7 kg,oferta,gato,Básico Adulto Pescado,7.0,20.95,12.82,web|amazon|distribuidor,2023-03-01,True
+HF-OFE-G-003,"Básico Adulto Pollo Gato 1,5 kg",oferta,gato,Básico Adulto Pollo,1.5,4.95,3.02,web|amazon|distribuidor,2023-03-01,True
+HF-OFE-G-004,Básico Adulto Pollo Gato 7 kg,oferta,gato,Básico Adulto Pollo,7.0,20.95,13.82,web|amazon|distribuidor,2023-03-01,True
+HF-OFE-G-005,"Básico Gatito Gato 1,5 kg",oferta,gato,Básico Gatito,1.5,4.95,3.21,web|amazon|distribuidor,2023-03-01,True
+HF-OFE-G-006,Básico Gatito Gato 7 kg,oferta,gato,Básico Gatito,7.0,20.95,13.49,web|amazon|distribuidor,2023-03-01,True
+HF-EST-P-001,Adulto Pollo y Arroz Perro 3 kg,estandar,perro,Adulto Pollo y Arroz,3.0,13.95,7.46,web|amazon|distribuidor,2023-03-01,True
+HF-EST-P-002,Adulto Pollo y Arroz Perro 12 kg,estandar,perro,Adulto Pollo y Arroz,12.0,46.95,27.21,web|amazon|distribuidor,2023-03-01,True
+HF-EST-P-003,Adulto Cordero Perro 3 kg,estandar,perro,Adulto Cordero,3.0,13.95,8.04,web|amazon|distribuidor,2023-03-01,True
+HF-EST-P-004,Adulto Cordero Perro 12 kg,estandar,perro,Adulto Cordero,12.0,46.95,24.96,web|amazon|distribuidor,2023-03-01,True
+HF-EST-P-005,Adulto Raza Pequeña Perro 3 kg,estandar,perro,Adulto Raza Pequeña,3.0,13.95,7.99,web|amazon|distribuidor,2023-03-01,True
+HF-EST-P-006,Adulto Raza Pequeña Perro 12 kg,estandar,perro,Adulto Raza Pequeña,12.0,46.95,26.2,web|amazon|distribuidor,2023-03-01,True
+HF-EST-P-007,Adulto Raza Grande Perro 3 kg,estandar,perro,Adulto Raza Grande,3.0,13.95,7.5,web|amazon|distribuidor,2023-03-01,True
+HF-EST-P-008,Adulto Raza Grande Perro 12 kg,estandar,perro,Adulto Raza Grande,12.0,46.95,26.06,web|amazon|distribuidor,2023-03-01,True
+HF-EST-P-009,Cachorro Perro 3 kg,estandar,perro,Cachorro,3.0,13.95,7.78,web|amazon|distribuidor,2023-03-01,True
+HF-EST-P-010,Cachorro Perro 12 kg,estandar,perro,Cachorro,12.0,46.95,27.0,web|amazon|distribuidor,2023-03-01,True
+HF-EST-G-001,"Adulto Salmón Gato 1,5 kg",estandar,gato,Adulto Salmón,1.5,8.95,5.12,web|amazon|distribuidor,2023-03-01,True
+HF-EST-G-002,Adulto Salmón Gato 7 kg,estandar,gato,Adulto Salmón,7.0,36.95,20.81,web|amazon|distribuidor,2023-03-01,True
+HF-EST-G-003,"Esterilizado Gato 1,5 kg",estandar,gato,Esterilizado,1.5,8.95,5.26,web|amazon|distribuidor,2023-03-01,True
+HF-EST-G-004,Esterilizado Gato 7 kg,estandar,gato,Esterilizado,7.0,36.95,20.69,web|amazon|distribuidor,2023-03-01,True
+HF-EST-G-005,"Interior Gato 1,5 kg",estandar,gato,Interior,1.5,8.95,4.94,web|amazon|distribuidor,2023-03-01,True
+HF-EST-G-006,Interior Gato 7 kg,estandar,gato,Interior,7.0,36.95,21.25,web|amazon|distribuidor,2023-03-01,True
+HF-EST-G-007,"Gatito Gato 1,5 kg",estandar,gato,Gatito,1.5,8.95,4.9,web|amazon|distribuidor,2023-03-01,True
+HF-EST-G-008,Gatito Gato 7 kg,estandar,gato,Gatito,7.0,36.95,20.07,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-P-001,Grain Free Salmón Perro 3 kg,premium,perro,Grain Free Salmón,3.0,21.95,11.17,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-P-002,Grain Free Salmón Perro 12 kg,premium,perro,Grain Free Salmón,12.0,72.95,36.93,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-P-003,Grain Free Pato Perro 3 kg,premium,perro,Grain Free Pato,3.0,21.95,11.17,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-P-004,Grain Free Pato Perro 12 kg,premium,perro,Grain Free Pato,12.0,72.95,35.35,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-P-005,Alta Proteína Pollo Perro 3 kg,premium,perro,Alta Proteína Pollo,3.0,21.95,10.35,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-P-006,Alta Proteína Pollo Perro 12 kg,premium,perro,Alta Proteína Pollo,12.0,72.95,34.63,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-P-007,Receta Mediterránea Perro 3 kg,premium,perro,Receta Mediterránea,3.0,21.95,10.14,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-P-008,Receta Mediterránea Perro 12 kg,premium,perro,Receta Mediterránea,12.0,72.95,33.05,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-G-001,"Grain Free Atún Gato 1,5 kg",premium,gato,Grain Free Atún,1.5,14.95,6.94,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-G-002,Grain Free Atún Gato 7 kg,premium,gato,Grain Free Atún,7.0,57.95,26.25,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-G-003,"Alta Proteína Pollo Gato 1,5 kg",premium,gato,Alta Proteína Pollo,1.5,14.95,6.98,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-G-004,Alta Proteína Pollo Gato 7 kg,premium,gato,Alta Proteína Pollo,7.0,57.95,27.84,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-G-005,"Receta Mediterránea Gato 1,5 kg",premium,gato,Receta Mediterránea,1.5,14.95,6.81,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-G-006,Receta Mediterránea Gato 7 kg,premium,gato,Receta Mediterránea,7.0,57.95,28.85,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-G-007,"Pavo y Arándanos Gato 1,5 kg",premium,gato,Pavo y Arándanos,1.5,14.95,6.88,web|amazon|distribuidor,2023-03-01,True
+HF-PRE-G-008,Pavo y Arándanos Gato 7 kg,premium,gato,Pavo y Arándanos,7.0,57.95,27.95,web|amazon|distribuidor,2023-03-01,True
+HF-DIE-P-001,Light Control de Peso Perro 3 kg,dieta,perro,Light Control de Peso,3.0,20.95,8.81,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-P-002,Light Control de Peso Perro 12 kg,dieta,perro,Light Control de Peso,12.0,69.95,28.52,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-P-003,Senior 7+ Perro 3 kg,dieta,perro,Senior 7+,3.0,20.95,8.52,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-P-004,Senior 7+ Perro 12 kg,dieta,perro,Senior 7+,12.0,69.95,29.74,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-P-005,Senior Raza Pequeña Perro 3 kg,dieta,perro,Senior Raza Pequeña,3.0,20.95,9.31,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-P-006,Senior Raza Pequeña Perro 12 kg,dieta,perro,Senior Raza Pequeña,12.0,69.95,28.68,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-P-007,Articular Raza Grande Perro 3 kg,dieta,perro,Articular Raza Grande,3.0,20.95,8.4,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-P-008,Articular Raza Grande Perro 12 kg,dieta,perro,Articular Raza Grande,12.0,69.95,29.64,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-G-001,"Light Control de Peso Gato 1,5 kg",dieta,gato,Light Control de Peso,1.5,13.95,6.27,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-G-002,Light Control de Peso Gato 7 kg,dieta,gato,Light Control de Peso,7.0,54.95,23.37,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-G-003,"Senior 11+ Gato 1,5 kg",dieta,gato,Senior 11+,1.5,13.95,5.45,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-G-004,Senior 11+ Gato 7 kg,dieta,gato,Senior 11+,7.0,54.95,22.93,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-G-005,"Control Bola de Pelo Gato 1,5 kg",dieta,gato,Control Bola de Pelo,1.5,13.95,5.62,web|amazon|distribuidor,2021-06-01,True
+HF-DIE-G-006,Control Bola de Pelo Gato 7 kg,dieta,gato,Control Bola de Pelo,7.0,54.95,23.39,web|amazon|distribuidor,2021-06-01,True
+HF-SEN-P-001,Hipoalergénico Insecto Perro 3 kg,sensible,perro,Hipoalergénico Insecto,3.0,23.95,8.35,web,2021-06-01,True
+HF-SEN-P-002,Hipoalergénico Insecto Perro 12 kg,sensible,perro,Hipoalergénico Insecto,12.0,80.95,31.14,web,2021-06-01,True
+HF-SEN-P-003,Hipoalergénico Hidrolizado Perro 3 kg,sensible,perro,Hipoalergénico Hidrolizado,3.0,23.95,8.94,web,2021-06-01,True
+HF-SEN-P-004,Hipoalergénico Hidrolizado Perro 12 kg,sensible,perro,Hipoalergénico Hidrolizado,12.0,80.95,31.23,web,2021-06-01,True
+HF-SEN-P-005,Digestivo Perro 3 kg,sensible,perro,Digestivo,3.0,23.95,8.54,web,2021-06-01,True
+HF-SEN-P-006,Digestivo Perro 12 kg,sensible,perro,Digestivo,12.0,80.95,30.15,web,2021-06-01,True
+HF-SEN-P-007,Renal Perro 3 kg,sensible,perro,Renal,3.0,23.95,9.12,web,2021-06-01,True
+HF-SEN-P-008,Renal Perro 12 kg,sensible,perro,Renal,12.0,80.95,29.21,web,2021-06-01,True
+HF-SEN-P-009,Intolerancia Sin Pollo Perro 3 kg,sensible,perro,Intolerancia Sin Pollo,3.0,23.95,8.61,web,2021-06-01,True
+HF-SEN-P-010,Intolerancia Sin Pollo Perro 12 kg,sensible,perro,Intolerancia Sin Pollo,12.0,80.95,30.83,web,2021-06-01,True
+HF-SEN-P-011,Piel Sensible Perro 3 kg,sensible,perro,Piel Sensible,3.0,23.95,8.89,web,2021-06-01,True
+HF-SEN-P-012,Piel Sensible Perro 12 kg,sensible,perro,Piel Sensible,12.0,80.95,30.28,web,2021-06-01,True
+HF-SEN-G-001,"Hipoalergénico Gato 1,5 kg",sensible,gato,Hipoalergénico,1.5,15.95,6.23,web,2021-06-01,True
+HF-SEN-G-002,Hipoalergénico Gato 7 kg,sensible,gato,Hipoalergénico,7.0,62.95,23.49,web,2021-06-01,True
+HF-SEN-G-003,"Digestivo Gato 1,5 kg",sensible,gato,Digestivo,1.5,15.95,6.2,web,2021-06-01,True
+HF-SEN-G-004,Digestivo Gato 7 kg,sensible,gato,Digestivo,7.0,62.95,24.16,web,2021-06-01,True
+HF-SEN-G-005,"Renal Gato 1,5 kg",sensible,gato,Renal,1.5,15.95,5.89,web,2021-06-01,True
+HF-SEN-G-006,Renal Gato 7 kg,sensible,gato,Renal,7.0,62.95,21.83,web,2021-06-01,True
+HF-SEN-G-007,"Urinario Gato 1,5 kg",sensible,gato,Urinario,1.5,15.95,6.32,web,2021-06-01,True
+HF-SEN-G-008,Urinario Gato 7 kg,sensible,gato,Urinario,7.0,62.95,24.01,web,2021-06-01,True
+HF-SEN-G-009,"Intolerancia Sin Pollo Gato 1,5 kg",sensible,gato,Intolerancia Sin Pollo,1.5,15.95,6.37,web,2021-06-01,True
+HF-SEN-G-010,Intolerancia Sin Pollo Gato 7 kg,sensible,gato,Intolerancia Sin Pollo,7.0,62.95,22.68,web,2021-06-01,True
+HF-SNK-001,Snack Dental Perro,snacks,perro,Snack Dental Perro,0.3,5.9,2.48,web|amazon|distribuidor,2023-03-01,True
+HF-SNK-002,Huesitos de Pollo,snacks,perro,Huesitos de Pollo,0.25,4.5,1.9,web|amazon|distribuidor,2023-03-01,True
+HF-SNK-003,Tiras de Cordero,snacks,perro,Tiras de Cordero,0.25,6.2,2.91,web|amazon|distribuidor,2023-03-01,True
+HF-SNK-004,Galletas Entrenamiento,snacks,perro,Galletas Entrenamiento,0.2,3.9,1.74,web|amazon|distribuidor,2023-03-01,True
+HF-SNK-005,Snack Hipoalergénico Insecto,snacks,perro,Snack Hipoalergénico Insecto,0.2,6.9,3.29,web|amazon|distribuidor,2023-03-01,True
+HF-SNK-006,Snack Light,snacks,perro,Snack Light,0.2,4.9,2.07,web|amazon|distribuidor,2023-03-01,True
+HF-SNK-007,Snack Articular,snacks,perro,Snack Articular,0.25,7.5,3.32,web|amazon|distribuidor,2023-03-01,True
+HF-SNK-008,Masticable Natural XL,snacks,perro,Masticable Natural XL,0.4,8.9,4.11,web|amazon|distribuidor,2023-03-01,True
+HF-SNK-009,Snack Malta Antibolas,snacks,gato,Snack Malta Antibolas,0.1,3.9,1.65,web|amazon|distribuidor,2023-03-01,True
+HF-SNK-010,Bocaditos de Salmón,snacks,gato,Bocaditos de Salmón,0.08,3.5,1.67,web|amazon|distribuidor,2023-03-01,True
+HF-SNK-011,Crema Lamible Pollo,snacks,gato,Crema Lamible Pollo,0.12,4.9,2.29,web|amazon|distribuidor,2023-03-01,True
+HF-SNK-012,Snack Dental Gato,snacks,gato,Snack Dental Gato,0.1,3.9,1.69,web|amazon|distribuidor,2023-03-01,True
+HF-SNK-013,Snack Hipoalergénico Gato,snacks,gato,Snack Hipoalergénico Gato,0.1,4.9,2.1,web|amazon|distribuidor,2023-03-01,True
+HF-OTR-001,Pienso Conejo Adulto,otros_animales,conejo,Pienso Conejo Adulto,2.0,6.9,3.83,web|distribuidor,2024-02-05,True
+HF-OTR-002,Heno Premium Conejo,otros_animales,conejo,Heno Premium Conejo,1.0,5.5,3.03,web|distribuidor,2024-03-28,True
+HF-OTR-003,Pienso Conejo Junior,otros_animales,conejo,Pienso Conejo Junior,2.0,7.2,4.23,web|distribuidor,2024-03-05,True
+HF-OTR-004,Pienso Cobaya Vitamina C,otros_animales,cobaya,Pienso Cobaya Vitamina C,1.5,6.5,3.8,web|distribuidor,2023-10-10,True
+HF-OTR-005,Heno Cobaya,otros_animales,cobaya,Heno Cobaya,1.0,5.2,3.17,web|distribuidor,2023-10-08,True
+HF-OTR-006,Mezcla Hámster,otros_animales,hamster,Mezcla Hámster,0.8,4.2,2.39,web|distribuidor,2024-11-09,True
+HF-OTR-007,Mezcla Hámster Enano,otros_animales,hamster,Mezcla Hámster Enano,0.8,4.5,2.51,web|distribuidor,2024-03-30,True
+HF-OTR-008,Semillas Periquito,otros_animales,periquito,Semillas Periquito,1.0,3.9,2.37,web|distribuidor,2023-11-21,True
+HF-OTR-009,Barritas Periquito,otros_animales,periquito,Barritas Periquito,0.2,3.2,1.78,web|distribuidor,2024-10-04,True
+HF-OTR-010,Semillas Canario,otros_animales,canario,Semillas Canario,1.0,4.1,2.34,web|distribuidor,2024-05-07,True
+HF-OTR-011,Pasta de Cría Canario,otros_animales,canario,Pasta de Cría Canario,0.4,5.4,3.17,web|distribuidor,2023-12-27,True
+HF-OTR-012,Escamas Peces Tropicales,otros_animales,peces,Escamas Peces Tropicales,0.1,6.9,3.96,web|distribuidor,2024-11-17,True
+HF-OTR-013,Gránulos Peces de Agua Fría,otros_animales,peces,Gránulos Peces de Agua Fría,0.1,5.9,3.38,web|distribuidor,2023-11-08,True
+HF-OTR-014,Pastillas de Fondo,otros_animales,peces,Pastillas de Fondo,0.1,6.5,3.66,web|distribuidor,2024-07-21,True
+HF-OTR-015,Pienso Tortuga Acuática,otros_animales,tortuga,Pienso Tortuga Acuática,0.2,5.9,3.55,web|distribuidor,2024-05-01,True
+HF-OTR-016,Gammarus Tortuga,otros_animales,tortuga,Gammarus Tortuga,0.1,4.9,2.91,web|distribuidor,2024-10-10,True
+HF-OTR-017,Pienso Hurón,otros_animales,huron,Pienso Hurón,2.0,11.9,6.62,web|distribuidor,2024-02-25,True
+HF-ACC-001,Collar Nylon S Rojo,accesorios,perro,Collar Nylon S Rojo,0.1,9.9,4.39,web|amazon,2024-08-12,True
+HF-ACC-002,Collar Nylon S Azul,accesorios,perro,Collar Nylon S Azul,0.1,9.9,4.46,web|amazon,2024-02-12,True
+HF-ACC-003,Collar Nylon S Negro,accesorios,perro,Collar Nylon S Negro,0.1,9.9,4.24,web|amazon,2024-05-24,True
+HF-ACC-004,Collar Nylon M Rojo,accesorios,perro,Collar Nylon M Rojo,0.1,11.9,5.57,web|amazon,2024-02-15,True
+HF-ACC-005,Collar Nylon M Azul,accesorios,perro,Collar Nylon M Azul,0.1,11.9,5.65,web|amazon,2024-03-31,True
+HF-ACC-006,Collar Nylon M Negro,accesorios,perro,Collar Nylon M Negro,0.1,11.9,5.47,web|amazon,2025-01-22,True
+HF-ACC-007,Collar Nylon L Rojo,accesorios,perro,Collar Nylon L Rojo,0.1,13.9,5.97,web|amazon,2024-03-01,True
+HF-ACC-008,Collar Nylon L Azul,accesorios,perro,Collar Nylon L Azul,0.1,13.9,5.98,web|amazon,2024-11-11,True
+HF-ACC-009,Collar Nylon L Negro,accesorios,perro,Collar Nylon L Negro,0.1,13.9,6.12,web|amazon,2024-05-15,True
+HF-ACC-010,Correa Extensible S,accesorios,perro,Correa Extensible S,0.4,14.9,6.32,web|amazon,2024-10-31,True
+HF-ACC-011,Correa Extensible M,accesorios,perro,Correa Extensible M,0.4,17.9,8.54,web|amazon,2024-05-04,True
+HF-ACC-012,Correa Extensible L,accesorios,perro,Correa Extensible L,0.4,20.9,9.9,web|amazon,2024-05-26,True
+HF-ACC-013,Correa Extensible XL,accesorios,perro,Correa Extensible XL,0.4,23.9,10.69,web|amazon,2025-02-22,True
+HF-ACC-014,Arnés Acolchado S,accesorios,perro,Arnés Acolchado S,0.3,19.9,9.16,web|amazon,2024-05-18,True
+HF-ACC-015,Arnés Acolchado M,accesorios,perro,Arnés Acolchado M,0.3,22.9,10.54,web|amazon,2024-12-25,True
+HF-ACC-016,Arnés Acolchado L,accesorios,perro,Arnés Acolchado L,0.3,25.9,11.6,web|amazon,2025-01-08,True
+HF-ACC-017,Arnés Acolchado XL,accesorios,perro,Arnés Acolchado XL,0.3,28.9,12.26,web|amazon,2024-08-21,True
+HF-ACC-018,"Comedero Acero 0,5 L",accesorios,perro,"Comedero Acero 0,5 L",0.3,8.9,4.27,web|amazon,2024-11-20,True
+HF-ACC-019,"Comedero Acero 1,5 L",accesorios,perro,"Comedero Acero 1,5 L",0.5,11.9,5.21,web|amazon,2025-01-03,True
+HF-ACC-020,Comedero Antivoracidad,accesorios,perro,Comedero Antivoracidad,0.5,14.9,7.07,web|amazon,2024-09-12,True
+HF-ACC-021,Comedero Elevado Gato,accesorios,gato,Comedero Elevado Gato,0.6,16.9,7.27,web|amazon,2024-09-25,True
+HF-ACC-022,Comedero Doble Gato,accesorios,gato,Comedero Doble Gato,0.5,12.9,5.68,web|amazon,2024-07-10,True
+HF-ACC-023,Fuente de Agua Gato,accesorios,gato,Fuente de Agua Gato,1.2,34.9,15.14,web|amazon,2024-10-04,True
+HF-ACC-024,Fuente de Agua Perro,accesorios,perro,Fuente de Agua Perro,1.5,39.9,18.66,web|amazon,2024-09-01,True
+HF-ACC-025,Pelota Goma Resistente,accesorios,perro,Pelota Goma Resistente,0.2,6.9,3.13,web|amazon,2024-09-05,True
+HF-ACC-026,Cuerda Dental,accesorios,perro,Cuerda Dental,0.2,7.5,3.18,web|amazon,2024-08-02,True
+HF-ACC-027,Peluche Hueso,accesorios,perro,Peluche Hueso,0.2,8.9,3.77,web|amazon,2024-09-16,True
+HF-ACC-028,Juguete Rellenable,accesorios,perro,Juguete Rellenable,0.3,12.9,6.06,web|amazon,2025-02-03,True
+HF-ACC-029,Disco Volador,accesorios,perro,Disco Volador,0.2,7.9,3.75,web|amazon,2024-07-06,True
+HF-ACC-030,Pelota Lanzadora,accesorios,perro,Pelota Lanzadora,0.5,16.9,7.13,web|amazon,2024-06-10,True
+HF-ACC-031,Juguete Olfativo,accesorios,perro,Juguete Olfativo,0.6,19.9,9.37,web|amazon,2024-08-29,True
+HF-ACC-032,Mordedor Cachorro,accesorios,perro,Mordedor Cachorro,0.1,6.5,3.06,web|amazon,2025-02-26,True
+HF-ACC-033,Caña con Plumas,accesorios,gato,Caña con Plumas,0.1,5.9,2.82,web|amazon,2024-09-22,True
+HF-ACC-034,Ratón con Hierba Gatera,accesorios,gato,Ratón con Hierba Gatera,0.05,4.5,2.04,web|amazon,2024-03-01,True
+HF-ACC-035,Túnel Plegable,accesorios,gato,Túnel Plegable,0.6,15.9,7.19,web|amazon,2024-09-08,True
+HF-ACC-036,Pelotas Cascabel (pack 4),accesorios,gato,Pelotas Cascabel (pack 4),0.05,3.9,1.65,web|amazon,2024-10-20,True
+HF-ACC-037,Puntero Láser,accesorios,gato,Puntero Láser,0.05,9.9,4.24,web|amazon,2024-07-14,True
+HF-ACC-038,Circuito de Bolas,accesorios,gato,Circuito de Bolas,0.7,17.9,7.64,web|amazon,2024-12-01,True
+HF-ACC-039,Cama Ovalada M,accesorios,perro,Cama Ovalada M,1.5,34.9,16.0,web|amazon,2024-07-09,True
+HF-ACC-040,Cama Ortopédica L,accesorios,perro,Cama Ortopédica L,3.0,64.9,28.34,web|amazon,2024-03-06,True
+HF-ACC-041,Cama Iglú Gato,accesorios,gato,Cama Iglú Gato,1.0,29.9,13.26,web|amazon,2024-04-07,True
+HF-ACC-042,Manta Polar,accesorios,gato,Manta Polar,0.4,12.9,5.42,web|amazon,2024-11-03,True
+HF-ACC-043,Transportín Rígido,accesorios,gato,Transportín Rígido,1.8,29.9,13.11,web|amazon,2024-08-02,True
+HF-ACC-044,Transportín Viaje M,accesorios,perro,Transportín Viaje M,3.0,49.9,23.7,web|amazon,2024-05-21,True
+HF-ACC-045,Rascador Torre 80 cm,accesorios,gato,Rascador Torre 80 cm,6.0,39.9,17.27,web|amazon,2024-04-22,True
+HF-ACC-046,Rascador Cartón,accesorios,gato,Rascador Cartón,1.0,12.9,6.12,web|amazon,2024-08-27,True
+HF-ACC-047,Rascador Árbol 150 cm,accesorios,gato,Rascador Árbol 150 cm,15.0,89.9,41.55,web|amazon,2024-08-22,True
+HF-ACC-048,Bolsas Higiénicas (pack 120),accesorios,perro,Bolsas Higiénicas (pack 120),0.3,5.9,2.74,web|amazon,2025-01-15,True
+HF-ACC-049,Champú Avena,accesorios,perro,Champú Avena,0.5,9.9,4.57,web|amazon,2024-11-25,True
+HF-ACC-050,Cepillo Quitapelo,accesorios,gato,Cepillo Quitapelo,0.2,11.9,5.09,web|amazon,2025-02-04,True
+HF-ACC-051,Toallitas Limpieza,accesorios,perro,Toallitas Limpieza,0.4,6.5,3.08,web|amazon,2024-09-12,True
+HF-ACC-052,Arena Aglomerante 10 L,accesorios,gato,Arena Aglomerante 10 L,7.0,9.9,4.31,web|amazon,2024-10-24,True
