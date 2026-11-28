@@ -24,14 +24,16 @@ Lo que tiene que salir está comprobado con codigo/comprobar_pasos_caso.py (solu
   <metodologia>
     <paso n="1" tipo="descriptivo">Para cada variable de la mascota, la misma tabla que con el dueño: n, margen medio, banda y mediana por grupo. "sin dato" y "sin encuesta" se enseñan, pero no se comparan.</paso>
     <paso n="2" tipo="predictivo">Distancia frente al azar, igual que con el dueño. Una gráfica con el tipo de mascota: punto con su margen medio, banda como raya vertical, n de cada grupo y, al lado, la distancia frente al azar. Después, la trampa de la mezcla: ¿la mascota sénior deja más solo porque esos clientes llevan más tiempo? Compara sénior sí y no dentro de cada tramo_antiguedad.</paso>
-    <paso n="3" tipo="predictivo">Abre septiembre y repite las tablas: ¿se mantienen las diferencias? Di cuántos clientes de septiembre estaban ya en marzo: las dos ventanas de 12 meses comparten seis meses, así que no es una confirmación del todo independiente.</paso>
-    <paso n="4" tipo="descriptivo">Por último, canal_captacion, con el mismo método. No lo buscábamos: dilo como un hallazgo que se apunta, no como un segmento.</paso>
+    <paso n="3" tipo="diagnóstico">La distancia frente al azar responde a una pregunta: si la variable lleva información. La segunda es qué grupos son segmentos distintos. Para cada variable que supere al azar, ordena sus grupos comparables por margen y compara la banda de cada uno con la de su vecino: si se tocan, no se distinguen y se juntan en un solo grupo. Di qué pares se tocan, por cuánto (o a cuánto se quedan) y qué grupos quedan. Después, la robustez: la distancia depende del grupo extremo. Quita el grupo de un extremo que más se aleja de su vecino y recalcula la distancia y el azar sin sus clientes, con el mismo método.</paso>
+    <paso n="4" tipo="predictivo">Abre septiembre y repite las tablas: ¿se mantienen las diferencias? ¿Se tocan los mismos pares? Di cuántos clientes de septiembre estaban ya en marzo: las dos ventanas de 12 meses comparten seis meses, así que no es una confirmación del todo independiente.</paso>
+    <paso n="5" tipo="descriptivo">Por último, canal_captacion, con el mismo método. No lo buscábamos: dilo como un hallazgo que se apunta, no como un segmento.</paso>
   </metodologia>
 
   <validacion>
     <regla>Banda de una media: ±2 × desviación típica / √n.</regla>
     <regla>Azar: un generador nuevo para cada variable, numpy.random.default_rng(28112026), y generador.permutation en cada reparto; 1.000 repartos, percentil 95.</regla>
     <regla>Una variable separa si su distancia supera al azar en marzo y la diferencia se mantiene en septiembre.</regla>
+    <regla>Dos grupos son segmentos distintos si sus bandas no se tocan, en marzo y en septiembre. Se comparan vecinos, ordenados por margen; los que se tocan se juntan.</regla>
     <regla>Cada cifra sale de código ejecutado, con su n. Los datos son simulados: asociaciones, no causas.</regla>
   </validacion>
 
@@ -39,6 +41,6 @@ Lo que tiene que salir está comprobado con codigo/comprobar_pasos_caso.py (solu
     <regla>Al terminar cada paso, enséñame la tabla o la gráfica y espera mi visto bueno.</regla>
   </parada>
 
-  <salida>Una tabla con las variables de la mascota (distancia en marzo, azar, distancia en septiembre) y una frase sobre la hipótesis de Carmen. Aparte, una línea con el canal.</salida>
+  <salida>Una tabla con las variables de la mascota (distancia en marzo, azar, distancia en septiembre), los grupos que se juntan en cada una, una línea con la robustez sin el grupo extremo y una frase sobre la hipótesis de Carmen. Aparte, una línea con el canal.</salida>
 
 </analisis>
