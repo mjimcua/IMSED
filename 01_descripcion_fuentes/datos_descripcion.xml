@@ -2,7 +2,7 @@
 <!--
 Descripción de los datos en bruto de Hocicos Felices (B). Es el conocimiento que el alumno tendría que recopilar antes
 de analizar: de cada fichero, el proceso de negocio que crea sus filas, una fila de ejemplo, qué significa cada
-columna, sus problemas de calidad (sus límites), una validación y la población que forman todas sus filas.
+columna, las reglas que tienen que cumplir sus datos (restricciones), sus problemas de calidad (sus límites), una validación y la población que forman todas sus filas.
 Se adjunta a cualquier prompt que trabaje con estos ficheros. Etiquetas en español, como las columnas de los datos y la web.
 -->
 <fuentes version="IMSED 26/27">
@@ -13,6 +13,8 @@ Se adjunta a cualquier prompt que trabaje con estos ficheros. Etiquetas en espa�
     <regla>Lee todas las columnas como texto y convierte tú las que necesites. Los identificadores (customer_id,
       pedido_id, mascota_id, user_pseudo_id, ga_session_id) se tratan siempre como texto: user_pseudo_id tiene forma
       de número con punto decimal y no debe convertirse a número.</regla>
+    <regla>Antes de analizar, comprueba las restricciones de cada fuente y di cuántas filas incumple cada una. Si una
+      restricción no se cumple, no lo arregles en silencio: aplica lo que dice su calidad o pregúntame.</regla>
     <regla>Las fechas con hora vienen como AAAA-MM-DD HH:MM:SS, todas en la misma hora local de la tienda, sin zona
       horaria. Las fechas sin hora vienen como AAAA-MM-DD.</regla>
   </general>
@@ -37,6 +39,13 @@ Se adjunta a cualquier prompt que trabaje con estos ficheros. Etiquetas en espa�
       <columna nombre="user_pseudo_id">Identificador del navegador del cliente en la analítica web (GA4). Es la
         clave para unir la ficha con los eventos web.</columna>
     </columnas>
+    <restricciones>
+      <restriccion columna="customer_id">No puede ser nulo. Formato C + 6 dígitos. Único después de quitar las filas repetidas.</restriccion>
+      <restriccion columna="user_pseudo_id">No puede ser nulo. Texto, nunca número. Uno por cliente.</restriccion>
+      <restriccion columna="edad">Entero entre 18 y 100 si viene informada; puede ser nula.</restriccion>
+      <restriccion columna="acepta_newsletter">Solo True o False; no puede ser nulo.</restriccion>
+      <restriccion columna="canal_captacion">No puede ser nulo.</restriccion>
+    </restricciones>
     <calidad>
       <problema>Hay clientes repetidos: filas idénticas en todas sus columnas. Quédate con una fila por customer_id.</problema>
     </calidad>
@@ -63,6 +72,14 @@ Se adjunta a cualquier prompt que trabaje con estos ficheros. Etiquetas en espa�
       <columna nombre="estado">activa o baja_informada (el cliente avisó en algún momento de que ya no la tiene, sin
         fecha de baja).</columna>
     </columnas>
+    <restricciones>
+      <restriccion columna="mascota_id">No puede ser nulo. Formato M + 6 dígitos. Único.</restriccion>
+      <restriccion columna="customer_id">No puede ser nulo y tiene que existir en clientes.csv.</restriccion>
+      <restriccion columna="especie">No puede ser nula.</restriccion>
+      <restriccion columna="tamano">Solo pequeño, mediano o grande, y solo en perros; vacío en el resto.</restriccion>
+      <restriccion columna="peso_kg">Mayor que 0 si viene informado. Por encima de 150 está en gramos: se divide entre 1.000.</restriccion>
+      <restriccion columna="fecha_nacimiento">No puede ser posterior a fecha_alta ni a hoy; puede ser nula.</restriccion>
+    </restricciones>
     <calidad>
       <problema>Como la baja no tiene fecha, no se puede saber si ocurrió antes del corte: todas las mascotas
         registradas cuentan, estén activas o con baja informada.</problema>
@@ -91,6 +108,14 @@ Se adjunta a cualquier prompt que trabaje con estos ficheros. Etiquetas en espa�
       <columna nombre="estado">entregado, devuelto o cancelado.</columna>
       <columna nombre="provincia_envio">No se usa.</columna>
     </columnas>
+    <restricciones>
+      <restriccion columna="pedido_id">No puede ser nulo. Formato HF + 6 dígitos (los TEST… son de prueba). Único después de quitar repetidos.</restriccion>
+      <restriccion columna="customer_id">No puede ser nulo y tiene que existir en clientes.csv (C999999 es el cliente de prueba).</restriccion>
+      <restriccion columna="importes">importe_productos mayor que 0; importe_descuento, gastos_envio_cobrados y coste_logistico nunca negativos.</restriccion>
+      <restriccion columna="importe_descuento">Nunca mayor que importe_productos.</restriccion>
+      <restriccion columna="importe_total">Igual a importe_productos − importe_descuento + gastos_envio_cobrados, al céntimo.</restriccion>
+      <restriccion columna="estado">Solo entregado, devuelto o cancelado.</restriccion>
+    </restricciones>
     <calidad>
       <problema>Hay pedidos repetidos: filas idénticas. Un pedido_id cuenta una sola vez.</problema>
       <problema>Los pedidos con cupón TESTQA son pruebas de sistemas (cliente C999999, que no existe en la ficha de
@@ -113,6 +138,13 @@ Se adjunta a cualquier prompt que trabaje con estos ficheros. Etiquetas en espa�
       <columna nombre="precio_unitario">PVP unitario cobrado.</columna>
       <columna nombre="importe_linea">cantidad × precio_unitario.</columna>
     </columnas>
+    <restricciones>
+      <restriccion columna="pedido_id">No puede ser nulo y tiene que existir en pedidos_web.csv.</restriccion>
+      <restriccion columna="pedido_id + numero_linea">Únicos juntos: una línea no se repite dentro de un pedido.</restriccion>
+      <restriccion columna="sku">No puede ser nulo y tiene que existir en productos.csv.</restriccion>
+      <restriccion columna="cantidad">Entero mayor o igual que 1.</restriccion>
+      <restriccion columna="importe_linea">Igual a cantidad × precio_unitario. La suma de las líneas de un pedido es su importe_productos.</restriccion>
+    </restricciones>
     <calidad>
       <problema>Las líneas no están duplicadas, pero si unes las líneas con pedidos sin quitar antes los pedidos
         repetidos, multiplicarás costes. Quita primero los duplicados de pedidos.</problema>
@@ -131,6 +163,11 @@ Se adjunta a cualquier prompt que trabaje con estos ficheros. Etiquetas en espa�
       <columna nombre="otras">nombre_producto, linea, especie, receta, formato_kg, pvp, canales_disponibles,
         fecha_alta_catalogo, activo: no se usan aquí.</columna>
     </columnas>
+    <restricciones>
+      <restriccion columna="sku">No puede ser nulo. Único.</restriccion>
+      <restriccion columna="pvp y coste_unitario">Mayores que 0, y el coste siempre menor que el pvp.</restriccion>
+      <restriccion columna="formato_kg">Mayor que 0.</restriccion>
+    </restricciones>
   </fuente>
 
   <fuente nombre="encuesta_clientes.csv" grano="una respuesta a la encuesta de alta">
@@ -147,6 +184,11 @@ Se adjunta a cualquier prompt que trabaje con estos ficheros. Etiquetas en espa�
       <columna nombre="otras">especie (escrita a mano, sucia), edad_mascota (texto libre), tipo_problema,
         motivo_principal_compra, le_interesaria_suscripcion, numero_mascotas_en_casa: no se usan aquí.</columna>
     </columnas>
+    <restricciones>
+      <restriccion columna="respuesta_id">No puede ser nulo. Único.</restriccion>
+      <restriccion columna="customer_id">Puede ser nulo (esas respuestas no se usan); si viene, tiene que existir en clientes.csv.</restriccion>
+      <restriccion columna="tiene_problema_alimentario">Solo Sí o No.</restriccion>
+    </restricciones>
     <calidad>
       <problema>Algunos clientes contestaron dos veces. Vale la primera respuesta por fecha_respuesta (si empatan,
         la de respuesta_id menor).</problema>
@@ -182,6 +224,12 @@ Se adjunta a cualquier prompt que trabaje con estos ficheros. Etiquetas en espa�
         tráfico, dispositivo y región: no se usan aquí. Para contar fichas vistas usa el evento view_item, no los
         page_view.</columna>
     </columnas>
+    <restricciones>
+      <restriccion columna="user_pseudo_id y ga_session_id">No pueden ser nulos. Texto, nunca número.</restriccion>
+      <restriccion columna="event_name">Solo session_start, page_view, view_item, add_to_cart, login, sign_up, begin_checkout o purchase.</restriccion>
+      <restriccion columna="event_date">Dentro de los dos tramos que cubre el fichero.</restriccion>
+      <restriccion columna="user_pseudo_id">Puede no estar en clientes.csv: son visitantes que no se han registrado. No es un error.</restriccion>
+    </restricciones>
     <calidad>
       <problema>La exportación solo cubre unos días alrededor de cada fecha de corte, suficientes para la ventana de 14
         días anterior a cada corte.</problema>
@@ -204,6 +252,13 @@ Se adjunta a cualquier prompt que trabaje con estos ficheros. Etiquetas en espa�
       <columna nombre="compra_30d">1 si hace al menos un pedido entregado en los 30 días siguientes al corte. Conversión a 30 días.</columna>
       <columna nombre="ticket_medio_12m">Euros de producto por pedido, antes de descuento y sin envío; media de sus pedidos de los 12 meses.</columna>
     </columnas>
+    <restricciones>
+      <restriccion columna="customer_id">No puede ser nulo. Único: una fila por cliente.</restriccion>
+      <restriccion columna="frecuencia_12m">Mayor o igual que 1: todos son clientes activos.</restriccion>
+      <restriccion columna="margen_12m">Puede ser negativo (unos 20 clientes por corte): no es un error.</restriccion>
+      <restriccion columna="compra_30d">Solo 0 o 1.</restriccion>
+      <restriccion columna="cobertura_3m">Mayor o igual que 0, o vacía.</restriccion>
+    </restricciones>
     <calidad>
       <problema>Los datos de la web son una muestra del 20 % de los clientes: para totales de negocio, multiplica por 5.</problema>
       <problema>problema_alimentario solo lo tiene quien contestó la encuesta, y no la contestó cualquiera.</problema>
