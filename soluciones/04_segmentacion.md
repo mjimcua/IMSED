@@ -41,6 +41,9 @@ Reglas para todo el trabajo:
 - Los datos son simulados: las diferencias son asociaciones, no causas.
 
 Para que el resultado sea el mismo cada vez que se ejecute, fija estas decisiones:
+- Cuánto separa el margen una variable (pasos 4 y 5) se mide con su distancia: reparte los clientes por los grupos
+  de la variable, deja fuera "sin dato", "sin encuesta" y los grupos de menos de 100 clientes, calcula el margen
+  medio de cada grupo que queda y resta el más bajo al más alto. Ordena las variables por esa distancia.
 - Reparto al azar del paso 5: un solo generador, numpy.random.default_rng(28112026), para todas las variables y en
   este orden: tramo_edad, tipo_hogar, renta_tramo, comunidad_autonoma, canal_captacion, tipo_mascota,
   especie_principal, numero_mascotas, mascota_senior, problema_alimentario. Para cada variable, quédate con los
@@ -62,7 +65,24 @@ Empieza por el paso 1.
 aporta el 61,3 % del margen; conversión a 30 días 35,8 %; ticket 49,2 €. En septiembre,
 3.553 clientes y 99,8 € de media.
 
-**Qué separa el margen (pasos 4 y 5).** Distancia entre el grupo más alto y el más bajo (con dato y 100 clientes o más).
+**Qué separa el margen (pasos 4 y 5).**
+
+*Qué es la distancia.* Es la diferencia de margen medio al año entre el grupo que más deja y el que menos deja dentro
+de una misma variable; «cuánto separa» una variable es esa cifra. Se calcula así: se reparten los clientes por los
+grupos de la variable; se dejan fuera «sin dato», «sin encuesta» y los grupos de menos de 100 clientes; se calcula el
+margen medio de cada grupo que queda, y se resta el más bajo al más alto. Por ejemplo, en `tipo_mascota`: perro
+grande, 185,0 €, menos otros animales, 12,9 € = 172,1 € (otros animales entra porque tiene 145 clientes). En
+`canal_captacion`: búsqueda de nicho, 187,4 €, menos búsqueda genérica, 53,0 € = 134,4 €; búsqueda de accesorios deja
+menos, pero tiene 79 clientes y se queda fuera.
+
+*Qué es «al azar».* Una distancia sola no dice si es mucho: con más grupos o grupos pequeños sale más grande solo por
+casualidad. Por eso se repite el cálculo 1.000 veces con los mismos clientes y los mismos tamaños de grupo, pero
+repartiendo las etiquetas al azar, y se toma el percentil 95 de esas 1.000 distancias. Si la distancia real lo
+supera, la variable separa el margen más de lo que lo separaría el ruido. El tipo de mascota da 172,1 € frente a
+29,2 € al azar; la renta, 9,7 € frente a 13,6 €.
+
+*Lo que no dice.* Solo mira los dos extremos, no cómo se reparten los grupos del medio. Por eso se mira además la
+tabla completa de cada variable, con la banda de cada grupo.
 
 | Variable | Familia | Distancia en marzo | Al azar (p95) | Supera al azar | Distancia en septiembre |
 |---|---|---|---|---|---|
