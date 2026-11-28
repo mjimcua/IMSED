@@ -1,9 +1,8 @@
 # La ración: lo que come cada mascota (la idea feliz)
 
 **Sale en las láminas:**
-- La idea feliz: lo que come cada mascota
 - Lo que come una mascota
-- La ración, recopilada por un LLM
+- La idea feliz: lo que come cada mascota
 
 **Cómo se usa.** Copia el prompt entero en un asistente que pueda ejecutar código (por ejemplo, Claude o ChatGPT con
 análisis de datos). El prompt le dice qué leer del repositorio; no hace falta adjuntar nada. Si el asistente no tiene

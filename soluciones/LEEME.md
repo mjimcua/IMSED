@@ -12,7 +12,7 @@ tiene que salir.
 | [`02_calculo_margen.md`](02_calculo_margen.md) | Cálculo del margen (el KPI) desde los ficheros en bruto | Cómo se calcula el margen |
 | [`03_dataset_trabajo.md`](03_dataset_trabajo.md) | El dataset de trabajo, desde los ficheros en bruto | El dataset de trabajo: dar expresividad, Una fila, de dónde sale cada dato |
 | [`04_segmentacion.md`](04_segmentacion.md) | El análisis de segmentación | Ejecutamos el análisis, El margen, en conjunto, El dueño no separa; la mascota, sí, Qué mascota deja más, Se repite en septiembre, Quién se está yendo, La propuesta para noviembre |
-| [`05_racion_mascota.md`](05_racion_mascota.md) | La ración: lo que come cada mascota (la idea feliz) | La idea feliz: lo que come cada mascota, Lo que come una mascota, La ración, recopilada por un LLM |
+| [`05_racion_mascota.md`](05_racion_mascota.md) | La ración: lo que come cada mascota (la idea feliz) | Lo que come una mascota, La idea feliz: lo que come cada mascota |
 | [`06_cuota_mascota.md`](06_cuota_mascota.md) | La cuota: lo que nos compra frente a lo que come su mascota | Por debajo, en lo esperado y por encima, Campaña de CRM: la decisión |
 | [`07_test_primera_compra.md`](07_test_primera_compra.md) | Personalización en vivo: la idea, la regla y su test | Lo que hace en la web, Señales de un visitante nuevo, Cómo se monta el test, Qué salió, Lo que se decidió |
 | [`08_inversion_mmm.md`](08_inversion_mmm.md) | La inversión en medios con el MMM | El modelo, probado con semanas nuevas, Dónde rinde el siguiente euro, Simulador: mueve el presupuesto, La decisión |
