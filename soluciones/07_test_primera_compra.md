@@ -24,8 +24,9 @@ Cómo leerlo:
 
 Lee estos ficheros enteros antes de empezar, en este orden:
 1. 02_contexto_negocio/contexto.xml: el negocio: la empresa, cómo gana dinero, el catálogo, sus dinámicas, la situación, el encargo y el objetivo.
-2. 05_propension_y_test/propension_senales.xml: primera parte: de dónde sale la idea. Qué hace en la web quien está cerca de su primera compra y qué regla en vivo lo aprovecha. Síguelo.
-3. 05_propension_y_test/analisis_test_primera_compra.xml: segunda parte: el análisis del test que comprueba esa regla. Síguelo después.
+2. 01_descripcion_fuentes/datos_descripcion.xml: qué significa cada fichero y cada columna, sus reglas, sus problemas de calidad y cómo se unen.
+3. 05_propension_y_test/propension_senales.xml: primera parte: de dónde sale la idea. Qué hace en la web quien está cerca de su primera compra y qué regla en vivo lo aprovecha. Síguelo.
+4. 05_propension_y_test/analisis_test_primera_compra.xml: segunda parte: el análisis del test que comprueba esa regla. Síguelo después.
 
 Datos:
 - 00_datos_raw_y_enunciado/tablas/sesiones_visitantes_simulado.csv: una fila por sesión de un visitante sin cuenta: las dos señales y si compró. Simulado para la clase.

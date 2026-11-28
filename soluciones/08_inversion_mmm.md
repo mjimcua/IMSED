@@ -23,7 +23,8 @@ Cómo leerlo:
 
 Lee estos ficheros enteros antes de empezar, en este orden:
 1. 02_contexto_negocio/contexto.xml: el negocio: la empresa, cómo gana dinero, el catálogo, sus dinámicas, la situación, el encargo y el objetivo.
-2. 06_inversion_mmm/analisis_inversion_mmm.xml: lo que tienes que hacer: construir el MMM, analizarlo y proponer la siguiente mejor acción. Síguelo.
+2. 01_descripcion_fuentes/datos_descripcion.xml: qué significa cada fichero y cada columna, sus reglas, sus problemas de calidad y cómo se unen.
+3. 06_inversion_mmm/analisis_inversion_mmm.xml: lo que tienes que hacer: construir el MMM, analizarlo y proponer la siguiente mejor acción. Síguelo.
 
 Datos:
 - 00_datos_raw_y_enunciado/brutos/mmm_semanal.csv: 103 semanas de inversión por canal y clientes nuevos de la web.
