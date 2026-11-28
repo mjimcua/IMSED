@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+El dataset de trabajo del caso (presentación v3, B7, 28-nov): una fila por cliente activo a la fecha de corte, que une
+los mundos del cliente (ficha, pedidos, mascotas, encuesta y navegación) desde los ficheros en bruto.
+Dos ideas lo guían: el KPI se calcula con precisión, y cada dato se convierte en algo que se pueda segmentar y que
+tenga sentido para el negocio (tramos, tipos, señales).
+Comprobado con codigo/comprobar_prompt_dataset.py: siguiendo este prompt al pie de la letra salen las mismas 39
+columnas que las tablas preparadas, en los dos cortes.
+-->
+<preparacion tipo="dataset_trabajo" contexto="02_contexto_negocio/contexto.xml" fuentes="01_descripcion_fuentes/datos_descripcion.xml">
+
+  <objetivo>Construye con Python (pandas y NumPy) el dataset de trabajo para segmentar: una fila por cliente activo a la fecha de corte, con el KPI y las variables candidatas a segmento. Hazlo para el corte del 27/03/2026; cuando te lo pida, repite con el del 27/09/2026.</objetivo>
+
+  <principios>
+    <principio nombre="kpi_preciso">El KPI decide todo lo demás: se calcula con la limpieza completa, con ventanas de fechas exactas y se comprueba con las cifras de control antes de seguir.</principio>
+    <principio nombre="expresividad">Un dato en bruto no se segmenta. Cada variable se convierte en algo que el negocio entienda: tramos con cortes fijos, el tipo de mascota, si es sénior, cuánto le queda del saco, su intención. Los vacíos no se rellenan: van a un grupo "sin dato".</principio>
+  </principios>
+
+  <datos carpeta="00_datos_raw_y_enunciado/brutos/">clientes.csv, pedidos_web.csv, lineas_pedido_web.csv, productos.csv, mascotas.csv, encuesta_clientes.csv y eventos_web_ga4.csv. Léelos como dice la descripción de fuentes (utf-8-sig, identificadores como texto).</datos>
+
+  <ventanas corte="C" formato="fechas con hora, sin zona">
+    <ventana nombre="historia">12 meses antes: fecha_pedido ≥ C − 365 días y &lt; C.</ventana>
+    <ventana nombre="toda_la_historia">Todo lo anterior al corte: fecha_pedido &lt; C.</ventana>
+    <ventana nombre="ultimos_3_meses">fecha_pedido ≥ C − 91 días y &lt; C.</ventana>
+    <ventana nombre="resultado">30 días después: fecha_pedido ≥ C y &lt; C + 30 días.</ventana>
+    <ventana nombre="senales">14 días antes: eventos con fecha y hora ≥ C − 14 días y &lt; C (event_timestamp está en microsegundos: pd.to_datetime(event_timestamp, unit="us"), sin zona).</ventana>
+  </ventanas>
+
+  <pasos>
+    <paso n="1" nombre="limpieza">
+      Pedidos: quita los pedido_id repetidos (deja uno), los de cupón TESTQA y los que no estén entregados. Clientes: una fila por customer_id. Encuesta: solo respuestas con customer_id; si un cliente contestó varias veces, la primera por fecha_respuesta. Di cuántas filas quitas en cada paso.
+    </paso>
+
+    <paso n="2" nombre="kpi" principio="kpi_preciso">
+      <calculo columna="margen_12m">Margen de cada pedido = importe_productos − importe_descuento + gastos_envio_cobrados − coste de producto (suma de cantidad × coste_unitario de sus líneas) − coste_logistico. Suma de los pedidos de la ventana historia.</calculo>
+      <calculo columna="clientes activos">Los que tienen al menos un pedido en la ventana historia. Cifra de control: 3.292 en marzo y 3.553 en septiembre. Si no sale, para.</calculo>
+      <calculo columna="compra_30d">1 si tiene al menos un pedido en la ventana resultado; si no, 0.</calculo>
+      <calculo columna="ticket_medio_12m">Media de importe_productos de sus pedidos de la ventana historia.</calculo>
+      <calculo columna="frecuencia_12m">Número de pedidos en la ventana historia.</calculo>
+      <calculo columna="recencia_dias">Días enteros entre el último pedido de la ventana historia y el corte ((C − último pedido).days).</calculo>
+    </paso>
+
+    <paso n="3" nombre="el_dueno" principio="expresividad">
+      <calculo columna="edad, tipo_hogar, renta_tramo, comunidad_autonoma, canal_captacion, acepta_newsletter">De clientes.csv, tal cual. tipo_hogar y renta_tramo vacíos pasan a "sin dato".</calculo>
+      <calculo columna="provincia">Sin espacios al principio ni al final y con mayúscula inicial en cada palabra (str.strip().str.title()).</calculo>
+      <calculo columna="tramo_edad">18-34 (hasta 34), 35-49, 50-64, 65+; "sin dato" si no hay edad.</calculo>
+      <calculo columna="antiguedad_meses">(C − fecha_registro) en días ÷ 30,44, con un decimal.</calculo>
+      <calculo columna="tramo_antiguedad">0-12 meses (hasta 12), 12-24 meses (hasta 24), 24-36 meses (hasta 36), más de 36 meses.</calculo>
+    </paso>
+
+    <paso n="4" nombre="el_comportamiento" principio="expresividad">
+      <calculo columna="tramo_recencia">0-30 días (hasta 30), 31-60 días (hasta 60), 61-120 días (hasta 120), 121-365 días.</calculo>
+      <calculo columna="tramo_frecuencia">1 pedido, 2-3 pedidos (hasta 3), 4-6 pedidos (hasta 6), 7 o más.</calculo>
+      <calculo columna="tres_o_mas_pedidos_12m">1 si frecuencia_12m ≥ 3.</calculo>
+      <calculo columna="tramo_abc">Ordena por margen_12m sin redondear, de mayor a menor (empates: el orden por customer_id). A: el 20 % primero de los clientes activos; B: hasta el 50 %; C: el resto.</calculo>
+      <calculo columna="intervalo_habitual_dias">Con los pedidos de toda_la_historia: la mediana de los días entre pedidos seguidos (diferencias de fecha y hora, en días con decimales). Vacío si tiene menos de dos pedidos.</calculo>
+      <calculo columna="ratio_saco">recencia_dias ÷ intervalo_habitual_dias: cuánto del saco habitual ha pasado ya.</calculo>
+      <calculo columna="tramo_saco">Con ratio_saco sin redondear: "le sobra (&lt;0,5)" hasta 0,5; "le queda (0,5-0,8)" hasta 0,8; "se le acaba (0,8-1,5)" hasta 1,5; "pasado (&gt;1,5)"; "sin historial" si no hay intervalo.</calculo>
+    </paso>
+
+    <paso n="5" nombre="la_mascota" principio="expresividad">
+      <calculo columna="edad de cada mascota">(C − fecha_nacimiento) en días ÷ 365,25. Es sénior si su edad llega a la de entrada: perro grande 6 años, resto de perros 7, gatos 11; para otras especies no se sabe.</calculo>
+      <calculo columna="mascota principal">La de mascota_id más bajo del cliente.</calculo>
+      <calculo columna="tipo_mascota">"varias mascotas" si tiene dos o más; si no, "perro pequeño", "perro mediano" o "perro grande" (con su tamano), "gato" u "otros animales".</calculo>
+      <calculo columna="especie_principal, numero_mascotas">La especie de la principal y cuántas mascotas tiene.</calculo>
+      <calculo columna="edad_mascota_anios">La edad de la principal, con un decimal.</calculo>
+      <calculo columna="mascota_senior">"Sí" si alguna de sus mascotas es sénior; "No" si se sabe de todas y ninguna lo es; "sin dato" en otro caso.</calculo>
+      <calculo columna="tramo_edad_mascota">Con edad_mascota_anios ya redondeada: "cachorro (0-2)" por debajo de 2, "adulto (2-7)" por debajo de 7, "mayor (7+)"; "sin dato" si no hay edad.</calculo>
+      <calculo columna="problema_alimentario">tiene_problema_alimentario de la encuesta (Sí o No); "sin encuesta" si no la contestó.</calculo>
+    </paso>
+
+    <paso n="6" nombre="el_consumo" principio="expresividad">
+      <calculo columna="kilos de pienso">De los pedidos limpios, las líneas que no son de snacks, accesorios ni otros_animales (columna linea de productos.csv): cantidad × formato_kg.</calculo>
+      <calculo columna="kg_mes_12m">Kilos de la ventana historia ÷ 12, con dos decimales (0 si no compró pienso).</calculo>
+      <calculo columna="kg_mes_3m">Kilos de la ventana ultimos_3_meses ÷ 3, con dos decimales.</calculo>
+      <calculo columna="kg_mes_esperado">Mediana de kg_mes_12m (ya redondeado) de los clientes del corte con su mismo tipo_mascota y tramo_edad_mascota. Se guarda con dos decimales.</calculo>
+      <calculo columna="cobertura_3m">kg_mes_3m ÷ la mediana sin redondear, con dos decimales; vacía si esa mediana es 0. Es lo que nos compra frente a lo que suele comprar alguien con su misma mascota.</calculo>
+    </paso>
+
+    <paso n="7" nombre="la_intencion" principio="expresividad">
+      <calculo columna="señales">Eventos de la ventana senales, unidos al cliente por user_pseudo_id. Quita las sesiones con compra (las que tienen un purchase: misma pareja ga_session_id y user_pseudo_id) y quédate con los eventos posteriores a su último pedido de la ventana historia.</calculo>
+      <calculo columna="visitas_producto_14d">Cuántos view_item le quedan (0 si ninguno).</calculo>
+      <calculo columna="carrito_abandonado_14d">1 si le queda algún add_to_cart.</calculo>
+      <calculo columna="intencion">"alta" si tiene carrito abandonado o al menos una visita; si no, "media" si su tramo_saco es "se le acaba (0,8-1,5)"; si no, "baja".</calculo>
+    </paso>
+
+    <paso n="8" nombre="el_control">
+      <calculo columna="grupo_azar">Con los clientes activos ordenados por customer_id: numpy.random.default_rng(28112026).random(n); "cara" si sale menor que 0,5, "cruz" si no. Sirve para comparar cualquier segmento con un reparto al azar.</calculo>
+    </paso>
+  </pasos>
+
+  <salida>
+    <columnas>customer_id, fecha_corte (AAAA-MM-DD), edad, tramo_edad, tipo_hogar, renta_tramo, comunidad_autonoma, provincia, canal_captacion, acepta_newsletter, antiguedad_meses, tramo_antiguedad, recencia_dias, tramo_recencia, frecuencia_12m, tramo_frecuencia, tres_o_mas_pedidos_12m, margen_12m, tramo_abc, tipo_mascota, especie_principal, numero_mascotas, edad_mascota_anios, mascota_senior, problema_alimentario, visitas_producto_14d, carrito_abandonado_14d, intervalo_habitual_dias, ratio_saco, tramo_saco, intencion, grupo_azar, compra_30d, ticket_medio_12m, kg_mes_12m, kg_mes_3m, tramo_edad_mascota, kg_mes_esperado, cobertura_3m</columnas>
+    <redondeo>Al final: margen_12m y ticket_medio_12m con dos decimales, intervalo_habitual_dias con uno, ratio_saco con dos. Los tramos se calculan antes de redondear.</redondeo>
+    <orden>Filas ordenadas por customer_id. Guarda el resultado como CSV en trabajo/.</orden>
+  </salida>
+
+  <comprobacion>
+    <regla>Cifras de control: 3.292 clientes activos en marzo (3.553 en septiembre).</regla>
+    <regla>Si tienes la tabla preparada (00_datos_raw_y_enunciado/tablas/), compárala columna a columna y di cuántos clientes difieren en cada una. Si alguna columna no cuadra, enséñame cinco casos y no sigas.</regla>
+    <regla>Cada cifra sale de código ejecutado. Nada estimado.</regla>
+  </comprobacion>
+
+  <parada>
+    <regla>Al terminar los pasos 1 y 2 (limpieza y KPI), enséñame las cifras de control y espera mi visto bueno.</regla>
+    <regla>Al terminar, enséñame una línea por columna: cuántos vacíos tiene y sus valores más frecuentes.</regla>
+  </parada>
+
+</preparacion>
