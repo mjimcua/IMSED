@@ -39,10 +39,10 @@ Para que el resultado sea el mismo cada vez que se ejecute, fija estas decisione
 - Cuota = kg_mes_12m ÷ la ración del cliente (la suma de sus mascotas).
 - Tramos: por debajo, 0,3 o menos; compra parte, más de 0,3 hasta 0,7; en lo esperado, más de 0,7 hasta 1,3;
   por encima, más de 1,3.
-- En el paso 5, la acción de los que están por debajo va solo a los que tienen frecuencia_12m de 2 o más. Supón que
+- En el paso 5 (proponer una acción por grupo y lo que valdría), la acción de los que están por debajo va solo a los que tienen frecuencia_12m de 2 o más. Supón que
   un 10 % de ellos pasa a comprar parte y valóralo con la diferencia de margen medio entre los dos tramos.
 
-Empieza por el paso 1.
+Empieza por el paso 1 (los kilos al mes que come cada mascota).
 ```
 
 ## Lo que tiene que salir

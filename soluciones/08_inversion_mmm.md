@@ -35,7 +35,7 @@ Reglas para todo el trabajo:
 - Si una cifra de control no cuadra, para y dímelo antes de seguir.
 - Los datos son simulados: las diferencias son asociaciones, no causas.
 
-Empieza por el paso 1 del análisis preliminar.
+Empieza por el paso 1 del análisis preliminar (describir la inversión de cada canal antes de modelar).
 ```
 
 ## Lo que tiene que salir
