@@ -14,7 +14,7 @@ codigo/casos_v2_datos.py: con estas reglas salen las cifras de la lámina «Por 
     <regla>Solo perros y gatos (especie "perro" o "gato"); el resto de especies no tiene ración.</regla>
     <regla>Todas las mascotas del fichero, sin filtrar por su columna estado.</regla>
     <regla>peso_kg a número; si pasa de 150, viene en gramos: divídelo entre 1.000. Sin peso, no hay ración.</regla>
-    <regla>Edad = (27/03/2026 − fecha_nacimiento) en días ÷ 365,25. Sin fecha, no hay ración.</regla>
+    <regla>Edad = (27/03/2026 − fecha_nacimiento) en días ÷ 365,25. Sin fecha de nacimiento, la mascota lleva el factor de adulto de su especie: no se deja fuera.</regla>
   </mascotas>
 
   <factores>

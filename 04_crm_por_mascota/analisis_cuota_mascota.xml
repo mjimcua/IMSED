@@ -10,7 +10,7 @@
     <referencia fichero="04_crm_por_mascota/racion_revisada.xml">La ración que recopilamos con prompt_racion_mascota.xml, ya revisada: la fórmula y los factores exactos. Úsala tal cual.</referencia>
   </datos>
   <metodologia>
-    <paso n="1" tipo="descriptivo">Calcula los kilos al mes que come cada mascota con racion_revisada.xml y súmalos por cliente. Di cuántos clientes no se pueden calcular (sin peso, sin edad o sin perro ni gato).</paso>
+    <paso n="1" tipo="descriptivo">Calcula los kilos al mes que come cada mascota con racion_revisada.xml y súmalos por cliente. Di cuántos clientes no se pueden calcular (los que no tienen ni perro ni gato).</paso>
     <paso n="2" tipo="descriptivo">Calcula la cuota de cada cliente y enséñame su distribución.</paso>
     <paso n="3" tipo="diagnóstico">Haz cuatro grupos: por debajo (menos del 30 %), compra parte (30-70 %), en lo esperado (70-130 %) y por encima (más del 130 %). Para cada uno: n, margen con su banda, conversión a 30 días y pedidos al año.</paso>
     <paso n="4" tipo="predictivo">Comprueba que se repite en septiembre.</paso>

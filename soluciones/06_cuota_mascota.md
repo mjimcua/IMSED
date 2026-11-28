@@ -47,7 +47,7 @@ Empieza por el paso 1.
 
 ## Lo que tiene que salir
 
-- Clientes con ración: 3.120; sin ración: 172. Cuota mediana: 45 %.
+- Clientes con ración: 3.120; sin ración (ni perro ni gato): 172. Cuota mediana: 45 %.
 
 | Tramo | n | Conversión a 30 días | Margen al año | Pedidos al año |
 |---|---|---|---|---|

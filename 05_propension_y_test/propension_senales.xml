@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+De dónde sale la idea de la personalización en vivo (presentación v3, B7, paso 7). Antes del test hay que encontrar
+qué hace en la web un visitante que todavía no es cliente cuando está cerca de comprar, y convertirlo en una regla que
+la web pueda evaluar en la sesión. El resultado esperado es la regla de 05_propension_y_test/regla_primera_compra.json.
+Las sesiones son simuladas para la clase: la tienda todavía no registra el evento de información nutricional.
+-->
+<analisis tipo="propension_en_vivo" contexto="02_contexto_negocio/contexto.xml" datos="00_datos_raw_y_enunciado/tablas/sesiones_visitantes_simulado.csv">
+
+  <objetivo>
+    <pregunta>¿Qué hace en la web un visitante sin cuenta que está cerca de su primera compra, y qué le enseñamos en ese momento?</pregunta>
+    <kpi papel="principal" columna="compra">Primera compra en la sesión (0 o 1).</kpi>
+  </objetivo>
+
+  <datos>
+    <tabla fichero="00_datos_raw_y_enunciado/tablas/sesiones_visitantes_simulado.csv">Una fila por sesión de un visitante sin cuenta: sesion_id; info_nutricional (1 si miró la información nutricional de una ficha); productos_problema (1 si miró productos de las líneas sensible o dieta); compra (1 si hizo su primera compra). Cifra de control: 40.000 sesiones.</tabla>
+    <regla>Las líneas sensible y dieta son las de mascotas con problemas alimentarios: lo dice el contexto del negocio.</regla>
+  </datos>
+
+  <metodologia>
+    <paso n="1" tipo="descriptivo">Tasa de compra de todas las sesiones, con su n.</paso>
+    <paso n="2" tipo="diagnóstico">Tasa de compra para cada combinación de las dos señales (ninguna, solo una, la otra, las dos), con su n y su banda (±1/√n como regla rápida). ¿Cuántas veces más compra quien tiene las dos que quien no tiene ninguna?</paso>
+    <paso n="3" tipo="diagnóstico">Interpreta con el contexto: quién es el visitante que muestra las dos señales y por qué tiene sentido que esté cerca de comprar.</paso>
+    <paso n="4" tipo="prescriptivo">Propón la regla en vivo que lo aprovecha, en JSON y con estos campos: id, quien, senales_en_la_sesion, condicion, accion, grupo_control, metrica_principal, metricas_de_control. Que la web la pueda evaluar en la sesión, sin datos del cliente.</paso>
+    <paso n="5" tipo="prescriptivo">Diseña el test que la comprueba: cómo se sortea, qué ve cada grupo, qué se mide y cuántos visitantes por grupo hacen falta para ver 3 puntos sobre la tasa de quien tiene las dos señales (regla: 16 × p × (1 − p) ÷ 0,03²).</paso>
+  </metodologia>
+
+  <reglas>
+    <regla>Cada cifra sale de código ejecutado, con su n.</regla>
+    <regla>Una tasa más alta no prueba que la oferta funcione: dice a quién probársela. Lo que la oferta añade solo lo dice el test.</regla>
+    <regla>Los datos son simulados para la clase: dilo.</regla>
+  </reglas>
+
+  <salida>Media página: la tabla de las cuatro combinaciones, la idea en una frase, la regla en JSON y el diseño del test.</salida>
+
+</analisis>
