@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Descripción de los datos en bruto de Hocicos Felices (B). Es el conocimiento que el alumno tendría que recopilar antes
+de analizar: de cada fichero, el proceso de negocio que crea sus filas, una fila de ejemplo, qué significa cada
+columna, sus problemas de calidad (sus límites), una validación y la población que forman todas sus filas.
+Se adjunta a cualquier prompt que trabaje con estos ficheros. Etiquetas en español, como las columnas de los datos y la web.
+-->
+<fuentes version="IMSED 26/27">
+  <general>
+    <regla>Los ficheros están en la carpeta 00_datos_raw_y_enunciado/brutos/ (las tablas ya preparadas, en 00_datos_raw_y_enunciado/tablas/).</regla>
+    <regla>Todos los ficheros son CSV separados por comas, en UTF-8 con BOM al principio (léelos con codificación
+      utf-8-sig para que la primera columna no arrastre el BOM).</regla>
+    <regla>Lee todas las columnas como texto y convierte tú las que necesites. Los identificadores (customer_id,
+      pedido_id, mascota_id, user_pseudo_id, ga_session_id) se tratan siempre como texto: user_pseudo_id tiene forma
+      de número con punto decimal y no debe convertirse a número.</regla>
+    <regla>Las fechas con hora vienen como AAAA-MM-DD HH:MM:SS, todas en la misma hora local de la tienda, sin zona
+      horaria. Las fechas sin hora vienen como AAAA-MM-DD.</regla>
+  </general>
+
+  <fuente nombre="clientes.csv" grano="un cliente registrado en la web (con filas repetidas, ver calidad)">
+    <proceso>Se crea una fila cuando el cliente se da de alta en la web.</proceso>
+    <fila>Ejemplo: C000001, alta el 03/06/2021, de Ciudad Real, 38 años, familia con hijos, renta media, llegó por recomendación del veterinario, acepta la newsletter; su navegador en la web es 1130624110.1659502905.</fila>
+    <validacion>6.237 filas y 6.200 customer_id distintos: tras quitar repetidos, una fila por cliente.</validacion>
+    <poblacion>Todos los clientes que se han dado de alta en la web desde 2021; no incluye a quien compra en Amazon o en tiendas.</poblacion>
+    <columnas>
+      <columna nombre="customer_id">Identificador del cliente, formato C + 6 dígitos. Clave del cliente.</columna>
+      <columna nombre="fecha_registro">Fecha y hora de alta en la web.</columna>
+      <columna nombre="provincia">Provincia del cliente, escrita a mano: viene con mayúsculas y minúsculas mezcladas
+        (MADRID, madrid, Madrid) y a veces con espacios sobrantes al final.</columna>
+      <columna nombre="comunidad_autonoma">Comunidad autónoma, ya normalizada (incluye un valor "Resto").</columna>
+      <columna nombre="codigo_postal">Código postal; puede faltar. No se usa.</columna>
+      <columna nombre="renta_tramo">baja, media o alta; puede venir vacío.</columna>
+      <columna nombre="edad">Edad del titular en años, entero; puede venir vacía.</columna>
+      <columna nombre="tipo_hogar">solo, pareja, familia con hijos o mayores; puede venir vacío.</columna>
+      <columna nombre="canal_captacion">Canal por el que llegó (seo, sem_generico, social, etc.). Siempre informado.</columna>
+      <columna nombre="acepta_newsletter">True o False.</columna>
+      <columna nombre="user_pseudo_id">Identificador del navegador del cliente en la analítica web (GA4). Es la
+        clave para unir la ficha con los eventos web.</columna>
+    </columnas>
+    <calidad>
+      <problema>Hay clientes repetidos: filas idénticas en todas sus columnas. Quédate con una fila por customer_id.</problema>
+    </calidad>
+  </fuente>
+
+  <fuente nombre="mascotas.csv" grano="una mascota registrada por un cliente">
+    <proceso>Las mascotas se registran al darse de alta el cliente en la web y se pueden añadir después.</proceso>
+    <fila>Ejemplo: M000001, de C000001, Neo, perro mediano nacido el 15/02/2021, registrado el día del alta, activo.</fila>
+    <validacion>7.273 mascotas con mascota_id único, de 6.200 clientes: todos tienen al menos una.</validacion>
+    <poblacion>Las mascotas que los clientes de la web han registrado; las que ya no tienen solo aparecen como baja si lo avisaron.</poblacion>
+    <columnas>
+      <columna nombre="mascota_id">Identificador de la mascota, formato M + 6 dígitos, único. Cuanto más bajo, antes
+        se registró. Compara identificadores como texto (todos tienen la misma longitud) o por su parte numérica.</columna>
+      <columna nombre="customer_id">Dueño de la mascota. Todos los clientes tienen al menos una mascota; algunos, dos.</columna>
+      <columna nombre="nombre">Nombre de la mascota. Dos mascotas distintas del mismo cliente pueden llamarse igual:
+        el nombre no sirve para detectar duplicados; la mascota es su mascota_id.</columna>
+      <columna nombre="especie">perro, gato o una especie de otros animales (conejo, peces, cobaya, periquito, hamster,
+        canario, tortuga, huron). Ya viene en minúsculas y limpia.</columna>
+      <columna nombre="tamano">Solo para perros: pequeño, mediano o grande. Vacío para el resto de especies.</columna>
+      <columna nombre="fecha_nacimiento">Fecha de nacimiento; falta en algunas mascotas (de cualquier especie).</columna>
+      <columna nombre="peso_kg">Peso. Ojo: a veces viene en gramos en vez de kilos. No se usa en esta tabla.</columna>
+      <columna nombre="esterilizada">True o False. No se usa.</columna>
+      <columna nombre="fecha_alta">Fecha en que se registró la mascota.</columna>
+      <columna nombre="estado">activa o baja_informada (el cliente avisó en algún momento de que ya no la tiene, sin
+        fecha de baja).</columna>
+    </columnas>
+    <calidad>
+      <problema>Como la baja no tiene fecha, no se puede saber si ocurrió antes del corte: todas las mascotas
+        registradas cuentan, estén activas o con baja informada.</problema>
+      <problema>Solo cuentan las mascotas dadas de alta antes de la fecha de corte (fecha_alta anterior al corte).</problema>
+    </calidad>
+  </fuente>
+
+  <fuente nombre="pedidos_web.csv" grano="un pedido de la tienda web (con filas repetidas, ver calidad)">
+    <proceso>Se registra un pedido cuando el cliente compra en la web; pasa a entregado cuando le llega.</proceso>
+    <fila>Ejemplo: HF138177, de C002813, el 01/11/2024 desde escritorio: 54,45 € de producto, 5,45 € de descuento con BIENVENIDA10, envío gratis, entregado en Girona.</fila>
+    <validacion>34.232 filas y 33.826 pedido_id distintos; 33.467 entregados, 394 devueltos, 371 cancelados; 14 de prueba con TESTQA. Del 01/11/2024 al 27/10/2026.</validacion>
+    <poblacion>Los pedidos de la web de los dos últimos años; los anteriores al 01/11/2024 no están, así que el historial de los clientes antiguos empieza ahí.</poblacion>
+    <columnas>
+      <columna nombre="pedido_id">Identificador del pedido (HF + dígitos; los de prueba empiezan por TEST).</columna>
+      <columna nombre="customer_id">Cliente que hizo el pedido.</columna>
+      <columna nombre="fecha_pedido">Fecha y hora del pedido.</columna>
+      <columna nombre="canal_venta">Siempre web.</columna>
+      <columna nombre="dispositivo">movil, escritorio o tablet.</columna>
+      <columna nombre="importe_productos">Euros de producto del pedido, a PVP, antes de descuento y sin envío. Es la
+        suma de importe_linea de sus líneas.</columna>
+      <columna nombre="codigo_cupon">Cupón aplicado; vacío si no hay. TESTQA marca pedidos de prueba de sistemas.</columna>
+      <columna nombre="importe_descuento">Euros descontados.</columna>
+      <columna nombre="gastos_envio_cobrados">Euros de envío cobrados al cliente (0 o 4,95).</columna>
+      <columna nombre="importe_total">importe_productos − importe_descuento + gastos_envio_cobrados.</columna>
+      <columna nombre="coste_logistico">Euros que le cuesta a la tienda preparar y enviar el pedido.</columna>
+      <columna nombre="estado">entregado, devuelto o cancelado.</columna>
+      <columna nombre="provincia_envio">No se usa.</columna>
+    </columnas>
+    <calidad>
+      <problema>Hay pedidos repetidos: filas idénticas. Un pedido_id cuenta una sola vez.</problema>
+      <problema>Los pedidos con cupón TESTQA son pruebas de sistemas (cliente C999999, que no existe en la ficha de
+        clientes) y se descartan.</problema>
+      <problema>Solo cuentan los pedidos con estado entregado. Devueltos y cancelados no cuentan para nada: ni para
+        frecuencia, ni para recencia, ni para margen, ni para el intervalo de compra, ni para el resultado.</problema>
+    </calidad>
+  </fuente>
+
+  <fuente nombre="lineas_pedido_web.csv" grano="una línea (un producto) de un pedido web">
+    <proceso>Se escribe una línea por cada producto del carrito al registrarse el pedido.</proceso>
+    <fila>Ejemplo: pedido HF100116, línea 1, un saco HF-SEN-P-012 a 80,95 €.</fila>
+    <validacion>60.175 líneas de 33.826 pedidos: todos los pedidos tienen al menos una línea.</validacion>
+    <poblacion>Lo que llevaba cada pedido de la web.</poblacion>
+    <columnas>
+      <columna nombre="pedido_id">Pedido al que pertenece. Clave: pedido_id + numero_linea, sin repetidos.</columna>
+      <columna nombre="numero_linea">Número de línea dentro del pedido.</columna>
+      <columna nombre="sku">Producto; siempre existe en productos.csv.</columna>
+      <columna nombre="cantidad">Unidades.</columna>
+      <columna nombre="precio_unitario">PVP unitario cobrado.</columna>
+      <columna nombre="importe_linea">cantidad × precio_unitario.</columna>
+    </columnas>
+    <calidad>
+      <problema>Las líneas no están duplicadas, pero si unes las líneas con pedidos sin quitar antes los pedidos
+        repetidos, multiplicarás costes. Quita primero los duplicados de pedidos.</problema>
+    </calidad>
+  </fuente>
+
+  <fuente nombre="productos.csv" grano="un producto (sku) del catálogo">
+    <proceso>Lo mantiene el equipo de catálogo: una fila por producto que se vende, con su precio y su coste.</proceso>
+    <fila>Ejemplo: HF-OFE-P-001, Básico Adulto Pollo Perro 3 kg, gama oferta, a 7,95 € con un coste de 4,86 €.</fila>
+    <validacion>164 productos, un sku por fila.</validacion>
+    <poblacion>El catálogo completo, también lo que no se vende en la web.</poblacion>
+    <columnas>
+      <columna nombre="sku">Clave del producto.</columna>
+      <columna nombre="coste_unitario">Coste de una unidad para la tienda, en euros. Es el que se usa para el coste de
+        producto de un pedido.</columna>
+      <columna nombre="otras">nombre_producto, linea, especie, receta, formato_kg, pvp, canales_disponibles,
+        fecha_alta_catalogo, activo: no se usan aquí.</columna>
+    </columnas>
+  </fuente>
+
+  <fuente nombre="encuesta_clientes.csv" grano="una respuesta a la encuesta de alta">
+    <proceso>La encuesta se envía una vez tras el alta en la web y el cliente la contesta en las semanas siguientes; cada respuesta es una fila.</proceso>
+    <fila>Ejemplo: R00002, de C000002, contestada el 22/06/2021: perro de 7 años con un problema alimentario (intolerancia).</fila>
+    <validacion>1.904 respuestas: 213 sin cliente identificado y 1.662 clientes distintos. Problema alimentario: 987 Sí, 917 No.</validacion>
+    <poblacion>Solo los clientes que contestaron, y no contestaron al azar: quien tiene un problema contesta más.</poblacion>
+    <columnas>
+      <columna nombre="respuesta_id">Identificador de la respuesta (R + 5 dígitos).</columna>
+      <columna nombre="customer_id">Cliente que contestó. Vacío cuando la respuesta no se pudo asociar a un cliente:
+        esas respuestas no se usan.</columna>
+      <columna nombre="fecha_respuesta">Fecha y hora de la respuesta.</columna>
+      <columna nombre="tiene_problema_alimentario">Sí o No. Es la respuesta que interesa.</columna>
+      <columna nombre="otras">especie (escrita a mano, sucia), edad_mascota (texto libre), tipo_problema,
+        motivo_principal_compra, le_interesaria_suscripcion, numero_mascotas_en_casa: no se usan aquí.</columna>
+    </columnas>
+    <calidad>
+      <problema>Algunos clientes contestaron dos veces. Vale la primera respuesta por fecha_respuesta (si empatan,
+        la de respuesta_id menor).</problema>
+      <problema>La encuesta no va con la compra: se envía una sola vez, tras el alta en la web, y el cliente la
+        contesta en las semanas siguientes. Lo que recoge describe a la mascota (especie, edad, si tiene un problema
+        alimentario), algo que no cambia por lo que pase después del corte. Por eso se usa la primera respuesta del
+        cliente aunque llegue el día del corte o después: no es información del futuro sobre su comportamiento, sino
+        una descripción de su mascota que simplemente se recogió tarde.</problema>
+    </calidad>
+  </fuente>
+
+  <fuente nombre="eventos_web_ga4.csv" grano="un evento de la analítica web (exportación de GA4)">
+    <proceso>La analítica web registra la navegación por usuario y sesión del navegador; la ficha del cliente guarda su identificador de usuario de la web.</proceso>
+    <fila>Ejemplo: el 13/03/2026 el navegador 1942808239.1649424455 vio la ficha HF-EST-P-005 (Adulto Raza Pequeña Perro 3 kg), llegando desde Google orgánico.</fila>
+    <validacion>95.866 eventos; tantos session_start como page_view (20.368) y tantos begin_checkout como purchase (5.504).</validacion>
+    <poblacion>Solo dos tramos de fechas: del 13 al 26/03/2026 y del 29/07 al 27/10/2026. Sirve para las señales de los 14 días antes de cada corte, no para el historial.</poblacion>
+    <columnas>
+      <columna nombre="event_date">Fecha del evento, AAAAMMDD. Coincide con la fecha de event_timestamp.</columna>
+      <columna nombre="event_timestamp">Momento del evento en microsegundos desde 1970-01-01, en el mismo reloj que
+        fecha_pedido: convertido a fecha y hora (pandas, unidad us, sin aplicar zona horaria) es directamente
+        comparable con fecha_pedido. Por ejemplo, el evento purchase de un pedido tiene exactamente la fecha y hora
+        de ese pedido.</columna>
+      <columna nombre="event_name">session_start, page_view, view_item (vio una ficha de producto), add_to_cart
+        (añadió un producto al carrito), login, begin_checkout, purchase (compra realizada) y sign_up.</columna>
+      <columna nombre="user_pseudo_id">Navegador/usuario de la web. Se une con clientes.user_pseudo_id. Hay
+        navegadores que no son de ningún cliente: se ignoran.</columna>
+      <columna nombre="user_id">customer_id cuando el usuario ha iniciado sesión; muchas veces vacío. No hace falta
+        para unir: user_pseudo_id basta.</columna>
+      <columna nombre="ga_session_id">Identificador de la sesión. Ojo: el mismo valor puede repetirse en navegadores
+        distintos, así que una sesión es la pareja user_pseudo_id + ga_session_id.</columna>
+      <columna nombre="transaction_id">pedido_id en los eventos purchase.</columna>
+      <columna nombre="otras">page_location, page_type, item_id, item_name, item_category, value, currency y las de
+        tráfico, dispositivo y región: no se usan aquí. Para contar fichas vistas usa el evento view_item, no los
+        page_view.</columna>
+    </columnas>
+    <calidad>
+      <problema>La exportación solo cubre unos días alrededor de cada fecha de corte, suficientes para la ventana de 14
+        días anterior a cada corte.</problema>
+    </calidad>
+  </fuente>
+
+  <fuente nombre="clientes_segmentacion_corte_marzo.csv y clientes_segmentacion.csv" grano="un cliente activo a la fecha de corte (27/03/2026 y 27/09/2026)">
+    <proceso>No lo crea el negocio: es una tabla de trabajo hecha a partir de los ficheros en bruto, ya limpia, con una fila
+      por cliente activo (al menos un pedido entregado en los 12 meses anteriores al corte). Todo lo que hay en ella se
+      sabe antes del corte, salvo compra_30d, que mira los 30 días siguientes.</proceso>
+    <columnas>
+      <columna nombre="del dueño">edad, tramo_edad, tipo_hogar, renta_tramo, comunidad_autonoma, provincia, canal_captacion, acepta_newsletter.</columna>
+      <columna nombre="de comportamiento">antiguedad_meses, recencia_dias, frecuencia_12m, tres_o_mas_pedidos_12m y sus tramos.</columna>
+      <columna nombre="margen_12m">Margen de sus pedidos de los 12 meses anteriores: productos − descuento + envío cobrado − coste de producto − coste logístico. KPI principal.</columna>
+      <columna nombre="tramo_abc">A = 20 % de clientes con más margen, B = 30 % siguiente, C = 50 % restante.</columna>
+      <columna nombre="de la mascota">tipo_mascota, especie_principal, numero_mascotas, edad_mascota_anios, mascota_senior (perro grande desde 6 años, resto de perros desde 7, gatos desde 11), problema_alimentario (de la encuesta: "sin encuesta" si no la contestó).</columna>
+      <columna nombre="de consumo">kg_mes_12m y kg_mes_3m (kilos de pienso al mes que nos compró en 12 y en 3 meses), tramo_edad_mascota, kg_mes_esperado (mediana de kg_mes_12m de los clientes con su mismo tipo y edad de mascota) y cobertura_3m = kg_mes_3m ÷ kg_mes_esperado.</columna>
+      <columna nombre="de intención">visitas_producto_14d, carrito_abandonado_14d, intervalo_habitual_dias, ratio_saco, tramo_saco, intencion.</columna>
+      <columna nombre="grupo_azar">Cara o cruz al azar: cualquier diferencia entre sus dos grupos es ruido.</columna>
+      <columna nombre="compra_30d">1 si hace al menos un pedido entregado en los 30 días siguientes al corte. Conversión a 30 días.</columna>
+      <columna nombre="ticket_medio_12m">Euros de producto por pedido, antes de descuento y sin envío; media de sus pedidos de los 12 meses.</columna>
+    </columnas>
+    <calidad>
+      <problema>Los datos de la web son una muestra del 20 % de los clientes: para totales de negocio, multiplica por 5.</problema>
+      <problema>problema_alimentario solo lo tiene quien contestó la encuesta, y no la contestó cualquiera.</problema>
+      <problema>cobertura_3m falta si no se sabe el tipo de mascota que come pienso (otros animales).</problema>
+    </calidad>
+    <validacion>3.292 filas en marzo y 3.553 en septiembre.</validacion>
+  </fuente>
+
+  <uniones>
+    <union>clientes.customer_id = mascotas.customer_id = pedidos_web.customer_id = encuesta_clientes.customer_id.</union>
+    <union>pedidos_web.pedido_id = lineas_pedido_web.pedido_id; lineas_pedido_web.sku = productos.sku.</union>
+    <union>clientes.user_pseudo_id = eventos_web_ga4.user_pseudo_id.</union>
+  </uniones>
+</fuentes>
