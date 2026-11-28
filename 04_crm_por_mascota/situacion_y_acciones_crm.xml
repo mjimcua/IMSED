@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Pasos 4 y 5 de la guía del caso (presentación v3, B7, 28-nov): el resumen de la situación (quién es por cómo está) y
+las tres acciones de CRM del trimestre, cada una con su grupo de control y su impacto esperado con el supuesto dicho.
+Lo que tiene que salir está comprobado con codigo/comprobar_pasos_caso.py (soluciones/06b_situacion_y_crm.md).
+-->
+<analisis tipo="situacion_y_crm" contexto="02_contexto_negocio/contexto.xml" fuentes="01_descripcion_fuentes/datos_descripcion.xml">
+
+  <objetivo>
+    <pregunta>¿Cómo está cada tipo de cliente y qué hacemos con cada grupo en la campaña de CRM del próximo trimestre?</pregunta>
+    <kpi papel="principal" columna="margen_12m">Margen en 12 meses: lo que hay en juego en cada grupo.</kpi>
+  </objetivo>
+
+  <datos>
+    <tabla fichero="00_datos_raw_y_enunciado/tablas/clientes_segmentacion_corte_marzo.csv">Una fila por cliente activo al 27/03/2026 (3.292).</tabla>
+    <tabla fichero="00_datos_raw_y_enunciado/brutos/mascotas.csv">Para la ración de cada cliente.</tabla>
+    <referencia fichero="04_crm_por_mascota/racion_revisada.xml">La ración revisada. Úsala tal cual.</referencia>
+  </datos>
+
+  <quien_es nota="segmentos de mascota, sin solapes: cada cliente va al primero que cumple">
+    <segmento n="1" nombre="problema alimentario">problema_alimentario = "Sí"</segmento>
+    <segmento n="2" nombre="mascota sénior">mascota_senior = "Sí"</segmento>
+    <segmento n="3" nombre="perro grande o varias">tipo_mascota "perro grande" o "varias mascotas"</segmento>
+    <segmento n="4" nombre="el resto">todos los demás</segmento>
+  </quien_es>
+
+  <como_esta nota="sin solapes, en este orden">
+    <estado n="1" nombre="se va">cobertura_3m por debajo de 0,25 y frecuencia_12m de 2 o más</estado>
+    <estado n="2" nombre="cuota por ganar">cuota (kg_mes_12m ÷ ración) de 0,3 o menos y frecuencia_12m de 2 o más</estado>
+    <estado n="3" nombre="va bien">el resto de los que tienen frecuencia_12m de 2 o más</estado>
+    <aparte nombre="un solo pedido">frecuencia_12m menor que 2: todavía no tienen costumbre; se enseñan, pero no entran en la campaña</aparte>
+  </como_esta>
+
+  <metodologia>
+    <paso n="1" tipo="descriptivo">La tabla de la situación: segmentos en filas, estados en columnas (con "un solo pedido" aparte). En cada celda, número de clientes y margen al año sumado. Comprueba que las celdas suman 3.292.</paso>
+    <paso n="2" tipo="prescriptivo">Las tres acciones, cada una con su grupo, su tamaño, su margen al año, su grupo de control (un 10 % al azar que no recibe nada) y su impacto esperado:
+      <accion n="1" nombre="recuperar al de nicho que se va" grupo="problema alimentario y se va">Su mascota sigue necesitando esa comida y somos los especialistas: un 15 % en un pedido para que vuelva. Antes, descartar que la mascota haya muerto (cuenta cuántas son sénior o sin dato de edad). Supuesto: vuelve 1 de cada 5 y deja su margen medio al año, menos el descuento (15 % de su ticket medio).</accion>
+      <accion n="2" nombre="proteger a los que más dejan" grupo="perro grande o varias y va bien">Un 5 % en un pedido, a todos, como detalle de fidelización. Supuesto: sin él se irían 5 de cada 100; impacto = margen protegido − coste del descuento.</accion>
+      <accion n="3" nombre="ganar cuota" grupo="cuota por ganar, de cualquier segmento">Sin descuento, porque se lo regalaríamos por lo que comprarían igual: recordarles cuánto come su mascota, ofrecer la suscripción y la comida sénior cuando cambia de etapa. Supuesto: 1 de cada 10 pasa a comprar parte; impacto = 10 % × n × (margen medio de "compra parte", cuota de 0,3 a 0,7 en toda la tabla, − margen medio del grupo).</accion>
+    </paso>
+    <paso n="3" tipo="descriptivo">Di cuántos de los que se van quedan fuera de la campaña (los que no son de nicho) y cuánto margen dejan.</paso>
+  </metodologia>
+
+  <validacion>
+    <regla>Cada cifra sale de código ejecutado, con su n. Los impactos son expectativas con su supuesto, no resultados: dilo así.</regla>
+    <regla>La tabla es una muestra del 20 % de los clientes: para el negocio, multiplica por 5.</regla>
+    <regla>Los datos son simulados: asociaciones, no causas. El efecto de cada acción solo lo dirá su grupo de control.</regla>
+  </validacion>
+
+  <parada>
+    <regla>Enséñame la tabla de la situación y espera mi visto bueno antes de las acciones.</regla>
+  </parada>
+
+  <salida>La tabla de la situación y una página con las tres acciones: grupo, tamaño, margen, qué se hace, control, qué se mide (compra y margen a 90 días) e impacto esperado con su supuesto.</salida>
+
+</analisis>

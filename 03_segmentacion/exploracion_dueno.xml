@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Paso 1 de la guía del caso (presentación v3, B7, 28-nov): ¿separa el margen lo que sabemos del dueño?
+Es una parte del análisis de segmentación (analisis_segmentacion.xml, pasos 3 a 5) solo con las variables del dueño.
+Lo que tiene que salir está comprobado con codigo/comprobar_pasos_caso.py (soluciones/04a_exploracion_dueno.md).
+-->
+<analisis tipo="exploracion_dueno" contexto="02_contexto_negocio/contexto.xml" fuentes="01_descripcion_fuentes/datos_descripcion.xml" metodo="03_segmentacion/analisis_segmentacion.xml">
+
+  <objetivo>
+    <pregunta>¿Cambia el margen que deja un cliente según quién es el dueño: su edad, su tipo de hogar, su renta o su comunidad?</pregunta>
+    <kpi papel="principal" columna="margen_12m">Margen en los 12 meses anteriores al corte, por cliente, en euros.</kpi>
+  </objetivo>
+
+  <datos>
+    <tabla papel="buscar" fichero="00_datos_raw_y_enunciado/tablas/clientes_segmentacion_corte_marzo.csv">Una fila por cliente activo al 27/03/2026. Cifra de control: 3.292 clientes.</tabla>
+    <variables grupo="dueño">tramo_edad, tipo_hogar, renta_tramo, comunidad_autonoma</variables>
+    <regla>El corte de septiembre no se abre en este paso.</regla>
+  </datos>
+
+  <metodologia>
+    <paso n="1" tipo="descriptivo">El KPI en conjunto: cuántos clientes hay (tiene que dar 3.292), margen medio, mediana, qué parte del margen deja el 20 % que más deja, conversión a 30 días y ticket medio.</paso>
+    <paso n="2" tipo="descriptivo">Para cada variable del dueño, una tabla con un grupo por fila: n, margen medio, su banda y su mediana. Los grupos "sin dato" se enseñan, pero no se comparan.</paso>
+    <paso n="3" tipo="predictivo">Para cada variable, la distancia (margen medio del grupo más alto menos el del más bajo, solo grupos con dato y de 100 clientes o más) y lo que daría el azar: 1.000 repartos de las mismas etiquetas entre los mismos clientes, percentil 95 de las distancias.</paso>
+    <paso n="4" tipo="descriptivo">Una gráfica con la renta: un punto por grupo con su margen medio, su banda como una raya vertical, el n de cada grupo y, al lado, la distancia frente a lo que da el azar. Eje: «Margen medio al año por cliente (€)».</paso>
+  </metodologia>
+
+  <validacion>
+    <regla>Banda de una media: ±2 × desviación típica / √n.</regla>
+    <regla>Azar: un generador nuevo para cada variable, numpy.random.default_rng(28112026), y generador.permutation en cada reparto.</regla>
+    <regla>Una variable separa el margen solo si su distancia supera lo que da el azar. Si no lo supera, dilo así: la diferencia es la que saldría repartiendo a los clientes al azar.</regla>
+    <regla>Cada cifra sale de código ejecutado, con su n. Los datos son simulados: asociaciones, no causas.</regla>
+  </validacion>
+
+  <parada>
+    <regla>Al terminar cada paso, enséñame la tabla o la gráfica y espera mi visto bueno.</regla>
+  </parada>
+
+  <salida>Una tabla con las cuatro variables (distancia, azar y si lo supera) y una frase: ¿nos sirve el dueño para segmentar el margen?</salida>
+
+</analisis>

@@ -12,9 +12,10 @@ la tabla: tiene que coincidir en los 3.292 clientes de marzo.
 por cliente activo que junta la ficha, los pedidos, las mascotas, la encuesta y la navegación. `dataset_trabajo.xml`
 las construye desde `brutos/` y las compara con las preparadas: tienen que salir iguales, columna a columna.
 
-**Antes del análisis, explorar.** `exploracion_datos.xml` carga el contexto, las fuentes y el dataset de marzo y
-contesta preguntas sueltas con cifras y gráficas. Trae cuatro preguntas preparadas y dice qué datos hemos creado
-nosotros (el esperado y la cobertura).
+**Paso a paso.** El análisis se hace por partes, cada una con su XML y su prompt en `soluciones/`:
+`exploracion_dueno.xml` (¿separa el margen el dueño?, prompt 04a), `exploracion_mascota.xml` (¿y la mascota?, con
+septiembre y el canal, prompt 04b) y `como_esta_fuga.xml` (quién se está yendo, prompt 04c). `analisis_segmentacion.xml`
+es el método completo, que hace las tres de una vez (prompt 04).
 
 **Cómo saber si va bien.** En el paso 3 la cifra de control tiene que dar 3.292 clientes en marzo. Cada paso tiene que
 empezar diciendo qué tipo de análisis es y terminar con sus comprobaciones. Si el asistente no para al final de cada

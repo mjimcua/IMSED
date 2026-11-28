@@ -3,18 +3,19 @@
 Tres prompts completos, uno por caso. Cada uno se copia entero en un asistente que pueda ejecutar código y lee del
 repositorio todo lo que necesita: no hay que adjuntar nada. Debajo de cada prompt está lo que tiene que salir.
 
-1. **Caso CRM** (prompt 06): a los clientes que nos compran menos de lo que come su mascota, una campaña con control.
-2. **Caso web en vivo** (prompt 07): qué hace en la web quien está cerca de su primera compra, la regla que lo
-   aprovecha y el test que la comprueba.
+1. **Caso CRM** (prompt 06b): quién es cada cliente por cómo está, y tres acciones (recuperar al de nicho que se va,
+   proteger a los que más dejan y ganar cuota sin descuento), cada una con su control y su impacto esperado.
+2. **Caso web en vivo** (prompt 07): por qué captar clientes de nicho, cómo reconocerlos en la web antes de que
+   compren, la regla en vivo y el diseño del test que dirá si funciona. No hay resultados: el test no se ha hecho.
 3. **Caso MMM** (prompt 08): dónde rinde el siguiente euro de medios y cómo probarlo.
 
 Los datos son simulados para la clase.
 
 ---
 
-## 1. Caso CRM: campaña para quien compra menos de lo que come su mascota
+## 1. Caso CRM: la situación y las tres acciones de la campaña
 
-Fichero propio: [`06_cuota_mascota.md`](06_cuota_mascota.md). Sale en las láminas: Por debajo, en lo esperado y por encima, Campaña de CRM: la decisión.
+Fichero propio: [`06b_situacion_y_crm.md`](06b_situacion_y_crm.md). Sale en las láminas: La situación, en una tabla, ¿Qué acciones haríais?, Tres acciones para el trimestre, Acción 1: recuperar al de nicho, Acción 2: proteger a los que más dejan, Acción 3: ganar cuota sin descuento, Campaña de CRM: la decisión.
 
 ### Prompt
 
@@ -31,7 +32,7 @@ Lee estos ficheros enteros antes de empezar, en este orden:
 1. 02_contexto_negocio/contexto.xml: el negocio: la empresa, cómo gana dinero, el catálogo, sus dinámicas, la situación, el encargo y el objetivo.
 2. 01_descripcion_fuentes/datos_descripcion.xml: qué significa cada fichero y cada columna, sus reglas, sus problemas de calidad y cómo se unen.
 3. 04_crm_por_mascota/racion_revisada.xml: la ración revisada: la fórmula y los factores exactos. Úsala tal cual.
-4. 04_crm_por_mascota/analisis_cuota_mascota.xml: lo que tienes que hacer: el análisis de la cuota. Síguelo.
+4. 04_crm_por_mascota/situacion_y_acciones_crm.xml: lo que tienes que hacer: la situación y las tres acciones de CRM. Síguelo paso a paso.
 
 Datos:
 - 00_datos_raw_y_enunciado/tablas/clientes_segmentacion_corte_marzo.csv: el dataset de trabajo al 27/03/2026, una fila por cliente activo (3.292).
@@ -43,38 +44,42 @@ Reglas para todo el trabajo:
 - Si una cifra de control no cuadra, para y dímelo antes de seguir.
 - Los datos son simulados: las diferencias son asociaciones, no causas.
 
-Para que el resultado sea el mismo cada vez que se ejecute, fija estas decisiones:
-- Cuota = kg_mes_12m ÷ la ración del cliente (la suma de sus mascotas).
-- Tramos: por debajo, 0,3 o menos; compra parte, más de 0,3 hasta 0,7; en lo esperado, más de 0,7 hasta 1,3;
-  por encima, más de 1,3.
-- En el paso 5 (proponer una acción por grupo y lo que valdría), la acción de los que están por debajo va solo a los que tienen frecuencia_12m de 2 o más. Supón que
-  un 10 % de ellos pasa a comprar parte y valóralo con la diferencia de margen medio entre los dos tramos.
-
-Empieza por el paso 1 (los kilos al mes que come cada mascota).
+Empieza por el paso 1 (la tabla de la situación).
 ```
 
 ### Lo que tiene que salir
 
-- Clientes con ración: 3.120; sin ración (ni perro ni gato): 172. Cuota mediana: 45 %.
+**La situación** (clientes · margen al año; corte de marzo, muestra del 20 %).
 
-| Tramo | n | Conversión a 30 días | Margen al año | Pedidos al año |
+| Quién es | Se va | Cuota por ganar | Va bien | Un solo pedido (aparte) |
 |---|---|---|---|---|
-| por debajo (<30 %) | 1.188 | 20,2 % | 27,0 € | 1,7 |
-| compra parte (30-70 %) | 933 | 38,6 % | 100,1 € | 5,2 |
-| en lo esperado (70-130 %) | 885 | 52,7 % | 203,6 € | 8,9 |
-| por encima (>130 %) | 114 | 50,0 % | 143,9 € | 8,5 |
+| problema alimentario | 61 · 7.070 € | 35 · 1.885 € | 337 · 79.422 € | 52 · 1.417 € |
+| mascota sénior | 81 · 8.917 € | 22 · 1.382 € | 229 · 52.731 € | 55 · 1.589 € |
+| perro grande o varias | 143 · 11.435 € | 53 · 4.052 € | 269 · 55.976 € | 166 · 3.815 € |
+| el resto | 319 · 12.045 € | 148 · 4.680 € | 829 · 72.414 € | 493 · 5.803 € |
+| total | 604 · 39.467 € | 258 · 11.999 € | 1.664 · 260.543 € | 766 · 12.625 € |
 
-- La campaña de CRM: 504 clientes por debajo con dos pedidos o más, 41,8 € de margen medio; los que compran
-  parte, 100,1 €. Si un 10 % pasa a comprar parte: unos 2.934 € más de margen al año, antes del coste
-  del descuento.
+**Las tres acciones** (control: un 10 % al azar en cada una; se mide la compra y el margen a 90 días).
 
-Comprobado con `codigo/casos_v2_datos.py`.
+| Acción | Grupo | n | Margen al año | Control | Supuesto | Impacto esperado al año |
+|---|---|---|---|---|---|---|
+| 1. Recuperar al de nicho que se va | problema alimentario y se va | 61 | 7.070 € | 6 | vuelve 1 de cada 5; descuento del 15 % en un pedido (9,0 € por cliente) | +1.304 € |
+| 2. Proteger a los que más dejan | perro grande o varias y va bien | 269 | 55.976 € | 27 | sin el detalle se irían 5 de cada 100; 5 % en un pedido cuesta 1.044 € | +1.755 € |
+| 3. Ganar cuota, sin descuento | cuota por ganar | 258 | 11.999 € | 26 | 1 de cada 10 pasa a comprar parte (100,1 € de margen medio) | +1.382 € |
+
+En total, unos 4.441 € más de margen al año en la muestra; unos 22.205 € en el negocio (×5).
+En la acción 1, antes de ofrecer nada, 16 de las 61 mascotas son sénior y 7 no tienen edad: a esos, primero
+una pregunta por su mascota. Quedan fuera de la campaña 543 clientes que se van y no son de nicho (32.397 € al año).
+
+Son expectativas con su supuesto, no resultados: el efecto de verdad lo dirá cada grupo de control. Datos simulados.
+
+Comprobado con `codigo/comprobar_pasos_caso.py`.
 
 ---
 
-## 2. Caso web en vivo: la idea, la regla y su test
+## 2. Caso web en vivo: el argumento, la regla y el diseño del test
 
-Fichero propio: [`07_test_primera_compra.md`](07_test_primera_compra.md). Sale en las láminas: Lo que hace en la web, Señales de un visitante nuevo, Cómo se monta el test, Qué salió, Lo que se decidió.
+Fichero propio: [`07_personalizacion_web.md`](07_personalizacion_web.md). Sale en las láminas: Caso: personalización en vivo, El argumento: captar clientes de nicho, Lo que hace en la web, Cómo reconocerlo antes de que compre, La regla en vivo, Cómo sabremos si funciona, El prompt del diseño.
 
 ### Prompt
 
@@ -90,12 +95,12 @@ Cómo leerlo:
 Lee estos ficheros enteros antes de empezar, en este orden:
 1. 02_contexto_negocio/contexto.xml: el negocio: la empresa, cómo gana dinero, el catálogo, sus dinámicas, la situación, el encargo y el objetivo.
 2. 01_descripcion_fuentes/datos_descripcion.xml: qué significa cada fichero y cada columna, sus reglas, sus problemas de calidad y cómo se unen.
-3. 05_propension_y_test/propension_senales.xml: primera parte: de dónde sale la idea. Qué hace en la web quien está cerca de su primera compra y qué regla en vivo lo aprovecha. Síguelo.
-4. 05_propension_y_test/analisis_test_primera_compra.xml: segunda parte: el análisis del test que comprueba esa regla. Síguelo después.
+3. soluciones/04b_exploracion_mascota.md: lo que salió de la segmentación por mascota (de ahí sale el argumento).
+4. 05_propension_y_test/regla_primera_compra.json: la regla que se puso en la web en vivo.
+5. 05_propension_y_test/diseno_personalizacion_web.xml: lo que tienes que hacer: el argumentario, las señales, la regla y el diseño del test. Síguelo paso a paso.
 
 Datos:
-- 00_datos_raw_y_enunciado/tablas/sesiones_visitantes_simulado.csv: una fila por sesión de un visitante sin cuenta: las dos señales y si compró. Simulado para la clase.
-- 00_datos_raw_y_enunciado/tablas/test_primera_compra_simulado.csv: una fila por visitante del test: grupo (control u oferta) y primera_compra, de 0 o 1. Simulado para la clase.
+- ninguno: este prompt no analiza datos: no hay datos de ningún test, porque el test no se ha hecho.
 
 Reglas para todo el trabajo:
 - Trabaja con Python (pandas, NumPy y, si hace falta, scipy). Cada cifra sale de código ejecutado, con su n.
@@ -103,39 +108,28 @@ Reglas para todo el trabajo:
 - Si una cifra de control no cuadra, para y dímelo antes de seguir.
 - Los datos son simulados: las diferencias son asociaciones, no causas.
 
-Hazlo en dos partes y para entre una y otra:
-1. La idea: sigue propension_senales.xml. Cuando tengas tu regla en JSON, compárala con
-   05_propension_y_test/regla_primera_compra.json, la que se puso en la web, y dime en qué se parecen y en qué no.
-2. El test: sigue analisis_test_primera_compra.xml y termina con la decisión: escalar, repetir o parar, con el
-   grupo de control que dejarías y qué mirarías a 90 días.
+Empieza por el paso 1 (el argumento).
 ```
 
 ### Lo que tiene que salir
 
-**La idea (primera parte).** 40.000 sesiones.
+No hay cifras que comprobar más allá de las de partida: es un prompt de diseño. Tiene que entregar una página con:
 
-| Info nutricional | Líneas sensible o dieta | Sesiones | Compra |
-|---|---|---|---|
-| no | no | 21.819 | 2,1 % |
-| no | sí | 9.432 | 3,6 % |
-| sí | no | 6.170 | 3,9 % |
-| sí | sí | 2.579 | 8,4 % |
+1. **El argumento.** Los clientes cuya mascota tiene un problema alimentario dejan unos 185 € de margen al año,
+   frente a 54 € los que no (prompt 04b). Merece la pena captar más clientes así. Asociación en datos simulados.
+2. **Las señales.** Miran fichas de las líneas sensible o dieta (view_item, que ya se registra) y abren la
+   información nutricional. Este segundo evento hoy no se registra: hay que añadir view_nutrition_info.
+3. **La regla en JSON**, comparada con `regla_primera_compra.json`: visitante sin cuenta, las dos señales en la misma
+   sesión, banner con un 10 % en la primera compra, grupo de control por sorteo del visitante.
+4. **El plan del test.** Sorteo por visitante; métrica principal, la primera compra; de control, el margen del primer
+   pedido, el margen del primer año y la compra a 90 días; la tasa de partida se mide antes, con el evento ya
+   registrado, y con ella se fija el tamaño (16 × p × (1 − p) ÷ δ²); no se mira a medias.
+5. **La regla de decisión, escrita antes de tener datos.** Escalar solo si la diferencia supera su banda y el margen
+   del primer año de los clientes de más compensa el descuento que se lleva también quien iba a comprar igual;
+   repetir si no se llega al tamaño; parar si no compensa.
 
-Con las dos señales compra el 8,4 %, frente al 2,1 % sin ninguna: unas 4 veces más. Es
-alguien con una mascota con un problema alimentario que está leyendo si el producto le sirve. La regla: a un visitante
-sin cuenta con las dos señales en la misma sesión, un banner en la ficha con un 10 % en su primera compra, con un grupo
-de control sorteado por visitante (`regla_primera_compra.json`). Para ver 3 puntos sobre el 8,4 % hacen falta unos
-1.365 visitantes por grupo (la lámina da 1.397 porque usa el 8,6 % del control
-del test); el test usó 3.000.
-
-**El test (segunda parte).** 3.000 visitantes por grupo. Control 8,6 %, oferta 10,7 %: diferencia de
-2,1 puntos con una banda del 95 % de ±1,5. Por cada 1.000 visitantes: 20,7 clientes de más;
-margen del primer pedido -132 €; margen del primer año 2.627 € (supuesto: 150 € por cliente).
-
-**La decisión.** Escalar a los visitantes con las dos señales, con un 10 % de control, y mirar a 90 días si esos
-clientes repiten. Se puede ver funcionando en la demo de la tienda (regla de primera compra en vivo).
-
-Comprobado con `codigo/casos_v2_datos.py`.
+Ningún resultado: el test es lo que dará los datos. La regla se ve funcionando en la demo de la tienda («Hocicos
+Felices en vivo»).
 
 ---
 

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Paso 3 de la guía del caso (presentación v3, B7, 28-nov): ya sabemos quién es el cliente; ahora, cómo está. Primera
+vara: lo que nos compra frente a lo esperado para su mascota (dato interno, cobertura_3m). De aquí sale la fuga.
+Lo que tiene que salir está comprobado con codigo/comprobar_pasos_caso.py (soluciones/04c_fuga.md).
+-->
+<analisis tipo="fuga" contexto="02_contexto_negocio/contexto.xml" fuentes="01_descripcion_fuentes/datos_descripcion.xml" dataset="03_segmentacion/dataset_trabajo.xml">
+
+  <objetivo>
+    <pregunta>¿Qué clientes con costumbre de comprarnos nos están comprando mucho menos de lo que suele comprar alguien con su misma mascota?</pregunta>
+    <kpi papel="principal" columna="cobertura_3m">Kilos al mes de los últimos 3 meses ÷ kg_mes_esperado (la mediana de los clientes con su mismo tipo y tramo de edad de mascota). Es un dato creado por nosotros, interno.</kpi>
+    <kpi papel="apoyo" columna="compra_30d">Si compró en los 30 días siguientes al corte.</kpi>
+    <kpi papel="dinero" columna="margen_12m">Margen en 12 meses.</kpi>
+  </objetivo>
+
+  <datos>
+    <tabla fichero="00_datos_raw_y_enunciado/tablas/clientes_segmentacion_corte_marzo.csv">Una fila por cliente activo al 27/03/2026 (3.292).</tabla>
+  </datos>
+
+  <metodologia>
+    <paso n="1" tipo="descriptivo">Reparte a los clientes en tramos de cobertura_3m: menos del 25 %, 25-50 %, 50-80 %, 80-120 % y 120 % o más. Para cada uno: n, conversión a 30 días y margen medio. Los que no tienen esperado (otros animales) van aparte.</paso>
+    <paso n="2" tipo="diagnóstico">Señala dónde cae de golpe la conversión: ese es el umbral.</paso>
+    <paso n="3" tipo="descriptivo">La fuga: cobertura_3m por debajo de 0,25 y frecuencia_12m de 2 o más (con un solo pedido no había costumbre que perder). Cuántos son, qué parte de la cartera, su margen medio y total, y su conversión frente a la del resto.</paso>
+  </metodologia>
+
+  <validacion>
+    <regla>Cada cifra sale de código ejecutado, con su n.</regla>
+    <regla>Que compren menos no dice por qué: pueden comprar fuera o su mascota puede haber muerto. Los datos son simulados: asociaciones, no causas.</regla>
+  </validacion>
+
+  <parada>
+    <regla>Al terminar cada paso, enséñame la tabla y espera mi visto bueno.</regla>
+  </parada>
+
+  <salida>La tabla de tramos y el grupo de fuga en una línea: cuántos, cuánto margen y cuánto compran en 30 días frente al resto.</salida>
+
+</analisis>

@@ -11,7 +11,7 @@ Análisis Avanzado de Datos y Segmentación · Máster en MarTech (IMSED) · 28 
 | `02_contexto_negocio/` | La empresa, sus dinámicas, la situación, el encargo y el objetivo | Se adjunta siempre |
 | `03_segmentacion/` | El análisis principal: qué segmentación explica el margen | Paso 1 |
 | `04_crm_por_mascota/` | Cuánto debería comprarnos cada cliente por su mascota | Paso 2 |
-| `05_propension_y_test/` | La regla de la web en vivo y el test que la comprueba | Paso 3 |
+| `05_propension_y_test/` | La regla de la web en vivo y el diseño del test que la comprobará | Paso 3 |
 | `06_inversion_mmm/` | Dónde rinde el siguiente euro de medios | Paso 4 |
 | `trabajo/` | Vacía: para lo que genere tu asistente | |
 

@@ -1,8 +1,9 @@
-# La cuota: lo que nos compra frente a lo que come su mascota
+# Paso 3 · Cómo está el cliente (2): la cuota, frente a lo que come su mascota
 
 **Sale en las láminas:**
+- Cuánto podría comprarnos
 - Por debajo, en lo esperado y por encima
-- Campaña de CRM: la decisión
+- Dos varas, dos grupos
 
 **Cómo se usa.** Copia el prompt entero en un asistente que pueda ejecutar código (por ejemplo, Claude o ChatGPT con
 análisis de datos). El prompt le dice qué leer del repositorio; no hace falta adjuntar nada. Si el asistente no tiene
@@ -23,7 +24,7 @@ Lee estos ficheros enteros antes de empezar, en este orden:
 1. 02_contexto_negocio/contexto.xml: el negocio: la empresa, cómo gana dinero, el catálogo, sus dinámicas, la situación, el encargo y el objetivo.
 2. 01_descripcion_fuentes/datos_descripcion.xml: qué significa cada fichero y cada columna, sus reglas, sus problemas de calidad y cómo se unen.
 3. 04_crm_por_mascota/racion_revisada.xml: la ración revisada: la fórmula y los factores exactos. Úsala tal cual.
-4. 04_crm_por_mascota/analisis_cuota_mascota.xml: lo que tienes que hacer: el análisis de la cuota. Síguelo.
+4. 04_crm_por_mascota/analisis_cuota_mascota.xml: lo que tienes que hacer: la cuota y los dos grupos. Síguelo paso a paso.
 
 Datos:
 - 00_datos_raw_y_enunciado/tablas/clientes_segmentacion_corte_marzo.csv: el dataset de trabajo al 27/03/2026, una fila por cliente activo (3.292).
@@ -35,13 +36,6 @@ Reglas para todo el trabajo:
 - Si una cifra de control no cuadra, para y dímelo antes de seguir.
 - Los datos son simulados: las diferencias son asociaciones, no causas.
 
-Para que el resultado sea el mismo cada vez que se ejecute, fija estas decisiones:
-- Cuota = kg_mes_12m ÷ la ración del cliente (la suma de sus mascotas).
-- Tramos: por debajo, 0,3 o menos; compra parte, más de 0,3 hasta 0,7; en lo esperado, más de 0,7 hasta 1,3;
-  por encima, más de 1,3.
-- En el paso 5 (proponer una acción por grupo y lo que valdría), la acción de los que están por debajo va solo a los que tienen frecuencia_12m de 2 o más. Supón que
-  un 10 % de ellos pasa a comprar parte y valóralo con la diferencia de margen medio entre los dos tramos.
-
 Empieza por el paso 1 (los kilos al mes que come cada mascota).
 ```
 
@@ -49,15 +43,19 @@ Empieza por el paso 1 (los kilos al mes que come cada mascota).
 
 - Clientes con ración: 3.120; sin ración (ni perro ni gato): 172. Cuota mediana: 45 %.
 
-| Tramo | n | Conversión a 30 días | Margen al año | Pedidos al año |
+| Tramo de cuota | n | Margen al año | Compra en 30 días | Pedidos al año |
 |---|---|---|---|---|
-| por debajo (<30 %) | 1.188 | 20,2 % | 27,0 € | 1,7 |
-| compra parte (30-70 %) | 933 | 38,6 % | 100,1 € | 5,2 |
-| en lo esperado (70-130 %) | 885 | 52,7 % | 203,6 € | 8,9 |
-| por encima (>130 %) | 114 | 50,0 % | 143,9 € | 8,5 |
+| por debajo | 1.188 | 27,0 € ± 1,7 | 20,2 % | 1,7 |
+| compra parte | 933 | 100,1 € ± 6,1 | 38,6 % | 5,2 |
+| en lo esperado | 885 | 203,6 € ± 11,2 | 52,7 % | 8,9 |
+| por encima | 114 | 143,9 € ± 31,9 | 50,0 % | 8,5 |
 
-- La campaña de CRM: 504 clientes por debajo con dos pedidos o más, 41,8 € de margen medio; los que compran
-  parte, 100,1 €. Si un 10 % pasa a comprar parte: unos 2.934 € más de margen al año, antes del coste
-  del descuento.
+- Cuota baja (0,3 o menos y 2 pedidos o más): 504 clientes. De ellos, 246 están también en la fuga
+  y cuentan como fuga.
+- **Cuota por ganar:** 258 clientes, 46,5 € de margen medio y 11.999 € al año. Siguen comprando
+  (el 52,7 % compra en 30 días), pero su cuota mediana es del 20 %.
 
-Comprobado con `codigo/casos_v2_datos.py`.
+**Qué significa.** De comparar las dos varas salen dos grupos: los que se van (604, a retener) y los que
+nunca nos han comprado todo lo que come su mascota (258, a ganarles cuota). Datos simulados.
+
+Comprobado con `codigo/comprobar_pasos_caso.py`.
