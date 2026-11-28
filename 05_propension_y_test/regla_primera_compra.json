@@ -1,0 +1,10 @@
+{
+  "id": "primera_compra_nutricion_v1",
+  "quien": "visitante sin cuenta (sin user_id ni compras)",
+  "senales_en_la_sesion": ["view_nutrition_info en una ficha", "view_item de las líneas sensible o dieta"],
+  "condicion": "las dos señales en la misma sesión",
+  "accion": "banner en la ficha: 10 % en tu primera compra",
+  "grupo_control": "50 % de los visitantes, por sorteo del user_pseudo_id; no ven nada",
+  "metrica_principal": "primera compra en la sesión o en 7 días",
+  "metricas_de_control": ["margen del primer pedido", "compra a 90 días", "devoluciones"]
+}

@@ -1,0 +1,9 @@
+<recopilar_conocimiento destino="02_contexto_negocio/contexto.xml, bloque dinamicas_de_negocio">
+  <objetivo>Necesito una tabla de referencia con los kilos de pienso seco al mes que come un perro o un gato según su peso y su edad.</objetivo>
+  <reglas>
+    <regla>Usa la fórmula de necesidades energéticas de NRC (2006): energía en reposo = 70 × peso^0,75 kcal al día, por un factor según especie y etapa de vida (cachorro, adulto, sénior).</regla>
+    <regla>Di qué factor usas en cada caso y de dónde sale. Pasa de kcal a kilos con 3.600 kcal por kilo de pienso seco y dilo.</regla>
+    <regla>Si una fuente da otro valor, enséñame las dos y no elijas tú.</regla>
+  </reglas>
+  <salida>Una tabla: especie, etapa, factor, y kilos al mes para 2, 5, 10, 20, 30 y 40 kg de peso. Debajo, en dos líneas, los límites: mascotas esterilizadas, muy activas o con sobrepeso comen distinto.</salida>
+</recopilar_conocimiento>

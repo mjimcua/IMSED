@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Cómo se calcula el KPI principal del caso, margen_12m, desde los ficheros en bruto (presentación v3, B7.1, 27-nov).
+En las tablas preparadas ya viene calculado; este prompt sirve para ver de dónde sale y comprobarlo.
+Comprobado con los datos del caso: tras la limpieza, coincide con la columna margen_12m en los 3.292 clientes de marzo.
+-->
+<calculo kpi="margen_12m" contexto="02_contexto_negocio/contexto.xml" fuentes="01_descripcion_fuentes/datos_descripcion.xml">
+
+  <objetivo>Calcula el margen que deja cada cliente en los 12 meses anteriores al corte del 27/03/2026, desde los ficheros en bruto, y compáralo con la columna margen_12m de la tabla preparada.</objetivo>
+
+  <datos>
+    <tabla fichero="00_datos_raw_y_enunciado/brutos/pedidos_web.csv">Un pedido por fila: importe_productos, importe_descuento, gastos_envio_cobrados, coste_logistico, estado y fecha_pedido.</tabla>
+    <tabla fichero="00_datos_raw_y_enunciado/brutos/lineas_pedido_web.csv">Una línea de pedido por fila: sku y cantidad.</tabla>
+    <tabla fichero="00_datos_raw_y_enunciado/brutos/productos.csv">Coste unitario de cada sku.</tabla>
+    <tabla papel="comprobar" fichero="00_datos_raw_y_enunciado/tablas/clientes_segmentacion_corte_marzo.csv">La columna margen_12m ya calculada.</tabla>
+  </datos>
+
+  <limpieza>
+    <paso n="1">Quita los pedidos con pedido_id repetido: deja uno de cada.</paso>
+    <paso n="2">Quita los pedidos de prueba: codigo_cupon = TESTQA.</paso>
+    <paso n="3">Quédate solo con los pedidos entregados (fuera devueltos y cancelados).</paso>
+    <regla>Di cuántos pedidos quitas en cada paso.</regla>
+  </limpieza>
+
+  <calculo>
+    <paso n="1">Coste de producto de cada pedido: suma de cantidad × coste_unitario de sus líneas.</paso>
+    <paso n="2">Margen de cada pedido: importe_productos − importe_descuento + gastos_envio_cobrados − coste de producto − coste_logistico.</paso>
+    <paso n="3">Ventana: pedidos del 27/03/2025 al 26/03/2026, ambos incluidos (365 días antes del corte, sin el día del corte).</paso>
+    <paso n="4">margen_12m de cada cliente: suma del margen de sus pedidos en la ventana. Un cliente es activo si tiene al menos un pedido en ella.</paso>
+  </calculo>
+
+  <comprobacion>
+    <regla>Cifra de control: 3.292 clientes activos.</regla>
+    <regla>Compara cliente a cliente con margen_12m de la tabla preparada: di cuántos difieren en más de 5 céntimos. Si alguno difiere, enséñame los diez primeros con su número de pedidos y no sigas.</regla>
+    <regla>Cada cifra sale de código ejecutado (pandas), no estimada.</regla>
+  </comprobacion>
+
+  <salida>Una tabla con customer_id, pedidos en la ventana y margen_12m; debajo, la media, la mediana y la cifra de control.</salida>
+
+</calculo>

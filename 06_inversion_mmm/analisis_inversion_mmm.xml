@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+El MMM del caso (presentación v3, B5, 28-nov): construye el modelo, hace el análisis preliminar y propone la siguiente
+mejor acción de reparto del presupuesto. Va en orden: estos son los datos, este es el modelo con sus características y
+lo que significa cada una, este es el análisis, esta es la siguiente mejor acción, y estos son sus límites.
+Comprobado con codigo/comprobar_prompt_mmm.py: siguiéndolo al pie de la letra sale el mismo modelo que
+codigo/mmm_caso.py (el de las láminas y el simulador).
+-->
+<mmm contexto="02_contexto_negocio/contexto.xml">
+
+  <objetivo>Construye con Python (pandas, NumPy y scipy) un modelo de marketing mix (MMM) que explique los clientes nuevos de la web de cada semana con la inversión de cada canal; haz un análisis preliminar y propón qué mover del presupuesto para conseguir más clientes nuevos que dejen margen.</objetivo>
+
+  <!-- 1. Estos son los datos -->
+  <datos>
+    <tabla fichero="00_datos_raw_y_enunciado/brutos/mmm_semanal.csv">103 semanas, del 04/11/2024 al 19/10/2026, una fila por semana (semana_inicio). Léelo con utf-8-sig.</tabla>
+    <kpi columna="clientes_nuevos_web">Clientes nuevos de la web en la semana. Es lo que explica el modelo.</kpi>
+    <canales nota="euros invertidos en la semana; en este orden">
+      <canal id="generico" columna="inversion_sem_generico">Búsqueda genérica</canal>
+      <canal id="nicho" columna="inversion_sem_nicho">Búsqueda de nicho (dietas para problemas alimentarios)</canal>
+      <canal id="social" columna="inversion_social">Redes sociales</canal>
+      <canal id="display" columna="inversion_display">Display</canal>
+      <canal id="afiliados" columna="inversion_afiliados">Afiliados (cobran comisión por venta)</canal>
+      <canal id="marca" columna="inversion_sem_marca">Búsqueda de marca</canal>
+      <canal id="accesorios" columna="inversion_sem_accesorios">Búsqueda de accesorios</canal>
+    </canales>
+    <festivos>semana_black_friday y semana_navidad: 1 en esas semanas.</festivos>
+    <margen fichero="00_datos_raw_y_enunciado/tablas/clientes_segmentacion_corte_marzo.csv">Margen medio al año (margen_12m) de los clientes según su canal_captacion: sem_generico, sem_nicho, social, afiliados, sem_marca y sem_accesorios. Display no tiene canal de captación propio.</margen>
+  </datos>
+
+  <!-- 2. Quiero un MMM con estas características -->
+  <modelo>
+    <caracteristica nombre="base">
+      <como>Columnas sin límite de signo: constante; tendencia = número de semana (0 a 102) ÷ 103; semana_black_friday; semana_navidad; seno y coseno de 2π × número de semana ÷ 52.</como>
+      <significa>Los clientes que llegarían sin medios, con su tendencia, sus festivos y la estación del año.</significa>
+    </caracteristica>
+    <caracteristica nombre="retardo">
+      <como>Arrastre geométrico (adstock) por canal: acumulado de la semana t = inversión de t + retardo × acumulado de t − 1, empezando en 0.</como>
+      <significa>Lo que inviertes hoy sigue trayendo clientes las semanas siguientes. Retardo 0,4: el 40 % del efecto pasa a la semana siguiente.</significa>
+    </caracteristica>
+    <caracteristica nombre="saturacion">
+      <como>Curva de Hill de forma 1 sobre el acumulado: acumulado ÷ (acumulado + media_saturacion).</como>
+      <significa>Cada euro extra trae menos que el anterior. En la media_saturacion el canal da la mitad de lo máximo que puede dar.</significa>
+    </caracteristica>
+    <caracteristica nombre="efecto_maximo">
+      <como>Ajuste lineal de clientes_nuevos_web con las columnas de la base y una columna por canal (su saturación); los coeficientes de los canales, mayores o iguales que 0 (scipy.optimize.lsq_linear con límites).</como>
+      <significa>Los clientes por semana que daría un canal si estuviera saturado del todo. Un canal no puede quitar clientes.</significa>
+    </caracteristica>
+    <caracteristica nombre="eleccion_de_parametros">
+      <como>Rejilla canal a canal, en el orden de los canales, tres vueltas. Al empezar, cada canal con retardo 0 y media_saturacion = 2 × su inversión media. Para cada canal prueba retardo en [0; 0,2; 0,4; 0,6] (bucle de fuera) y veces en [0,5; 1; 2; 4; 8] (bucle de dentro), con media_saturacion = veces × inversión media ÷ (1 − retardo) y el resto de canales como estén; se queda con la que deja menos suma de errores al cuadrado. Empate: si la mejora es menor que una milmillonésima del error, se queda la que ya era mejor (la primera probada).</como>
+      <significa>Cada canal tiene su propio retardo y su propia saturación, elegidos por lo que mejor explica las semanas.</significa>
+    </caracteristica>
+    <caracteristica nombre="rango">
+      <como>Con los parámetros fijos, repite el ajuste 400 veces con remuestreo por bloques de 8 semanas: generador = numpy.random.default_rng(2026); en cada repetición, mientras haya menos de 103 semanas, elige un inicio con generador.choice(numpy.arange(96)) y añade sus 8 semanas seguidas; corta a 103. El rango es del percentil 5 al 95.</como>
+      <significa>No hay una cifra, hay un rango: lo que da el modelo si las semanas hubieran sido otras parecidas. Bloques de semanas seguidas para respetar el arrastre.</significa>
+    </caracteristica>
+    <caracteristica nombre="simulacion">
+      <como>Clientes por semana de un canal con una inversión fija I: efecto_maximo × A ÷ (A + media_saturacion), con A = I ÷ (1 − retardo). Mover X euros a la semana de un canal a otro durante 13 semanas = 13 × (lo que gana el destino con su inversión media + X − con su media) − 13 × (lo que pierde el origen con su media − con su media − X). El rango, con las 400 repeticiones.</como>
+      <significa>Qué pasaría en un trimestre si cambio el reparto y lo mantengo, partiendo del gasto medio de cada canal.</significa>
+    </caracteristica>
+  </modelo>
+
+  <!-- 3. Este es el análisis -->
+  <analisis_preliminar>
+    <paso n="1" tipo="descriptivo">Antes de modelar: inversión media, mínima y máxima de cada canal, cuánto varía (desviación típica ÷ media) y qué canales se mueven juntos (correlaciones). Señala los que varían poco: el modelo los separa mal.</paso>
+    <paso n="2" tipo="predictivo">Prueba con datos nuevos, antes de nada: aparta las 12 últimas semanas, haz el modelo entero (elección de parámetros y ajuste) solo con las 91 primeras y predice las 12 apartadas (el acumulado con retardo se calcula sobre toda la serie: la inversión de esas semanas se conoce). Da el R² y el error medio por semana en las 91 y en las 12, y compáralo con predecir siempre la media de las 91. Enséñalo en una gráfica con las semanas nuevas marcadas. Si en las semanas nuevas no mejora a la media, dilo claro: el modelo sirve para ordenar canales, no para predecir.</paso>
+    <paso n="3" tipo="predictivo">Vuelve a hacer el modelo con las 103 semanas, que es el que se usa en adelante. Qué parte de los clientes atribuye a la base y qué parte a los canales.</paso>
+    <paso n="4" tipo="predictivo">Una tabla por canal: retardo, media_saturacion, efecto_maximo con su rango, clientes que aporta en las 103 semanas, euros por cliente aportado y clientes de más por cada 1.000 € más a la semana sobre su inversión media (con la fórmula de simulación).</paso>
+    <paso n="5" tipo="diagnóstico">Cruza cada canal con el margen medio al año de los clientes que capta. Di que es una asociación: el canal y el cliente que llega por él van juntos, no que el canal cause el margen.</paso>
+  </analisis_preliminar>
+
+  <!-- 4. Esta sería la siguiente mejor acción -->
+  <siguiente_mejor_accion>
+    <regla>Prueba mover 1.000 € a la semana de cada canal a cada uno de los otros durante 13 semanas (solo desde canales con inversión media de al menos 1.000 €): clientes de más con su cifra central y su rango.</regla>
+    <regla>Descarta los movimientos que salen de lo visto (el destino pasaría de su inversión máxima semanal o el origen bajaría de su mínima) y los que tienen el percentil 5 por debajo de 0.</regla>
+    <regla>Ordena el resto por la cifra central y pon al lado el margen al año que dejarían los clientes ganados y perdidos (clientes × margen medio de su canal de captación; display no tiene, dilo).</regla>
+    <regla>Recomienda el primero: qué canal baja, cuál sube, cuántos euros a la semana, cuántos clientes y cuánto margen se esperan, y cómo se prueba antes de escalar: un test por regiones durante 13 semanas con grupo de control.</regla>
+  </siguiente_mejor_accion>
+
+  <!-- 5. Estas son sus limitaciones -->
+  <limitaciones>
+    <limitacion>Con estos datos no predice mejor que la media en semanas que no ha visto: ordena canales, no predice la semana que viene.</limitacion>
+    <limitacion>Asocia inversión y clientes, no prueba causas: lo que propone se confirma con un test.</limitacion>
+    <limitacion>Solo aprende de lo que ha variado. Un canal que casi no cambia de semana a semana queda mal estimado.</limitacion>
+    <limitacion>Afiliados cobra por comisión: su gasto sube cuando suben las ventas, así que el modelo no puede separar causa y efecto.</limitacion>
+    <limitacion>103 semanas para 7 canales y 6 columnas de base: pocos datos, rangos anchos.</limitacion>
+    <limitacion>Fuera de la inversión que se ha visto alguna semana, el modelo no sabe: extrapola.</limitacion>
+    <limitacion>Los parámetros salen de una rejilla corta y el rango se calcula con ellos fijos: el rango real es algo más ancho.</limitacion>
+    <limitacion>Explica totales por semana, no clientes: sirve para repartir el presupuesto, no para segmentar.</limitacion>
+    <limitacion>Mide clientes nuevos de la web; no ve Amazon ni las tiendas, ni lo que un canal hace por la marca a largo plazo.</limitacion>
+    <limitacion>Los datos son simulados.</limitacion>
+  </limitaciones>
+
+  <comprobacion>
+    <regla>Cifras de control: 103 semanas y 16.840 clientes nuevos en total. Si no salen, para.</regla>
+    <regla>Cada cifra sale de código ejecutado. Nada estimado.</regla>
+  </comprobacion>
+
+  <parada>
+    <regla>Al terminar el paso 2 (la prueba con semanas nuevas), enséñame las cifras y la gráfica y espera mi visto bueno antes de seguir.</regla>
+  </parada>
+
+  <salida>Una página: la prueba con semanas nuevas, la tabla de canales, la siguiente mejor acción con su rango y su test, y las limitaciones.</salida>
+
+</mmm>

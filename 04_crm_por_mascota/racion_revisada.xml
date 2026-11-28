@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+La ración revisada (presentación v3, B7, 28-nov). Es lo que dejamos fijo después de pedirle a un LLM la tabla de
+raciones con prompt_racion_mascota.xml y revisarla: la fórmula y los factores exactos que usa el análisis de la cuota
+(analisis_cuota_mascota.xml). Con estas reglas, cualquiera calcula la misma ración para cada mascota.
+Es un dato creado por nosotros con conocimiento de fuera de la empresa (origen externo). Comprobado con
+codigo/casos_v2_datos.py: con estas reglas salen las cifras de la lámina «Por debajo, en lo esperado y por encima».
+-->
+<racion_revisada origen="externo" referencia="NRC (2006), Nutrient Requirements of Dogs and Cats" prompt="04_crm_por_mascota/prompt_racion_mascota.xml">
+
+  <formula>Kilos de pienso seco al mes = factor × 70 × peso^0,75 ÷ 3.600 × 30,4. El peso, en kilos; 70 × peso^0,75 es la energía en reposo en kcal al día; 3.600 kcal por kilo de pienso seco; 30,4 días al mes.</formula>
+
+  <mascotas fichero="00_datos_raw_y_enunciado/brutos/mascotas.csv">
+    <regla>Solo perros y gatos (especie "perro" o "gato"); el resto de especies no tiene ración.</regla>
+    <regla>Todas las mascotas del fichero, sin filtrar por su columna estado.</regla>
+    <regla>peso_kg a número; si pasa de 150, viene en gramos: divídelo entre 1.000. Sin peso, no hay ración.</regla>
+    <regla>Edad = (27/03/2026 − fecha_nacimiento) en días ÷ 365,25. Sin fecha, no hay ración.</regla>
+  </mascotas>
+
+  <factores>
+    <factor especie="perro" etapa="cachorro" cuando="edad menor que 1">2,0</factor>
+    <factor especie="perro" etapa="sénior" cuando="edad de 7 o más; si su tamano es grande, de 6 o más">1,4</factor>
+    <factor especie="perro" etapa="adulto" cuando="el resto">1,6</factor>
+    <factor especie="gato" etapa="cachorro" cuando="edad menor que 1">2,5</factor>
+    <factor especie="gato" etapa="sénior" cuando="edad de 11 o más">1,1</factor>
+    <factor especie="gato" etapa="adulto" cuando="el resto">1,2</factor>
+  </factores>
+
+  <por_cliente>Suma la ración de todas sus mascotas. Si ninguna de sus mascotas tiene ración, el cliente no tiene ración.</por_cliente>
+
+  <limites>Las mascotas esterilizadas, muy activas o con sobrepeso comen distinto: la ración es una referencia, no lo que come cada una.</limites>
+
+</racion_revisada>

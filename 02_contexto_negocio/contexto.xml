@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Contexto del negocio de Hocicos Felices (B). Es lo que se construye, bloque a bloque, en la práctica del caso.
+Tres capas:
+  - el negocio, sacado del enunciado: la empresa, la situación, el encargo y el objetivo;
+  - los datos que lo reflejan: un resumen, y la descripción completa en 01_descripcion_fuentes/datos_descripcion.xml;
+  - lo que aportamos nosotros: el catálogo, sacado de la web de la tienda, y las dinámicas de negocio, que saben quienes
+    trabajan en el sector (el atributo origen indica de dónde sale cada cosa).
+La hipótesis de Carmen no va aquí: es una idea por comprobar y va en el XML del análisis.
+Etiquetas en español, como las columnas de los datos y la web. El sitio donde va cada etiqueta también dice algo:
+el catálogo está dentro de la empresa porque es parte de cómo gana dinero.
+-->
+<contexto_negocio caso="Hocicos Felices (B): a quién hablarle este mes">
+
+  <empresa origen="enunciado">
+    <nombre>Hocicos Felices</nombre>
+    <actividad>Marca española de comida para perros y gatos. No fabrica: vende producto de marca propia que hace un fabricante externo.</actividad>
+    <propuesta_valor>Nació en 2021 vendiendo por su web dietas para mascotas con problemas alimentarios (alergias, digestivo, renal, sobrepeso), y ese sigue siendo su nicho. Hoy vende también gamas generalistas.</propuesta_valor>
+    <como_gana_dinero>
+      <canales>
+        <canal nombre="web">Tienda propia. Es el único canal donde sabe quién es cada cliente y qué mascotas tiene.</canal>
+        <canal nombre="amazon">Amazon liquida cada mes descontando su comisión y la logística.</canal>
+        <canal nombre="distribuidores">Tiendas y cadenas que compran al por mayor con descuento.</canal>
+      </canales>
+      <dinamica>En la web el negocio se parece a una suscripción sin contrato: la mascota come todos los días y cada hogar repone el pienso con un ritmo bastante regular.</dinamica>
+      <catalogo origen="web de la tienda">
+        <gama nombre="sensible" especies="perro, gato">Mascotas con un problema de salud: hipoalergénico, digestivo, renal, urinario, intolerancias y piel sensible. Es el nicho con el que nació la marca y el de más margen.</gama>
+        <gama nombre="dieta" especies="perro, gato">Etapa de vida y peso: control de peso, sénior 7+ y 11+, articular para raza grande, bola de pelo.</gama>
+        <gama nombre="premium" especies="perro, gato">Ingredientes de más calidad y precio alto.</gama>
+        <gama nombre="estandar" especies="perro, gato">Gama media, para el día a día.</gama>
+        <gama nombre="oferta" especies="perro, gato">Pienso básico: el más barato y el de menos margen.</gama>
+        <gama nombre="snacks" especies="perro, gato">Premios en formatos pequeños.</gama>
+        <gama nombre="accesorios" especies="perro, gato">Comederos, collares y similares: compra puntual, no se repone.</gama>
+        <gama nombre="otros_animales">Surtido pequeño para conejos, roedores, aves, tortugas y peces.</gama>
+        <formatos>El pienso se vende en sacos de 1,5, 3, 7 y 12 kg: el saco dice cuántos kilos se lleva el hogar y cuándo volverá.</formatos>
+      </catalogo>
+    </como_gana_dinero>
+  </empresa>
+
+  <dinamicas_de_negocio origen="conocimiento del sector y entrevistas con quien conoce el negocio">
+    <!-- Conocimiento del negocio que ayuda a interpretar los datos. No son resultados: son cosas que cualquiera que
+         trabaje en el sector sabría. Si algo es lo que queremos demostrar, no va aquí: va como hipótesis en el análisis. -->
+    <dinamica confianza="a comprobar">Las dietas para problemas alimentarios son más caras por kilo y el cliente que encuentra una que le funciona tiende a no cambiar.</dinamica>
+    <dinamica>Las mascotas envejecen: un perro grande se considera sénior antes que uno pequeño. Y las mascotas también mueren: cuando muere, el cliente deja de comprar sin avisar.</dinamica>
+    <dinamica>Los accesorios se compran una vez y no generan recompra.</dinamica>
+    <dinamica>En Amazon, la comisión y la logística se comen una parte importante del precio.</dinamica>
+    <dinamica>Cada canal de captación trae clientes distintos: no es lo mismo quien llega buscando una dieta concreta que quien llega por una oferta genérica.</dinamica>
+    <dinamica>Cada mascota come una cantidad de pienso al mes que depende de su tipo y de su edad: un perro grande come varias veces lo que uno pequeño o un gato. Si un cliente nos compra mucho menos de lo que suele comprar un cliente con la misma mascota, lo más probable es que compre fuera; si la mascota es mayor, también puede haber muerto.</dinamica>
+  </dinamicas_de_negocio>
+
+  <datos descripcion="01_descripcion_fuentes/datos_descripcion.xml">
+    <resumen>Los datos de cliente son de la web: ficha del cliente, mascotas, pedidos con sus líneas, catálogo, encuesta de alta y navegación de la analítica web. De Amazon y de los distribuidores solo hay ventas agregadas.</resumen>
+    <reflejo>Lo que dice el negocio se tendría que ver en los datos: si el hogar repone el pienso con ritmo, sus pedidos repetirán gama y saco cada cierto tiempo.</reflejo>
+  </datos>
+
+  <situacion origen="enunciado">
+    <problema>Marketing envía las mismas comunicaciones a todos los clientes de la web y el presupuesto de CRM se reparte por igual, esté el cliente a punto de reponer o lleve medio año sin comprar.</problema>
+    <decision alternativas="mantener el envío único | tratar por segmentos">Dejar de tratar a todos igual: a qué clientes priorizar, con qué mensaje y cuánto dinero hay en juego.</decision>
+    <responsable>Lucía Ferrer, responsable de CRM.</responsable>
+  </situacion>
+
+  <encargo origen="enunciado">
+    <rol>Analista junior en Hocicos Felices, con pocas semanas en la empresa.</rol>
+    <entregable plazo="lunes" para="Lucía Ferrer y Carmen Vidal">Una propuesta para cerrar el plan de comunicaciones de noviembre: a qué clientes hablamos primero, con qué mensaje y cuánto dinero nos jugamos. Dos o tres segmentos que de verdad se distingan, no una lista de cien.</entregable>
+  </encargo>
+
+  <objetivo origen="enunciado">
+    <pregunta>¿Qué segmentación de clientes explica mejor el margen que deja cada cliente al año, y qué harías con ella?</pregunta>
+    <kpis>
+      <kpi nombre="margen en 12 meses" columna="margen_12m" papel="principal">Suma del margen de los pedidos entregados del cliente en los 12 meses anteriores al corte. Margen de un pedido = productos − descuento + envío cobrado − coste de producto − coste logístico. Dice cuánto deja cada cliente al año: junta cuántas veces compra y cuánto gasta.</kpi>
+      <kpi nombre="conversión a 30 días" columna="compra_30d" papel="secundario">De los clientes activos, porcentaje que hace al menos un pedido entregado en los 30 días siguientes al corte. Es un sí o no por cliente.</kpi>
+      <kpi nombre="ticket medio" columna="ticket_medio_12m" papel="secundario">Euros de producto por pedido, antes de descuento y sin envío; por cliente, media de sus pedidos de los 12 meses anteriores al corte.</kpi>
+    </kpis>
+    <cortes>
+      <corte fecha="2026-03-27" papel="analizar">Corte para buscar los segmentos: me sitúo en él como si fuera hoy y miro qué pasó después.</corte>
+      <corte fecha="2026-09-27" papel="confirmar">Corte más reciente, para confirmar lo encontrado en datos que no se usaron para buscar. No se mira hasta el final.</corte>
+    </cortes>
+    <cliente_activo>Al menos un pedido entregado en los 12 meses anteriores al corte.</cliente_activo>
+  </objetivo>
+
+</contexto_negocio>

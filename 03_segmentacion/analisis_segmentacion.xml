@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+El análisis de segmentación de Hocicos Felices (presentación v3, B7). Se apoya en el contexto del negocio
+(02_contexto_negocio/contexto.xml) y en la descripción de las fuentes (01_descripcion_fuentes/datos_descripcion.xml):
+aquí solo va lo propio del análisis. Qué buscamos, con qué hipótesis, con qué método, cómo se valida, cuándo se para
+y qué tiene que salir para poder decidir.
+KPI principal: el margen que deja cada cliente en 12 meses. La conversión y el ticket se miran también, como apoyo.
+Segunda parte: con la mascota se sabe cuánto debería comprar cada cliente; quien compra mucho menos se está yendo.
+Cambios frente a la versión de la clase (27-nov): cada paso dice qué tipo de análisis es y qué comprobaciones pasa;
+la fuga exige al menos dos pedidos en el año; la acción de la fuga depende de si sabemos que la mascota es mayor.
+-->
+<analisis tipo="segmentacion" contexto="02_contexto_negocio/contexto.xml" fuentes="01_descripcion_fuentes/datos_descripcion.xml">
+
+  <objetivo>
+    <pregunta>¿Qué segmentación de clientes explica mejor el margen que deja cada cliente al año, y qué harías con ella?</pregunta>
+    <kpi papel="principal" columna="margen_12m">Margen en 12 meses por cliente, en euros.</kpi>
+    <kpi papel="apoyo" columna="compra_30d">Conversión a 30 días.</kpi>
+    <kpi papel="apoyo" columna="ticket_medio_12m">Ticket medio.</kpi>
+  </objetivo>
+
+  <datos>
+    <tabla papel="buscar" fichero="00_datos_raw_y_enunciado/tablas/clientes_segmentacion_corte_marzo.csv">Una fila por cliente activo al 27/03/2026. Aquí se busca.</tabla>
+    <tabla papel="confirmar" fichero="00_datos_raw_y_enunciado/tablas/clientes_segmentacion.csv">Lo mismo al 27/09/2026. No se abre hasta el paso 5.</tabla>
+    <variables grupo="dueño">tramo_edad, tipo_hogar, renta_tramo, comunidad_autonoma, canal_captacion</variables>
+    <variables grupo="mascota">tipo_mascota, especie_principal, numero_mascotas, mascota_senior, problema_alimentario</variables>
+    <variables grupo="consumo">kg_mes_12m, kg_mes_3m, tramo_edad_mascota, kg_mes_esperado, cobertura_3m (kilos de los últimos 3 meses entre lo que suele comprar un cliente con su mismo tipo y edad de mascota)</variables>
+    <regla>Los grupos "sin dato" y "sin encuesta" van aparte: se enseñan, pero las comparaciones se hacen entre los grupos con dato (por ejemplo, Sí frente a No), nunca contra "el resto".</regla>
+  </datos>
+
+  <hipotesis origen="Carmen Vidal, fundadora" estado="por_validar">
+    "El cliente es el perro": la mascota explica cuánto deja el cliente mejor que los datos del dueño.
+    <prueba>Margen medio por grupo, con su banda, para cada variable del dueño y para cada variable de la mascota; comparado con un reparto al azar y confirmado en septiembre.</prueba>
+    <si_se_confirma>Elige dos o tres segmentos de mascota y propón qué hacer con cada uno en noviembre.</si_se_confirma>
+    <si_no_se_confirma>Descártala, di con qué dato, y propón la variable que sí separe.</si_no_se_confirma>
+  </hipotesis>
+
+  <metodologia origen="Dolnicar, Grün y Leisch (2018), resumido en siete pasos">
+    <encuadre>Empieza cada paso diciendo qué tipo de análisis es (descriptivo, diagnóstico, predictivo o prescriptivo) y qué comprobaciones le tocan. Termínalo con una línea por comprobación: pasada o no pasada, y con qué cifra.</encuadre>
+    <paso n="1" tipo="planteamiento">Antes de mirar los datos, escribe el objetivo, el KPI y qué tiene que cumplir un segmento (los criterios de validación).</paso>
+    <paso n="2" tipo="planteamiento">Separa los datos: marzo para buscar, septiembre para confirmar. Septiembre no se mira hasta el paso 5.</paso>
+    <paso n="3" tipo="descriptivo">Mira el KPI en conjunto: margen medio, mediana, qué parte del margen deja el 20 % de clientes que más deja y cuántos clientes hay. Comprueba la cifra de control: 3.292 clientes en marzo.</paso>
+    <paso n="4" tipo="descriptivo">Corta con una variable cada vez: primero las del dueño, después las de la mascota. Para cada variable, una tabla con n, margen medio y su banda, mediana, conversión y ticket de cada grupo, y la distancia entre el grupo con dato más alto y el más bajo (solo grupos de 100 clientes o más).</paso>
+    <paso n="5" tipo="predictivo">Comprueba lo que más separa: que la diferencia sea mayor que la banda y que lo que sale repartiendo a los mismos clientes al azar (1.000 repartos, semilla 28112026). Si una variable puede ir de la mano de otra (por ejemplo, mascota sénior y antigüedad del cliente), mírala dentro de cada tramo de la otra. Después abre septiembre y mira si se repite.</paso>
+    <paso n="6" tipo="diagnóstico">Elige dos o tres segmentos de mascota que no se solapen (cada cliente va al primero que cumpla): quién está dentro, cuántos son (en la muestra y ×5 en el negocio), su margen, con qué columna se reconocen y por qué canal se llega a ellos. Después usa la mascota para ver quién se está yendo: con cobertura_3m, separa a los clientes con al menos dos pedidos en 12 meses que nos compran mucho menos de lo que suele comprar alguien con su misma mascota (propón el umbral y justifícalo con su conversión y su margen). Cuántos son, cuánto margen dejaban y cuánto supone recuperar una parte.</paso>
+    <paso n="7" tipo="prescriptivo">Propón la acción de noviembre: para cada segmento de mascota y para los que se están yendo, con grupo de control y lo que se va a medir.</paso>
+  </metodologia>
+
+  <validacion>
+    <criterio nombre="homogeneo">Los clientes del segmento se parecen entre sí en el margen: di su mediana además de la media.</criterio>
+    <criterio nombre="distinto">La diferencia de margen con el grupo de comparación supera la banda y lo que sale al azar.</criterio>
+    <criterio nombre="grande" umbral="100 clientes en la muestra">Hay clientes suficientes para que compense una acción propia.</criterio>
+    <criterio nombre="compatible">Podemos hacer de verdad la acción que pide.</criterio>
+    <criterio nombre="identificable">Sabemos quién está dentro con una columna concreta. Di qué parte de los clientes tiene ese dato.</criterio>
+    <criterio nombre="alcanzable">Tenemos un canal para llegar a ellos (por ejemplo, acepta_newsletter).</criterio>
+    <regla>La banda de una media (margen, ticket) es ±2 × desviación típica / √n. La de una tasa (conversión) es ±1/√n como regla rápida.</regla>
+    <regla>Cada cifra sale de código ejecutado, con su n. Nada estimado de memoria.</regla>
+    <regla>Si un segmento no se repite en septiembre, no se da por bueno. Ojo: los 12 meses de septiembre solapan seis con los de marzo; dilo al confirmar.</regla>
+    <regla>Los datos son simulados: las diferencias son asociaciones, no causas. Dilo con esas palabras.</regla>
+  </validacion>
+
+  <parada>
+    <regla>Al terminar cada paso, enséñame la tabla o el gráfico y espera mi visto bueno.</regla>
+    <regla>Si un grupo tiene menos de 100 clientes, avísame antes de sacar conclusiones.</regla>
+    <regla>Cuando tengas dos o tres segmentos que pasen la validación y el grupo de fuga, para: no busques más.</regla>
+  </parada>
+
+  <salida>
+    <tabla>Una tabla final con todas las variables probadas, ordenadas por cuánto separan el margen, con lo que sale al azar al lado.</tabla>
+    <segmentos>Dos o tres, sin solapes, cada uno con quién está dentro, cuántos son, su margen con banda y si se repite en septiembre.</segmentos>
+    <fuga>Los clientes que compran por debajo de lo esperado para su mascota: cuántos, cuánto margen dejaban y cuánto valdría recuperar una parte (di qué parte supones).</fuga>
+    <decision>Para cada segmento, la acción de noviembre: mensaje, producto, canal, grupo de control y qué se mide. Una página como máximo.</decision>
+    <regla_accion_fuga>No sabemos si la mascota ha muerto. Si sabemos que es mayor (tramo_edad_mascota "mayor (7+)"), la acción es menos agresiva: un mensaje de cuidado y una oferta pequeña. Si sabemos que es joven o adulta, lo más probable es que compre fuera: oferta clara para que vuelva a comprar su saco. Si no sabemos su edad, oferta clara y una pregunta por su mascota para completar el dato.</regla_accion_fuga>
+  </salida>
+
+</analisis>

@@ -1,0 +1,21 @@
+<analisis tipo="test_ab" datos="00_datos_raw_y_enunciado/tablas/test_primera_compra_simulado.csv">
+  <objetivo>
+    <pregunta>¿La oferta del 10 % en la primera compra a visitantes con las dos señales sube la primera compra lo bastante para compensar?</pregunta>
+    <kpi papel="principal">Primera compra (sí o no) por visitante, por grupo asignado.</kpi>
+    <kpi papel="dinero">Margen del primer pedido y margen del primer año del cliente nuevo.</kpi>
+  </objetivo>
+  <diseno>
+    <regla>El grupo se sorteó por visitante, 50/50, y el tamaño (3.000 por grupo) se fijó antes de empezar.</regla>
+    <regla>Se compara por grupo asignado: todos los del grupo, hayan visto el banner o no.</regla>
+  </diseno>
+  <metodologia>
+    <paso n="1" tipo="descriptivo">Tasa de primera compra en cada grupo, con su n y su banda.</paso>
+    <paso n="2" tipo="causal">Diferencia entre grupos con su banda del 95 %. ¿Incluye el cero?</paso>
+    <paso n="3" tipo="prescriptivo">Dinero por cada 1.000 visitantes: clientes de más, descuento que se lleva quien iba a comprar igual, margen del primer pedido y margen del primer año (supón 55 € de ticket, 40 % de margen y 150 € de margen el primer año; dilo).</paso>
+    <paso n="4" tipo="prescriptivo">Recomendación: escalar, repetir o parar, y qué mirar a 90 días.</paso>
+  </metodologia>
+  <reglas>
+    <regla>Los datos del test son simulados para la clase: dilo al presentar el resultado.</regla>
+  </reglas>
+  <salida>Media página: el resultado, el dinero y la decisión.</salida>
+</analisis>

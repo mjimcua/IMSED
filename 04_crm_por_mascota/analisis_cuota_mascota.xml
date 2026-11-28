@@ -1,0 +1,25 @@
+<analisis tipo="segmentacion_crm" contexto="02_contexto_negocio/contexto.xml" fuentes="01_descripcion_fuentes/datos_descripcion.xml">
+  <objetivo>
+    <pregunta>¿Qué clientes nos compran menos de lo que come su mascota, y qué hacemos con cada grupo en noviembre?</pregunta>
+    <kpi papel="principal">Cuota: kilos de pienso que nos compra al mes ÷ kilos que come su mascota.</kpi>
+    <kpi papel="dinero" columna="margen_12m">Margen en 12 meses por cliente.</kpi>
+  </objetivo>
+  <datos>
+    <tabla papel="buscar" fichero="00_datos_raw_y_enunciado/tablas/clientes_segmentacion_corte_marzo.csv">kg_mes_12m: kilos de pienso al mes que nos compró en los 12 meses anteriores al corte.</tabla>
+    <tabla fichero="00_datos_raw_y_enunciado/brutos/mascotas.csv">Peso (a veces en gramos: si pasa de 150, divide entre 1.000), especie, tamaño y fecha de nacimiento de cada mascota.</tabla>
+    <referencia fichero="04_crm_por_mascota/racion_revisada.xml">La ración que recopilamos con prompt_racion_mascota.xml, ya revisada: la fórmula y los factores exactos. Úsala tal cual.</referencia>
+  </datos>
+  <metodologia>
+    <paso n="1" tipo="descriptivo">Calcula los kilos al mes que come cada mascota con racion_revisada.xml y súmalos por cliente. Di cuántos clientes no se pueden calcular (sin peso, sin edad o sin perro ni gato).</paso>
+    <paso n="2" tipo="descriptivo">Calcula la cuota de cada cliente y enséñame su distribución.</paso>
+    <paso n="3" tipo="diagnóstico">Haz cuatro grupos: por debajo (menos del 30 %), compra parte (30-70 %), en lo esperado (70-130 %) y por encima (más del 130 %). Para cada uno: n, margen con su banda, conversión a 30 días y pedidos al año.</paso>
+    <paso n="4" tipo="predictivo">Comprueba que se repite en septiembre.</paso>
+    <paso n="5" tipo="prescriptivo">Propón una acción por grupo, con grupo de control, y cuánto valdría subir de grupo a una parte de los clientes (di qué parte supones).</paso>
+  </metodologia>
+  <reglas>
+    <regla>Banda de una media: ±2 × desviación típica / √n. Cifras de código ejecutado.</regla>
+    <regla>Por debajo puede ser que compre fuera o que la mascota haya muerto. Si sabemos que es mayor, acción suave (mensaje de cuidado y oferta pequeña); si es joven o adulta, oferta clara para volver; si no sabemos su edad, oferta clara y una pregunta por su mascota. Cuenta solo a clientes con al menos dos pedidos en 12 meses: con uno solo no hay costumbre que perder.</regla>
+    <regla>Los datos son simulados: asociaciones, no causas.</regla>
+  </reglas>
+  <salida>Una página: los cuatro grupos, la acción de cada uno y lo que se espera ganar.</salida>
+</analisis>
