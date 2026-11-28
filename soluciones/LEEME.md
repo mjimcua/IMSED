@@ -21,6 +21,9 @@ tiene que salir.
 el resto); el 04 es el análisis principal; el 05 y el 06 son la campaña de CRM; el 07, la personalización de la web en vivo (la idea, la regla y su test);
 el 08, la inversión en medios.
 
+**Los tres casos juntos.** `TRES_CASOS.md` reúne los prompts del CRM (06), la web en vivo (07) y el MMM (08), cada
+uno completo y con lo que tiene que salir.
+
 **Una salvedad.** El 05 lo recopila un LLM con conocimiento de fuera y puede variar un poco en cada ejecución. Por eso
 la ración que usa el 06 está fija en `04_crm_por_mascota/racion_revisada.xml`.
 
